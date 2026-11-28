@@ -743,6 +743,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **STOP SLOP** - Tags likely AI-written posts on X, LinkedIn and Reddit by certainty and lets you review, mark, collapse or hide them as you scroll. Free.
   * Website: [stopslop.tools](https://stopslop.tools)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nhcffcobenbolefgdokapilaneemenbg)
+* **Watchbear** - Watch party extension for watching YouTube and other videos together in sync, with live chat and reactions in a side panel.
+  * Website: [watchbear.net](https://watchbear.net)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn)
 
 
 ## Sports
