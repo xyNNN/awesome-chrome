@@ -346,6 +346,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **EasyPDF** - Open any PDF from the browser in an online editor to edit text, compress, merge or sign it.
   * Website: [easypdf.fr](https://easypdf.fr)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/pnggjdhccfohoflgjbhhihgffplfigel)
+* **EPUB Reader by Palingo** - Opens EPUB books locally in Chrome with search, bookmarks, highlights, notes and Markdown export. Open source (MIT), no account and no telemetry.
+  * Website: [github.com/ashenp/palingo-epub-reader](https://github.com/ashenp/palingo-epub-reader)
 * **Escriba** - Records and transcribes Meet, Teams or in-person meetings with your own AI key, then writes the minutes.
   * Website: [alvarogarrido10.github.io/escriba](https://alvarogarrido10.github.io/escriba/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/giaeeknnkmmjkkbgdoabjibehnjohgbc)
