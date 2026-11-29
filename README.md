@@ -396,6 +396,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [github.com/saksham10arora-dotcom/latch](https://github.com/saksham10arora-dotcom/latch)
 * **Leap** - Arc-style Spaces in the Chrome side panel: saved tabs stay after you close them, with nested folders and pinned daily sites. Free, no sign-up.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/idcampjcfnjdhmpmakkggchhojeknfdb)
+* **Lighter** - Shows your Claude 5-hour and weekly usage, warns when a chat gets too long and starts a fresh one with a summary, and adds folders, search and export to Claude, ChatGPT and Gemini. Chats stay in the browser.
+  * Website: [uselighter.app](https://uselighter.app)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/bpnakmnjphdgfibkcjednookegobceml)
 * **LinkUnzip** - Extracts a ZIP from a link straight into a folder without saving the ZIP. Windows only, with a small free helper app.
   * Website: [linkunzip.app](https://linkunzip.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/dapeiljhjlaelolngnoagobeojcpkica)
