@@ -759,6 +759,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Watchbear** - Watch party extension for watching YouTube and other videos together in sync, with live chat and reactions in a side panel.
   * Website: [watchbear.net](https://watchbear.net)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn)
+* **iStoryTracker – IG Mass Downloader** - Saves available Story photos and videos and exports all posts and Reels from a public Instagram profile to ZIP. Free for 3 Story downloads and 3 profile exports, with paid plans.
+  * Website: [istorytracker.com](https://istorytracker.com/mass-downloader-for-instagram)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/istorytracker/jiglcajkfkejkpjflloigcjfmgmkdghk)
 
 
 ## Sports
