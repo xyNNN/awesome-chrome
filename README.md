@@ -284,6 +284,11 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 ## Productivity
 *Apps to improve your productivity during your day*
 
+* **Off Grid AI browser extension** - Chat with and summarize web pages and run browser tasks using local models in the Off Grid AI Desktop app. Open source (AGPL-3.0); free to install, needs Off Grid AI Desktop Pro (paid).
+  * Website: [getoffgridai.co](https://getoffgridai.co)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/off-grid-ai/mohdjadebdkpineabaglhbeepcehahkd)
+  * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/off-grid-ai/)
+  * Source: [GitHub](https://github.com/off-grid-ai/browser-extension)
 * **KaijuConverter** - Fast universal media and file converter extension supporting PDF, documents, audio, video, and images directly from Chrome.
   * Website: [kaijuconverter.com](https://kaijuconverter.com)
   * Source: [GitHub](https://github.com/PabloCirre/kaijuconverter-extension)
