@@ -401,6 +401,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Lighter** - Shows your Claude 5-hour and weekly usage, warns when a chat gets too long and starts a fresh one with a summary, and adds folders, search and export to Claude, ChatGPT and Gemini. Chats stay in the browser.
   * Website: [uselighter.app](https://uselighter.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/bpnakmnjphdgfibkcjednookegobceml)
+* **Lilotab** - Keyboard tab finder for desktop Chrome 148+. Hold the shortcut to browse tabs by window or tap to return to your last used tab. Search tabs by title or URL.
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/lilotab/jhdobndbhplpfcaaebplenpkdakdcamb)
 * **LinkUnzip** - Extracts a ZIP from a link straight into a folder without saving the ZIP. Windows only, with a small free helper app.
   * Website: [linkunzip.app](https://linkunzip.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/dapeiljhjlaelolngnoagobeojcpkica)
