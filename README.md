@@ -618,6 +618,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Sitefence** - Blocks distracting websites, URL paths, and keywords in desktop Chrome with schedules, a Pomodoro focus timer, and a built-in adult sites list; free for up to 2,000 sites with no account.
   * Website: [lukaslabs.top/sitefence](https://lukaslabs.top/sitefence)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mflaoimggbioielmbkbbnmedbhkjhibg)
+* **Table Grabber** - Copies any web table or list as CSV, Markdown, JSON or TSV in one click, handling colspan and rowspan; runs fully locally with no dependencies.
+  * Website: [quietstack-labs.github.io/chrome-table-grabber](https://quietstack-labs.github.io/chrome-table-grabber/)
+  * Source: [GitHub](https://github.com/quietstack-labs/chrome-table-grabber)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
