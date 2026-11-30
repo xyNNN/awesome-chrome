@@ -304,6 +304,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/bkobanajomgkmbcdkmmalfjdicidcajk)
 * **Altyst** - Sends the commercial real estate listing you are viewing to a full underwriting model in one click.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/altyst/dnikmojflfeemmggmgdoilcanhlkdkee)
+* **AssetFeed AI Detector** - Checks the page you are reading or the text you select and highlights the parts that read as AI-written; English only, 50 to 30,000 words. Manual checks use credits (free accounts get 100 a month).
+  * Website: [assetfeed.com/ai-content-detector/chrome-extension](https://assetfeed.com/ai-content-detector/chrome-extension)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/assetfeed-ai-detector/akmckhdgfiabhaglngjgjjbfclabenhg)
 * **Atrium** - Replaces your new tab with slash commands, one search bar, world clocks and links in tabs and folders. Free, open source (MIT), no dependencies.
   * Website: [github.com/dpichler-22/atrium](https://github.com/dpichler-22/atrium)
 * **CareClinic Tracker for Chrome** - Track symptoms, complete medication reminders, and review recent CareClinic trends from Chrome.
@@ -623,9 +626,6 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Table Grabber** - Copies any web table or list as CSV, Markdown, JSON or TSV in one click, handling colspan and rowspan; runs fully locally with no dependencies.
   * Website: [quietstack-labs.github.io/chrome-table-grabber](https://quietstack-labs.github.io/chrome-table-grabber/)
   * Source: [GitHub](https://github.com/quietstack-labs/chrome-table-grabber)
-* **AssetFeed AI Detector** - Checks the page you are reading or the text you select and highlights the parts that read as AI-written; English only, 50 to 30,000 words. Manual checks use credits (free accounts get 100 a month).
-  * Website: [assetfeed.com/ai-content-detector/chrome-extension](https://assetfeed.com/ai-content-detector/chrome-extension)
-  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/assetfeed-ai-detector/akmckhdgfiabhaglngjgjjbfclabenhg)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
