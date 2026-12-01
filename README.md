@@ -143,6 +143,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **BenchFleet Phone Mirror** - Mirror and control an Android phone plugged in by USB in a Chrome tab, using WebUSB and scrcpy.
   * Website: [benchfleet.com](https://benchfleet.com/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hcnjmijkfmhabebacoleiiaeooibaplc)
+* **Cookie Ant** - Export and import cookies by domain as JSON or cookies.txt for yt-dlp, curl and wget. Open source, 100% local.
+  * Website: [gohddev.com](https://www.gohddev.com/cookie-ant/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/kjjchaibjbonaobbgaililcgajlniofd)
+  * Source: [GitHub](https://github.com/gohddev/cookie-ant)
 
 ## Fun
 *Some awesome apps to pass time*
