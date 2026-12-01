@@ -682,6 +682,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [github.com/emirmrkaljevic/shrinkwatch-eu](https://github.com/emirmrkaljevic/shrinkwatch-eu)
   * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/shrinkwatch-eu/)
 
+* **RestockCheck** - Checks Apple Store pickup stock locally in your browser and sends an instant notification with sound when your chosen model restocks. Free, no account required.
+  * Website: [restockcheck.com](https://restockcheck.com/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/odpppmkaeifciiahdneccibdigdkjfnh)
+
 ## Social & Communication
 *Facebook, Twitter, Google+, Pinterest and so on..*
 
