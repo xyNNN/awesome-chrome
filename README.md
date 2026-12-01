@@ -766,6 +766,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Watchbear** - Watch party extension for watching YouTube and other videos together in sync, with live chat and reactions in a side panel.
   * Website: [watchbear.net](https://watchbear.net)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/watchbear-watch-together/ldegfikaldilbcpgmiopdnnhpkpcnepn)
+* **Creel** - Exports your X (Twitter) bookmarks with folders, likes, posts, followers and lists to CSV, Excel and JSON, locally in your browser. Free up to 1,000 records per export; paid plans are one-time.
+  * Website: [ensoullab.com/extensions/creel](https://ensoullab.com/extensions/creel)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/beildllmkhjnebibpaenchhkoalacgkk)
 
 
 ## Sports
