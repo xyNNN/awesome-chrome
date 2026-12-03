@@ -640,6 +640,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Table Grabber** - Copies any web table or list as CSV, Markdown, JSON or TSV in one click, handling colspan and rowspan; runs fully locally with no dependencies.
   * Website: [quietstack-labs.github.io/chrome-table-grabber](https://quietstack-labs.github.io/chrome-table-grabber/)
   * Source: [GitHub](https://github.com/quietstack-labs/chrome-table-grabber)
+* **AdScope** - Export Meta Ad Library ads, unwrapped landing URLs (no l.facebook.com redirects), and creative MP4/image assets locally with zero Facebook cookies. Free 20 ads per sweep.
+  * Website: [tools.intellifin.org/adscope](https://tools.intellifin.org/adscope)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/jmigcgdcpoghgkbokfelloifipklndbf)
+  * Source: [github.com/luxiaolei/meta-ad-library-csv-toolkit](https://github.com/luxiaolei/meta-ad-library-csv-toolkit)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
