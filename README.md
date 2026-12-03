@@ -696,6 +696,11 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [restockcheck.com](https://restockcheck.com/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/odpppmkaeifciiahdneccibdigdkjfnh)
 
+* **ASINPulse** - Bulk export Amazon search, storefront, BSR, pricing, and customer reviews up to 50 pages directly in Chrome to CSV/JSON. Free 20 records per sweep, no account needed.
+  * Website: [tools.intellifin.org/asinpulse](https://tools.intellifin.org/asinpulse)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gcjhpekakbcemolnbmplaaaankbhdmoi)
+  * Source: [github.com/luxiaolei/amazon-asin-bsr-fee-auditor](https://github.com/luxiaolei/amazon-asin-bsr-fee-auditor)
+
 ## Social & Communication
 *Facebook, Twitter, Google+, Pinterest and so on..*
 
