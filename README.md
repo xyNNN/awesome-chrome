@@ -650,6 +650,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [tools.intellifin.org/adscope](https://tools.intellifin.org/adscope)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/jmigcgdcpoghgkbokfelloifipklndbf)
   * Source: [github.com/luxiaolei/meta-ad-library-csv-toolkit](https://github.com/luxiaolei/meta-ad-library-csv-toolkit)
+* **AI Job Copilot by Tivrin** - 1-click AI job application autofill, tailored resumes, grounded inline answer writer, and automatic tracker across Workday, Greenhouse, and company careers sites.
+  * Website: [tivrin.com/extension](https://tivrin.com/extension)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
