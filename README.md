@@ -150,6 +150,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [gohddev.com](https://www.gohddev.com/cookie-ant/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/kjjchaibjbonaobbgaililcgajlniofd)
   * Source: [GitHub](https://github.com/gohddev/cookie-ant)
+* **Header Switch** - Add, change or remove HTTP request and response headers with switchable profiles. Works only on sites you allow, no tracking.
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/aokpkheeibbilgajiphdipgaihcpiggd)
 
 ## Fun
 *Some awesome apps to pass time*
