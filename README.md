@@ -404,6 +404,11 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/homepage-os/)
   * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/apjbdkedomhbdmknfhcfiniipcjedibc)
   * Source: [GitHub](https://github.com/chengmarc/chengmarc.github.io)
+* **Hoome** - Replaces your new tab with shortcuts in folders and a Dock, instant search, animated backgrounds and widgets. Free, no account, no ads, with a paid Premium version.
+  * Website: [hoome.dev](https://hoome.dev)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/fhidffngmbfjbkojchaflhkpkccehill)
+  * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/hoome/)
+  * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/coecimclnlieoibbjhdhdffohgcmmgjo)
 * **KeepThread** - Syncs ChatGPT, Claude, Gemini and other AI chats into a local Obsidian vault without overwriting your own notes. Free, with a paid Pro version.
   * Website: [keepthread.jianlanzhiwei.com](https://keepthread.jianlanzhiwei.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mgoimbdbkbfkkobhbbfflmhjklfppkaf)
