@@ -330,6 +330,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/assetfeed-ai-detector/akmckhdgfiabhaglngjgjjbfclabenhg)
 * **Atrium** - Replaces your new tab with slash commands, one search bar, world clocks and links in tabs and folders. Free, open source (MIT), no dependencies.
   * Website: [github.com/dpichler-22/atrium](https://github.com/dpichler-22/atrium)
+* **Bookmark Health Master** - Local-first Chrome SidePanel extension (MV3) for dead link checks (HEAD, Range-GET and Cloudflare DoH), 16 cloud and dev ecosystem auto-clustering, folder protection and one-click atomic rollback. MIT, freemium, no account or telemetry.
+  * Website: [bhm.geoscore.help](https://bhm.geoscore.help/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nomieaphhhhhikklfhmhhjcdgicaikgn)
+  * Source: [GitHub](https://github.com/qq136692547-cmyk/bookmark-health-master)
 * **CareClinic Tracker for Chrome** - Track symptoms, complete medication reminders, and review recent CareClinic trends from Chrome.
   * Website: [careclinic.io](https://careclinic.io)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hmbpfjdbcckaniiehodjdgbhhghpaeok)
