@@ -176,6 +176,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **BelliedMonkey Translator** - GPL-3.0 open-source bilingual page translation that keeps the original paragraph with the translation underneath, plus dual video subtitles when a caption track exists; optional bring-your-own-key.
   * Website: [belliedmonkey.cc](https://belliedmonkey.cc)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ilnmffeejeohomjelipejdldhkjeoinf)
+* **Bubble Translate** - Open-source (MIT) manga translator: press one key and the page is translated inside its own speech bubbles, on any site including canvas readers. Bring your own Gemini, DeepSeek or OpenAI-compatible key; no server, no tracking.
+  * Website: [github.com/Huuuuung/bubble-translate](https://github.com/Huuuuung/bubble-translate)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/fkmocdjmcokodbafkipdeokeammbbjnc)
 * **EarDub** - Turns YouTube captions into a synced AI voice-over in your language, with 75 dubbing languages and bilingual subtitles.
   * Website: [eardub.com](https://www.eardub.com/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/jmlcanhchdeaepjfgdefjmbfmlkfhpeh)
