@@ -723,6 +723,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **RestockCheck** - Checks Apple Store pickup stock locally in your browser and sends an instant notification with sound when your chosen model restocks. Free, no account required.
   * Website: [restockcheck.com](https://restockcheck.com/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/odpppmkaeifciiahdneccibdigdkjfnh)
+* **BrickTrack** - Shows the price history of a LEGO set on its LEGO.com page and emails you when the price drops, reaches your target or the set is back in stock. LEGO.com in the US, UK, Germany and France. Free for 50 sets, account required.
+  * Website: [bricktrack.dev](https://www.bricktrack.dev)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/menclnbdnnppakpppdjjlgdhcaeiibab)
 
 * **ASINPulse** - Bulk export Amazon search, storefront, BSR, pricing, and customer reviews up to 50 pages directly in Chrome to CSV/JSON. Free 20 records per sweep, no account needed.
   * Website: [tools.intellifin.org/asinpulse](https://tools.intellifin.org/asinpulse)
