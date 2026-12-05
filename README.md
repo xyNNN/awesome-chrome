@@ -524,6 +524,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **SupWriter** - Humanize, paraphrase and grammar-check text on any page, with a per-sentence AI score, in 50+ languages.
   * Website: [supwriter.com](https://supwriter.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nheagnfbfogjlnelhbliickieocnheai)
+* **Tab Shoebox** - Saves your open tabs in one click and keeps automatic local backups, a 7-day trash and OneTab import. Free, no account, nothing leaves your device. Not on the Chrome Web Store yet; install it from the GitHub release.
+  * Website: [markobonna.github.io/tab-ark](https://markobonna.github.io/tab-ark/)
 * **Tab Suspender** - Suspends inactive tabs to free memory. Skips the active tab, pinned tabs, tabs playing audio and tabs with unsaved form input. MV3, MIT, no network requests.
   * Website: [github.com/theluckystrike/tab-suspender-chrome-extension](https://github.com/theluckystrike/tab-suspender-chrome-extension)
 * **TabBunker** - Tab manager that saves the tabs you pick on your device and writes a JSON backup file to Downloads that stays after uninstalling. No account, MIT.
