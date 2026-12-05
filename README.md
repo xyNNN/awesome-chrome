@@ -688,6 +688,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gsc-vault-%E2%80%93-google-indexi/hjakhbgnfhibcoglhfdcmfjeebakfkhn)
 * **Sourcepick** - One-click site filters for Google, Bing, DuckDuckGo and Brave Search: search only the forums, Reddit, Q&A and review sites you choose.
   * Website: [github.com/dooly6276/sourcepick](https://github.com/dooly6276/sourcepick)
+* **Citemark** - One click on a ChatGPT or Claude answer shows every product it names, whether yours is there and at what rank, and the pages it cites. On any website, it shows whether robots.txt blocks AI search, with the fix. Free, no account.
+  * Website: [citemark.io](https://citemark.io/chrome-extension)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/citemark-ai-seo-checker-c/bdapiknjihioogagkcijigjidjdljelj)
 
 ## Shopping
 *Online shopping can be an addiction*
