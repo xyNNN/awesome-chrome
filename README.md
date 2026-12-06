@@ -741,6 +741,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [tools.intellifin.org/asinpulse](https://tools.intellifin.org/asinpulse)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gcjhpekakbcemolnbmplaaaankbhdmoi)
   * Source: [github.com/luxiaolei/amazon-asin-bsr-fee-auditor](https://github.com/luxiaolei/amazon-asin-bsr-fee-auditor)
+* **Asin** - Shows the price history of an Amazon product under its price and emails you when it drops, reaches your target or is back in stock. Works on 11 Amazon stores. Free for 50 products, account required.
+  * Website: [asin.dev](https://www.asin.dev)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ebchkpfknbfgjlopagdgfaghfnpmbbmo)
 
 ## Social & Communication
 *Facebook, Twitter, Google+, Pinterest and so on..*
