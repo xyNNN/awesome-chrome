@@ -587,6 +587,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [funcove.dev/watchhighlights](https://funcove.dev/watchhighlights/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/watch-youtube-highlights/gjgafcgbbiofiggblecfihaklidijjdf)
   * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/watchhighlights-for-youtube/)
+* **WAV Exporter for Suno** - Exports your own Suno songs as lossless WAV files, a whole workspace at a time, with each song's prompt, lyrics and settings saved beside it. Free, open source (MIT).
+  * Website: [github.com/romanticamaj/suno-toolkits](https://github.com/romanticamaj/suno-toolkits)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/wav-exporter-for-suno/jhaellkdpkjjhehlkbnkngmdkeahpnne)
 * **Word Counter Plus** - A simple and accurate word counter.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/word-counter-plus/ockonfdfcanonnajjchhapbiahlhjeej)
 * **Yellow Tomato** - Pomodoro timer that blocks the sites you pick during focus sessions, with tasks, focus sounds, streaks and stats. Free, no account.
