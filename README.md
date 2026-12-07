@@ -152,6 +152,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Source: [GitHub](https://github.com/gohddev/cookie-ant)
 * **Header Switch** - Add, change or remove HTTP request and response headers with switchable profiles. Works only on sites you allow, no tracking.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/aokpkheeibbilgajiphdipgaihcpiggd)
+* **OctoCheck** - Checks whether ChatGPT, Perplexity and Google AI Overviews can read and cite the page you are on: AI crawler access, llms.txt, structured data and content signals, with a score and fixes.
+  * Website: [octocheck.ai](https://octocheck.ai/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/kiahpepighfkehipbaicbglhocidhmgc)
 
 ## Fun
 *Some awesome apps to pass time*
