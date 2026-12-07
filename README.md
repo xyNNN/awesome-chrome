@@ -872,6 +872,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mpceklcidiadoneogfmpkjpadihmlcjd)
 * **Solana Rent & Rug Shield** - Inspects Solana token contracts before swaps for mint/freeze authority, liquidity, and honeypot risks, and scans wallets for reclaimable empty token account rent.
   * Website: [rentandrugshield.com](https://rentandrugshield.com/)
+* **Scanify Web Guardian** - Shows risk scores beside links in Chrome, including Gmail and Outlook. A free Scanify account includes 1,000 free API credits as a one-time allowance.
+  * Website: [scanify.to/extension](https://scanify.to/extension)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/scanify-web-guardian/iiailphaegkfbdjfbelkpfeciakdcobf)
 
 ## Authors
 
