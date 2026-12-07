@@ -776,6 +776,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **WipeTok** - Helps TikTok users scan, review, and remove reposts in controlled batches.
   * Website: [wipetok.com](https://wipetok.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/bilpjdnkjfanakkmhjchabiaajghfbja)
+* **UnReposter** - Removes your TikTok reposts in bulk.
+  * Website: [unreposter.com](https://unreposter.com)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nhmpbbpmbfnllcfafikcdiheoeafooba)
 * **Scrupp** - #1 Sales Navigator Scraper — exports 2,500 LinkedIn / Sales Navigator leads per search to CSV with verified work emails and direct phones. Free plan included.
   * Website: [scrupp.com](https://scrupp.com/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/jkjncafjiaikoihdaejkdeimnbjdmbfp)
