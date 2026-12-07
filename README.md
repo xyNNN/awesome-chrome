@@ -716,6 +716,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Outfit Lens** - Detects the clothing items in a photo and shows similar products from online stores in a side panel. Free.
   * Website: [outfitlens.com](https://outfitlens.com/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/faakpocohdbfhlhdkjoimkmggbaafpem)
+* **ZalTrack** - Shows the price history of a Zalando item on its page and emails you when the price drops, reaches your target or the item is back in stock. Zalando in Germany, France, Italy, Spain and the UK. Free for 50 items, account required.
+  * Website: [zaltrack.dev](https://www.zaltrack.dev)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ondlnpbmoicmflkaephcakohmagcmclj)
 * **Tenmomo Cookie Checker** - Shows whether a Tenmomo cashback cookie is set on the store you are shopping, so you can confirm a purchase will be tracked.
   * Website: [tenmomo.com](https://tenmomo.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mpledkipjcjhkokpbgdmaaacjeamajhn)
