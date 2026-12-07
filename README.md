@@ -152,6 +152,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Source: [GitHub](https://github.com/gohddev/cookie-ant)
 * **Header Switch** - Add, change or remove HTTP request and response headers with switchable profiles. Works only on sites you allow, no tracking.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/aokpkheeibbilgajiphdipgaihcpiggd)
+* **12happy: is this site down?** - Checks the site on your current tab from New York, Amsterdam and Tel Aviv, with the status code and response time from each location, and can add it to 12happy uptime monitoring. Sends only the tab's hostname, only when you click.
+  * Website: [12hpy.com](https://www.12hpy.com)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/12happy-is-this-site-down/akjhkhondbmjcgjmgkmidcdajijfegag)
 
 ## Fun
 *Some awesome apps to pass time*
