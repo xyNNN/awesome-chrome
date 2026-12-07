@@ -835,6 +835,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Creel** - Exports your X (Twitter) bookmarks with folders, likes, posts, followers and lists to CSV, Excel and JSON, locally in your browser. Free up to 1,000 records per export; paid plans are one-time.
   * Website: [ensoullab.com/extensions/creel](https://ensoullab.com/extensions/creel)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/beildllmkhjnebibpaenchhkoalacgkk)
+* **Emojery** - Adds 600+ emoji reactions beside the Like, Star and vote buttons on supported websites, with public counts anyone can recount.
+  * Website: [emojery.app](https://emojery.app)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nlkebphkgappggophjobchogdmdiaajd)
 
 
 ## Sports
