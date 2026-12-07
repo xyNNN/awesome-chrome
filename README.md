@@ -705,6 +705,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **CardDeals** - Automatically finds verified discount gift cards at checkout to save 5% to 15% across 1,000+ top stores.
   * Website: [carddeals.co](https://carddeals.co)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/lhpadmkgboajeocdmbcifgclampmjolo)
+* **Waltrack** - Shows the price history of a Walmart product on its page and emails you when the price drops, reaches your target or the product is back in stock. Works on walmart.com in US dollars. Free for 50 products, account required.
+  * Website: [waltrack.dev](https://www.waltrack.dev)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/dhnloohfjihkjjjhdlflogelbkccdijh)
 * **Subwatch** - Turn subscription chaos into financial harmony.
   * Website: [subwatch.co](https://subwatch.co)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/fnbokglphlnngocknlhgbjcpgjjboeie)
