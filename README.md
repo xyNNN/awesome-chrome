@@ -299,6 +299,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 ## Productivity
 *Apps to improve your productivity during your day*
 
+* **GMapsScraper AI** - Extracts Google Maps business leads (names, phones, emails, ratings) via Chrome extension, REST API, or MCP server for local prospecting.
+  * Website: [gmapsscraper.io](https://gmapsscraper.io)
+  * Source: [GitHub](https://github.com/gmapsscraper/gmapsscraper)
 * **Web2MD** - Converts any web page into clean Markdown for ChatGPT, Claude and Obsidian, removing ads, menus and sidebars.
   * Website: [web2md.org](https://web2md.org)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/web2md-web-to-markdown/ijmgpkkfgpijifldbjafjiapehppcbcn)
