@@ -250,6 +250,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Bellevue** - Hold Alt over a thumbnail to see the full-size original, and view images with zoom, pan and rotate.
   * Website: [getbellevue.com](https://getbellevue.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/pcanfkjoeklodjkejejioenncaihechb)
+* **Save to Refto** - Clip web images, selected areas, and full-page screenshots with source URLs into a local-first Mac visual reference library.
+  * Website: [refto.one/app/extension](https://refto.one/app/extension)
 * **Full Page Screenshot & Screen Recorder** - Full-page screenshots and screen recording with annotation, webcam, and GIF/MP4 export. No watermark.
   * Website: [superchargebrowser.com](https://superchargebrowser.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gebkchfkcnjdflkfdimabihllibgcdhp)
