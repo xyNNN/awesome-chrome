@@ -672,6 +672,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **AI Job Copilot by Tivrin** - 1-click AI job application autofill, tailored resumes, grounded inline answer writer, and automatic tracker across Workday, Greenhouse, and company careers sites.
   * Website: [tivrin.com/extension](https://tivrin.com/extension)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo)
+* **Clickwise Link** - For Clickwise affiliates: see if the store you're on is in your programs, with your rate and codes, and copy your link. Links are affiliate links: Clickwise may earn a commission if you buy through them.
+  * Website: [partners.clickwise.net](https://partners.clickwise.net/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/clickwise-link/oafhldekpbdlbpleijilbggdgembheii)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
