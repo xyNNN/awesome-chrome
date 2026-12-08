@@ -152,6 +152,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Source: [GitHub](https://github.com/gohddev/cookie-ant)
 * **Header Switch** - Add, change or remove HTTP request and response headers with switchable profiles. Works only on sites you allow, no tracking.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/aokpkheeibbilgajiphdipgaihcpiggd)
+* **12happy: is this site down?** - Checks the site on your current tab from New York, Amsterdam and Tel Aviv, with the status code and response time from each location, and can add it to 12happy uptime monitoring. Sends only the tab's hostname, only when you click.
+  * Website: [12hpy.com](https://www.12hpy.com)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/12happy-is-this-site-down/akjhkhondbmjcgjmgkmidcdajijfegag)
 * **OctoCheck** - Checks whether ChatGPT, Perplexity and Google AI Overviews can read and cite the page you are on: AI crawler access, llms.txt, structured data and content signals, with a score and fixes.
   * Website: [octocheck.ai](https://octocheck.ai/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/kiahpepighfkehipbaicbglhocidhmgc)
@@ -250,6 +253,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Bellevue** - Hold Alt over a thumbnail to see the full-size original, and view images with zoom, pan and rotate.
   * Website: [getbellevue.com](https://getbellevue.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/pcanfkjoeklodjkejejioenncaihechb)
+* **Save to Refto** - Clip web images, selected areas, and full-page screenshots with source URLs into a local-first Mac visual reference library.
+  * Website: [refto.one/app/extension](https://refto.one/app/extension)
 * **Full Page Screenshot & Screen Recorder** - Full-page screenshots and screen recording with annotation, webcam, and GIF/MP4 export. No watermark.
   * Website: [superchargebrowser.com](https://superchargebrowser.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gebkchfkcnjdflkfdimabihllibgcdhp)
@@ -326,7 +331,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Altyst** - Sends the commercial real estate listing you are viewing to a full underwriting model in one click.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/altyst/dnikmojflfeemmggmgdoilcanhlkdkee)
 * **arc-next** - Arc-style Favorites, Spaces and a command bar on Chrome's native vertical tabs, with auto-closing idle tabs and Arc import. Free, open source (MIT), no account.
-  * Website: [talkwithkeyboard.github.io/arc-next](https://talkwithkeyboard.github.io/arc-next/)
+  * Website: [arcnext.cc](https://arcnext.cc/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/arc-next/pdjfhfbahgalbcpabpghbhobacmimjbk)
 * **AssetFeed AI Detector** - Checks the page you are reading or the text you select and highlights the parts that read as AI-written; English only, 50 to 30,000 words. Manual checks use credits (free accounts get 100 a month).
   * Website: [assetfeed.com/ai-content-detector/chrome-extension](https://assetfeed.com/ai-content-detector/chrome-extension)
