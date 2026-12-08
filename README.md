@@ -328,7 +328,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Altyst** - Sends the commercial real estate listing you are viewing to a full underwriting model in one click.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/altyst/dnikmojflfeemmggmgdoilcanhlkdkee)
 * **arc-next** - Arc-style Favorites, Spaces and a command bar on Chrome's native vertical tabs, with auto-closing idle tabs and Arc import. Free, open source (MIT), no account.
-  * Website: [talkwithkeyboard.github.io/arc-next](https://talkwithkeyboard.github.io/arc-next/)
+  * Website: [arcnext.cc](https://arcnext.cc/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/arc-next/pdjfhfbahgalbcpabpghbhobacmimjbk)
 * **AssetFeed AI Detector** - Checks the page you are reading or the text you select and highlights the parts that read as AI-written; English only, 50 to 30,000 words. Manual checks use credits (free accounts get 100 a month).
   * Website: [assetfeed.com/ai-content-detector/chrome-extension](https://assetfeed.com/ai-content-detector/chrome-extension)
