@@ -852,7 +852,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Emojery** - Adds 600+ emoji reactions beside the Like, Star and vote buttons on supported websites, with public counts anyone can recount.
   * Website: [emojery.app](https://emojery.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nlkebphkgappggophjobchogdmdiaajd)
-
+* **FB-Bulk-Unfriend** - Lightweight Manifest V3 extension that adds selection checkboxes and a floating control panel to Facebook's Friends page to batch-remove multiple friends.
+    - Website: [https://github.com](https://github.com)
 
 ## Sports
 *Keep on track with your favorite sports club*
