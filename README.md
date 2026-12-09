@@ -758,6 +758,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Alder** - Checks whether a store owes you money because a price dropped after you bought, with your deadline and a ready-to-send request. On a product page it shows which store refunds price drops. Target, Best Buy, Costco.com and Home Depot. Free, no account, only reads a page when you click it.
   * Website: [alder-money.vercel.app](https://alder-money.vercel.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hhdmbpmdljflccllalpfecojopjhmmnp)
+* **LookPose AI** - Virtual try-on in a browser side panel: puts a garment from a product page onto a model or your own photo, with pose, garment and model reference slots. Free with 3 credits per day, no card required.
+  * Website: [lookposeai.com](https://lookposeai.com/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/cmiknnadbojpdnokmikbogcpfleejicn)
 
 ## Social & Communication
 *Facebook, Twitter, Google+, Pinterest and so on..*
