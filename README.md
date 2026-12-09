@@ -155,6 +155,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **12happy: is this site down?** - Checks the site on your current tab from New York, Amsterdam and Tel Aviv, with the status code and response time from each location, and can add it to 12happy uptime monitoring. Sends only the tab's hostname, only when you click.
   * Website: [12hpy.com](https://www.12hpy.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/12happy-is-this-site-down/akjhkhondbmjcgjmgkmidcdajijfegag)
+* **OctoCheck** - Checks whether ChatGPT, Perplexity and Google AI Overviews can read and cite the page you are on: AI crawler access, llms.txt, structured data and content signals, with a score and fixes.
+  * Website: [octocheck.ai](https://octocheck.ai/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/kiahpepighfkehipbaicbglhocidhmgc)
 
 ## Fun
 *Some awesome apps to pass time*
