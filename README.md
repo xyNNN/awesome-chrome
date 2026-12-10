@@ -505,6 +505,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Perfect Clock** - World clock in the side panel that shows your calendar events on the timelines of your cities.
   * Website: [perfectclock.cc](https://perfectclock.cc)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/oecbfdgpeigoogoehhkffgpnmiepeefe)
+* **Pine Shortcut** - Text expander that turns short abbreviations like /thanks into full sentences in any text box, with fill-in fields, folders and team sharing. Free plan with 5 snippets, paid Pro.
+  * Website: [pineshortcut.com](https://pineshortcut.com/en)
+  * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/pbabiklolpaddkkhedinkflhhdoeogjf)
 * **QC Smart Reader** - Captures web pages, PDFs, and public YouTube captions into a local evidence graph with exact-quote claim review.
   * Website: [github.com/vyang472/qc-smart-reader-extension](https://github.com/vyang472/qc-smart-reader-extension)
 * **QRdx** - Shows a styled QR code for the current tab, a link, an image or selected text, with PNG and SVG downloads.
