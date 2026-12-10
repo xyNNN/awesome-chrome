@@ -775,6 +775,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **LookPose AI** - Virtual try-on in a browser side panel: puts a garment from a product page onto a model or your own photo, with pose, garment and model reference slots. Free with 3 credits per day, no card required.
   * Website: [lookposeai.com](https://lookposeai.com/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/cmiknnadbojpdnokmikbogcpfleejicn)
+* **PodProfit & Resize Guard** - Etsy and print-on-demand profit calculator, 300-DPI PNG resizer, and trademark risk scanner running locally in Chrome. Free toolkit with optional Pro upgrade.
+  * Website: [tryouraitools.com](https://tryouraitools.com)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/eenoeaknlidiefhnhkejkbecoekdgooe)
 
 ## Social & Communication
 *Facebook, Twitter, Google+, Pinterest and so on..*
