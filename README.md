@@ -690,7 +690,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Source: [github.com/luxiaolei/meta-ad-library-csv-toolkit](https://github.com/luxiaolei/meta-ad-library-csv-toolkit)
 * **AI Job Copilot by Tivrin** - 1-click AI job application autofill, tailored resumes, grounded inline answer writer, and automatic tracker across Workday, Greenhouse, and company careers sites.
   * Website: [tivrin.com/extension](https://tivrin.com/extension)
-  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo)
+    * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo)
+* **TypeCrux** - private, local-first text expander for Chrome. Snippets are stored only on your device; no account, no cloud, no tracking.
+  * Website: [rahakit.com/typecrux](https://rahakit.com/typecrux/)
+  * Chrome Web Store: [Chrome Web Store](https://chrome.google.com/webstore/detail/kanlelpknhnoioojoichlnclldmnfedi)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
