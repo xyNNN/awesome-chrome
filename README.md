@@ -45,6 +45,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/elifhakcjgalahccnjkneoccemfahfoa)
 * **MD Publisher** - Manifest V3 browser extension rendering Markdown in WeChat Official Account styles with one-click clean copy for Zhihu and Juejin.
   * Website: [alapha888.github.io/md-publisher-extension](https://alapha888.github.io/md-publisher-extension/)
+* **PageToMD** - Save any web page as clean Markdown, with special handling for WeChat articles (mp.weixin.qq.com) that generic readability extractors mostly miss. Fully local: no account, no uploads, no telemetry.
+  * Website: [alapha888.github.io/muse-plugins](https://alapha888.github.io/muse-plugins/)
+  * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/oeffejidgackdoldkcnkekgbmcpmbmdd)
 
 ## By Google
 *Awesome extensions from the creators*
