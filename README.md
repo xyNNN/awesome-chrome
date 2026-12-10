@@ -516,6 +516,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/kbmfpngjjgdllneeigpgjifpgocmfgmb)
 * **RemoteHunt** - Shows if a remote job can hire in your country and how well your resume fits; fills application forms but never submits.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hndndpgkabpgbejjkhhnofnjidbhdoam)
+* **Save to 1234asdf** - Saves the current article with one shortcut, then pulls out its key points and shows the exact line of the original each point came from; saved articles are searchable by what they said.
+  * Website: [1234asdf.com](https://1234asdf.com/?utm_source=awesome-chrome&utm_medium=referral&utm_campaign=directories)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/save-to-1234asdf/mkakbhiancilgamehdibeegcmammhhgj)
 * **Session Buddy** - Manage Browser Tabs and Bookmarks with Ease.
   * Website: [sessionbuddy.com](https://sessionbuddy.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/edacconmaakjimmfgnblocblbcdcpbko)
