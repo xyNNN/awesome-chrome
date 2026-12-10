@@ -158,6 +158,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **OctoCheck** - Checks whether ChatGPT, Perplexity and Google AI Overviews can read and cite the page you are on: AI crawler access, llms.txt, structured data and content signals, with a score and fixes.
   * Website: [octocheck.ai](https://octocheck.ai/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/kiahpepighfkehipbaicbglhocidhmgc)
+* **SEO & GEO Auditor** - Open-source (MIT) Manifest V3 extension comparing live rendered DOM against raw server HTML across 13 Google, Bing, and AI search checks, with inline fix code, whole-site scans, and 30-day AI growth plans. Runs locally, no tracking.
+  * Website: [github.com/Alexanderhe1212/open-backlink-kit](https://github.com/Alexanderhe1212/open-backlink-kit)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/seo-geo-auditor/cjihiidjikglbemcjnkmfgnmgihmkcfo)
+  * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/oieodonoblikabakfalmghlnjcinohnn)
 
 ## Fun
 *Some awesome apps to pass time*
