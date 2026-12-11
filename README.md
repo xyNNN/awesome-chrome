@@ -162,6 +162,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [github.com/Alexanderhe1212/open-backlink-kit](https://github.com/Alexanderhe1212/open-backlink-kit)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/seo-geo-auditor/cjihiidjikglbemcjnkmfgnmgihmkcfo)
   * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/oieodonoblikabakfalmghlnjcinohnn)
+* **Mobile Viewer** - Compare one desktop page with up to five phone or tablet previews in Chrome, sync scrolling, and capture PNG screenshots or video.
+  * Website: [mobileviewer.app](https://mobileviewer.app/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mobile-viewer/djnheemlfdiiajiefcjppfidbcahibpp)
 
 ## Fun
 *Some awesome apps to pass time*
