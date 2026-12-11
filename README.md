@@ -701,6 +701,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [tivrin.com/extension](https://tivrin.com/extension)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo)
 
+* **500Toolbox Instant Tools** - Opens a palette of 500+ free online tools from any tab, with search, favourites, recent tools and a full-page screenshot tool.
+  * Website: [500toolbox.com](https://www.500toolbox.com/)
+  *  Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/500toolbox-instant-tools/cgecinliplcffjooacibljcgdedpbhbg)
+
 ## Search Tools
 *You search for something? Looking here for your tools*
 
