@@ -312,7 +312,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 *Apps to improve your productivity during your day*
 
 * **AI Chat Folders** - Adds folders and sub-folders to ChatGPT, Claude and Gemini chats, with search and single-chat export to a document file or PDF. Free for up to 5 folders, with a paid Pro plan.
-  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/folders-for-chatgpt-claud/aicnkbagjhkpojhblbhpeonhbcahiebi?utm_source=github_list&utm_medium=listing&utm_campaign=ext-channels)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/folders-for-chatgpt-claud/aicnkbagjhkpojhblbhpeonhbcahiebi)
 * **Claudbar** - AI sidebar assistant that chats about the current page, summarizes and translates, creates documents and images, and can browse with an agent that asks permission before sending, posting or paying.
   * Website: [claudbar.com](https://claudbar.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/claudbar/ejgfeacohkfpfikcfjnhabbdddmihffj)
@@ -465,7 +465,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/localix-grammar/jjknmlcmaipahifkabacpoppicimkfcj)
 * **LucidRows** - Click one item in a list or table and it collects every matching row, even across pages, then exports to CSV, Excel (.xlsx) or JSON. Free, no code, no account, runs locally.
   * Website: [lucidrows.com](https://lucidrows.com/?utm_source=github&utm_medium=directory&utm_campaign=awesome-chrome)
-  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/lucidrows/leehomocpccgghcibfnapadclololioh?utm_source=github&utm_medium=directory&utm_campaign=awesome-chrome)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/lucidrows/leehomocpccgghcibfnapadclololioh)
 * **Lumno** - Command bar and new tab page that searches open tabs, bookmarks and history with Ctrl/Cmd+Shift+K. Free, open source (GPL-3.0) and no account needed.
   * Website: [lumno.kubai.design](https://lumno.kubai.design/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nggfkkbmogmadfoikakkfegkoilfcfao)
