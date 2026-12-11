@@ -853,7 +853,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [emojery.app](https://emojery.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nlkebphkgappggophjobchogdmdiaajd)
 * **FB-Bulk-Unfriend** - Lightweight Manifest V3 extension that adds selection checkboxes and a floating control panel to Facebook's Friends page to batch-remove multiple friends.
-  * Website: [shindepankaj/FB-Bulk-Unfriend](https://github.com/shindepankaj/FB-Bulk-Unfriend)
+  * Website: [github.com/shindepankaj/FB-Bulk-Unfriend](https://github.com/shindepankaj/FB-Bulk-Unfriend)
 
 
 ## Sports
