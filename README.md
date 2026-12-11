@@ -245,6 +245,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **WordLinea** - Dual subtitles on YouTube, Netflix and other video sites; a word you look up in them is saved with its line and the exact second, then comes back as a review question.
   * Website: [wordlinea.com](https://wordlinea.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/madndjlafpnkafpncinepeabdeokcpfd)
+* **YTVT** - Real-time AI voice dubbing and synced bilingual subtitles for any non-DRM tab (YouTube, livestreams, courses, browser podcasts) without muting the page video or requesting `<all_urls>` host permissions; includes free on-device webpage translation in 20 languages.
+  * Website: [ytvt.app](https://ytvt.app)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ytvt-real-time-audio-vide/dnfbcednhljbicgidnbbgmdilhaepbfj)
+  * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hbncjbkfaicplhbboofodbcgakdoficg)
 * **yunit** - A browser extension that picks unfamiliar words on web pages, shows translations inline as you read, and keeps the words you mark into a personal lexicon.
   * Website: [yunit.app](https://yunit.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/cepakncakkannhhpkihijledpkinnbef)
