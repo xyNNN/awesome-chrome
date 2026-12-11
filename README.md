@@ -873,6 +873,11 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [emojery.app](https://emojery.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nlkebphkgappggophjobchogdmdiaajd)
 
+* **BoBo RedDown (RedNote / Xiaohongshu Downloader)** - One-click watermark-free HD image, Live Photo, and 1080P/4K video downloader for RedNote (Xiaohongshu) with batch folder archiving. Free, 100% local, open source (MIT).
+  * Website: [tihub.com/xhs-download](https://tihub.com/xhs-download)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hpdomiahmefpopmpgcihooocjolkggpl)
+  * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/alonahcfpcofhhkcodhhgfhiifdenlde)
+  * Source: [GitHub](https://github.com/crx8-com/bobo-xiaohongshu-downloader)
 
 ## Sports
 *Keep on track with your favorite sports club*
