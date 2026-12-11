@@ -700,6 +700,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **AI Job Copilot by Tivrin** - 1-click AI job application autofill, tailored resumes, grounded inline answer writer, and automatic tracker across Workday, Greenhouse, and company careers sites.
   * Website: [tivrin.com/extension](https://tivrin.com/extension)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo)
+* **ChatGPT Browser Extension** - Open-source ChatGPT sidebar that uses your own ChatGPT account to answer questions about the page and can click, type and fill forms in your tab, asking before anything final.
+  * Website: [chatgptbrowserextension.com](https://chatgptbrowserextension.com/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/chatgpt-browser-extension/nhddlbkakdlmkogdnmbadepphblklknl)
+  * Source: [GitHub](https://github.com/TaylorHawkes/ChatGPTBrowserExtension)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
