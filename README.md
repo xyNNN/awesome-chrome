@@ -345,6 +345,11 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/assetfeed-ai-detector/akmckhdgfiabhaglngjgjjbfclabenhg)
 * **Atrium** - Replaces your new tab with slash commands, one search bar, world clocks and links in tabs and folders. Free, open source (MIT), no dependencies.
   * Website: [github.com/dpichler-22/atrium](https://github.com/dpichler-22/atrium)
+* **BoBo Speed** - Open-source HTML5 video speed controller (0.1x–16x) with 300% audio boost, night mode compressor, A-B loop, PiP, and customizable shortcuts. Free, ad-free (MIT), 36 languages.
+  * Website: [speed.tihub.com](https://speed.tihub.com/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa)
+  * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/kaephlignbhbmcpgnpnbodnbphehamlh)
+  * Source: [GitHub](https://github.com/crx8-com/bobo-speed)
 * **Bookmark Health Master** - Finds dead links and duplicates in your bookmarks and sorts them into folders, with one-click undo. Free, open source (MIT), no account.
   * Website: [bhm.geoscore.help](https://bhm.geoscore.help/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nomieaphhhhhikklfhmhhjcdgicaikgn)
