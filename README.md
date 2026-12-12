@@ -895,6 +895,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nlkebphkgappggophjobchogdmdiaajd)
 * **FB-Bulk-Unfriend** - Lightweight Manifest V3 extension that adds selection checkboxes and a floating control panel to Facebook's Friends page to batch-remove multiple friends.
   * Website: [github.com/shindepankaj/FB-Bulk-Unfriend](https://github.com/shindepankaj/FB-Bulk-Unfriend)
+* **Social Media Comment Generator** - Adds a Draft button under posts on LinkedIn, Facebook, X and YouTube that writes a short comment or reply into the comment box for you to edit and post yourself. 10 comments a month free, with a paid plan.
+  * Website: [apps.onibaku.co.uk](https://apps.onibaku.co.uk/social-media-comment-generator/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ffmallpmnjkabhcdiphboclnmipgeemh)
+  * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/linkedin-comment-generator/)
 
 
 ## Sports
