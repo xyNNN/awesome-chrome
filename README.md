@@ -708,6 +708,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **AI Job Copilot by Tivrin** - 1-click AI job application autofill, tailored resumes, grounded inline answer writer, and automatic tracker across Workday, Greenhouse, and company careers sites.
   * Website: [tivrin.com/extension](https://tivrin.com/extension)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo)
+* **ThreadDock** - Native Chrome Side Panel (`Alt+Shift+D`) for ChatGPT, Claude, and Google Gemini with a live Table of Contents, unified local color-coded folders, starred turn bookmarks, and 1-click Obsidian Markdown (YAML + LaTeX) and clean PDF export with zero cloud sync.
+  * Website: [juanwar89.github.io/threaddock](https://juanwar89.github.io/threaddock/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ijadecjdcmebdbnaibehngkkmonmhfag)
+  * Source: [github.com/Juanwar89/threaddock](https://github.com/Juanwar89/threaddock)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
