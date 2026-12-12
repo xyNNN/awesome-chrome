@@ -168,6 +168,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **NitroSERP Technical SEO & AI Visibility Inspector** - Free, zero-tracking Manifest V3 inspector for Google SERP pixel widths, JSON-LD structured data, canonicals/hreflang, RFC 9309 AI crawler rules, and `/llms.txt` checks on live pages and `localhost`.
   * Website: [nitroserp.com/tools/technical-seo-audit](https://www.nitroserp.com/tools/technical-seo-audit)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nitroserp-%E2%80%94-technical-seo/komlmacjndhafjfjnfnmpkcdpfoodolc)
+* **Outpublished: Find All Pages on a Website** - Inspect any site's sitemap page count (up to 50,000 URLs), folders, page types, and newest pages, plus the current tab's title, meta description, canonical, and heading outline. Free, no account.
+  * Website: [outpublished.com](https://outpublished.com/tools/find-all-pages-on-a-website)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/abioppceglpipjdejinehhkkcimgimcg)
 
 ## Fun
 *Some awesome apps to pass time*
