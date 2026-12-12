@@ -321,6 +321,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 ## Productivity
 *Apps to improve your productivity during your day*
 
+* **OmniScrobbler** - Open-source browser extension for local viewing and reading history, with optional synchronization to media tracking services (source build).
+  * Website: [github.com/smresponsibilities/omniscrobbler](https://github.com/smresponsibilities/omniscrobbler)
 * **Claudbar** - AI sidebar assistant that chats about the current page, summarizes and translates, creates documents and images, and can browse with an agent that asks permission before sending, posting or paying.
   * Website: [claudbar.com](https://claudbar.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/claudbar/ejgfeacohkfpfikcfjnhabbdddmihffj)
