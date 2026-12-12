@@ -162,6 +162,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [github.com/Alexanderhe1212/open-backlink-kit](https://github.com/Alexanderhe1212/open-backlink-kit)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/seo-geo-auditor/cjihiidjikglbemcjnkmfgnmgihmkcfo)
   * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/oieodonoblikabakfalmghlnjcinohnn)
+* **Mobile Viewer** - Compare one desktop page with up to five phone or tablet previews in Chrome, sync scrolling, and capture PNG screenshots or video.
+  * Website: [mobileviewer.app](https://mobileviewer.app/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mobile-viewer/djnheemlfdiiajiefcjppfidbcahibpp)
 
 ## Fun
 *Some awesome apps to pass time*
@@ -242,9 +245,16 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **WatchTranslate** - Shows original and translated subtitles together on YouTube, X and Bilibili videos, and generates them from speech when a video has no captions.
   * Website: [watchtranslate.com](https://watchtranslate.com/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/watchtranslate/hemeledljbicanlpncljagnllpojjjdo)
+* **WinkLingo** - Free authoritative web dictionary lookup on any page, YouTube dual subtitles, and 333M+ searchable spoken video clips for English learners; free core dictionary with optional Pro plan.
+  * Website: [winklingo.com/en/ext](https://winklingo.com/en/ext)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/winklingo-web-dictionary/dgchaodjkaendleefhfbfekbimigcifm)
 * **WordLinea** - Dual subtitles on YouTube, Netflix and other video sites; a word you look up in them is saved with its line and the exact second, then comes back as a review question.
   * Website: [wordlinea.com](https://wordlinea.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/madndjlafpnkafpncinepeabdeokcpfd)
+* **YTVT** - Real-time AI voice dubbing and synced bilingual subtitles for any non-DRM tab (YouTube, livestreams, courses, browser podcasts) without muting the page video or requesting `<all_urls>` host permissions; includes free on-device webpage translation in 20 languages.
+  * Website: [ytvt.app](https://ytvt.app)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ytvt-real-time-audio-vide/dnfbcednhljbicgidnbbgmdilhaepbfj)
+  * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hbncjbkfaicplhbboofodbcgakdoficg)
 * **yunit** - A browser extension that picks unfamiliar words on web pages, shows translations inline as you read, and keeps the words you mark into a personal lexicon.
   * Website: [yunit.app](https://yunit.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/cepakncakkannhhpkihijledpkinnbef)
@@ -313,6 +323,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 
 * **AI Chat Folders** - Adds folders and sub-folders to ChatGPT, Claude and Gemini chats, with search and single-chat export to a document file or PDF. Free for up to 5 folders, with a paid Pro plan.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/folders-for-chatgpt-claud/aicnkbagjhkpojhblbhpeonhbcahiebi)
+* **OmniScrobbler** - Open-source browser extension for local viewing and reading history, with optional synchronization to media tracking services (source build).
+  * Website: [github.com/smresponsibilities/omniscrobbler](https://github.com/smresponsibilities/omniscrobbler)
 * **Claudbar** - AI sidebar assistant that chats about the current page, summarizes and translates, creates documents and images, and can browse with an agent that asks permission before sending, posting or paying.
   * Website: [claudbar.com](https://claudbar.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/claudbar/ejgfeacohkfpfikcfjnhabbdddmihffj)
@@ -347,6 +359,11 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/assetfeed-ai-detector/akmckhdgfiabhaglngjgjjbfclabenhg)
 * **Atrium** - Replaces your new tab with slash commands, one search bar, world clocks and links in tabs and folders. Free, open source (MIT), no dependencies.
   * Website: [github.com/dpichler-22/atrium](https://github.com/dpichler-22/atrium)
+* **BoBo Speed** - Open-source HTML5 video speed controller (0.1x–16x) with 300% audio boost, night mode compressor, A-B loop, PiP, and customizable shortcuts. Free, ad-free (MIT), 36 languages.
+  * Website: [speed.tihub.com](https://speed.tihub.com/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa)
+  * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/kaephlignbhbmcpgnpnbodnbphehamlh)
+  * Source: [GitHub](https://github.com/crx8-com/bobo-speed)
 * **Bookmark Health Master** - Finds dead links and duplicates in your bookmarks and sorts them into folders, with one-click undo. Free, open source (MIT), no account.
   * Website: [bhm.geoscore.help](https://bhm.geoscore.help/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nomieaphhhhhikklfhmhhjcdgicaikgn)
@@ -693,6 +710,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **AI Job Copilot by Tivrin** - 1-click AI job application autofill, tailored resumes, grounded inline answer writer, and automatic tracker across Workday, Greenhouse, and company careers sites.
   * Website: [tivrin.com/extension](https://tivrin.com/extension)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo)
+* **ThreadDock** - Native Chrome Side Panel (`Alt+Shift+D`) for ChatGPT, Claude, and Google Gemini with a live Table of Contents, unified local color-coded folders, starred turn bookmarks, and 1-click Obsidian Markdown (YAML + LaTeX) and clean PDF export with zero cloud sync.
+  * Website: [juanwar89.github.io/threaddock](https://juanwar89.github.io/threaddock/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ijadecjdcmebdbnaibehngkkmonmhfag)
+  * Source: [github.com/Juanwar89/threaddock](https://github.com/Juanwar89/threaddock)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
@@ -874,6 +895,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Emojery** - Adds 600+ emoji reactions beside the Like, Star and vote buttons on supported websites, with public counts anyone can recount.
   * Website: [emojery.app](https://emojery.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nlkebphkgappggophjobchogdmdiaajd)
+* **FB-Bulk-Unfriend** - Lightweight Manifest V3 extension that adds selection checkboxes and a floating control panel to Facebook's Friends page to batch-remove multiple friends.
+  * Website: [github.com/shindepankaj/FB-Bulk-Unfriend](https://github.com/shindepankaj/FB-Bulk-Unfriend)
 
 
 ## Sports
