@@ -242,6 +242,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **WatchTranslate** - Shows original and translated subtitles together on YouTube, X and Bilibili videos, and generates them from speech when a video has no captions.
   * Website: [watchtranslate.com](https://watchtranslate.com/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/watchtranslate/hemeledljbicanlpncljagnllpojjjdo)
+* **WinkLingo** - Free authoritative web dictionary lookup on any page, YouTube dual subtitles, and 333M+ searchable spoken video clips for English learners; free core dictionary with optional Pro plan.
+  * Website: [winklingo.com/en/ext](https://winklingo.com/en/ext)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/winklingo-web-dictionary/dgchaodjkaendleefhfbfekbimigcifm)
 * **WordLinea** - Dual subtitles on YouTube, Netflix and other video sites; a word you look up in them is saved with its line and the exact second, then comes back as a review question.
   * Website: [wordlinea.com](https://wordlinea.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/madndjlafpnkafpncinepeabdeokcpfd)
