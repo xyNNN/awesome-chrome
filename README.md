@@ -932,6 +932,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Scanify Web Guardian** - Shows risk scores beside links in Chrome, including Gmail and Outlook. A free Scanify account includes 1,000 free API credits as a one-time allowance.
   * Website: [scanify.to/extension](https://scanify.to/extension)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/scanify-web-guardian/iiailphaegkfbdjfbelkpfeciakdcobf)
+* **Cabal Hunter** - Shows who really holds a Solana memecoin, beside the chart on Axiom, GMGN and DexScreener: wallets that bought in the first seconds, holders funded by the same wallet, the dev's launch record, and KOL wallet networks with the transactions that link them.
+  * Website: [cabal-hunter.com/chrome-extension](https://cabal-hunter.com/chrome-extension)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/alkkongloagiciecbehakbjaehmianci)
 
 ## Authors
 
