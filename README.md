@@ -165,6 +165,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Mobile Viewer** - Compare one desktop page with up to five phone or tablet previews in Chrome, sync scrolling, and capture PNG screenshots or video.
   * Website: [mobileviewer.app](https://mobileviewer.app/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mobile-viewer/djnheemlfdiiajiefcjppfidbcahibpp)
+* **NitroSERP Technical SEO & AI Visibility Inspector** - Free, zero-tracking Manifest V3 inspector for Google SERP pixel widths, JSON-LD structured data, canonicals/hreflang, RFC 9309 AI crawler rules, and `/llms.txt` checks on live pages and `localhost`.
+  * Website: [nitroserp.com/tools/technical-seo-audit](https://www.nitroserp.com/tools/technical-seo-audit)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nitroserp-%E2%80%94-technical-seo/komlmacjndhafjfjnfnmpkcdpfoodolc)
 
 ## Fun
 *Some awesome apps to pass time*
