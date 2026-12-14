@@ -204,6 +204,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Fenly** - AI translation extension: translate as you type, auto-translate chats on 8 platforms, and live YouTube subtitle translation in 100+ languages.
   * Website: [fenly.me](https://fenly.me)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/dagjoegkilhcnnamddaoneeabgmioghn)
+* **Hibota** - Shows two subtitles at once on Netflix, YouTube and 200+ sites, including live TV on broadcasters' own sites such as BBC iPlayer. Free without limit where the site already has both subtitles; AI translation and word lookups have a daily free allowance, with an optional Pro plan.
+  * Website: [hibota.com](https://hibota.com)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/fkphmokbhaijppbgkmhdednhlajbaeko)
 * **Interline** - Open-source bilingual webpage translation, selected-text lookup, and in-place draft translation with optional AI models.
   * Website: [github.com/eigenlux-ai/interline-translator](https://github.com/eigenlux-ai/interline-translator)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mcefogikngeheopmdmaapfgpnnlgcoid)
