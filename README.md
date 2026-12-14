@@ -155,6 +155,19 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **12happy: is this site down?** - Checks the site on your current tab from New York, Amsterdam and Tel Aviv, with the status code and response time from each location, and can add it to 12happy uptime monitoring. Sends only the tab's hostname, only when you click.
   * Website: [12hpy.com](https://www.12hpy.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/12happy-is-this-site-down/akjhkhondbmjcgjmgkmidcdajijfegag)
+* **OctoCheck** - Checks whether ChatGPT, Perplexity and Google AI Overviews can read and cite the page you are on: AI crawler access, llms.txt, structured data and content signals, with a score and fixes.
+  * Website: [octocheck.ai](https://octocheck.ai/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/kiahpepighfkehipbaicbglhocidhmgc)
+* **SEO & GEO Auditor** - Open-source (MIT) Manifest V3 extension comparing live rendered DOM against raw server HTML across 13 Google, Bing, and AI search checks, with inline fix code, whole-site scans, and 30-day AI growth plans. Runs locally, no tracking.
+  * Website: [github.com/Alexanderhe1212/open-backlink-kit](https://github.com/Alexanderhe1212/open-backlink-kit)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/seo-geo-auditor/cjihiidjikglbemcjnkmfgnmgihmkcfo)
+  * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/oieodonoblikabakfalmghlnjcinohnn)
+* **Mobile Viewer** - Compare one desktop page with up to five phone or tablet previews in Chrome, sync scrolling, and capture PNG screenshots or video.
+  * Website: [mobileviewer.app](https://mobileviewer.app/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mobile-viewer/djnheemlfdiiajiefcjppfidbcahibpp)
+* **NitroSERP Technical SEO & AI Visibility Inspector** - Free, zero-tracking Manifest V3 inspector for Google SERP pixel widths, JSON-LD structured data, canonicals/hreflang, RFC 9309 AI crawler rules, and `/llms.txt` checks on live pages and `localhost`.
+  * Website: [nitroserp.com/tools/technical-seo-audit](https://www.nitroserp.com/tools/technical-seo-audit)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nitroserp-%E2%80%94-technical-seo/komlmacjndhafjfjnfnmpkcdpfoodolc)
 
 ## Fun
 *Some awesome apps to pass time*
@@ -191,6 +204,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Fenly** - AI translation extension: translate as you type, auto-translate chats on 8 platforms, and live YouTube subtitle translation in 100+ languages.
   * Website: [fenly.me](https://fenly.me)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/dagjoegkilhcnnamddaoneeabgmioghn)
+* **Hibota** - Shows two subtitles at once on Netflix, YouTube and 200+ sites, including live TV on broadcasters' own sites such as BBC iPlayer. Free without limit where the site already has both subtitles; AI translation and word lookups have a daily free allowance, with an optional Pro plan.
+  * Website: [hibota.com](https://hibota.com)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/fkphmokbhaijppbgkmhdednhlajbaeko)
 * **Interline** - Open-source bilingual webpage translation, selected-text lookup, and in-place draft translation with optional AI models.
   * Website: [github.com/eigenlux-ai/interline-translator](https://github.com/eigenlux-ai/interline-translator)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mcefogikngeheopmdmaapfgpnnlgcoid)
@@ -235,9 +251,16 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **WatchTranslate** - Shows original and translated subtitles together on YouTube, X and Bilibili videos, and generates them from speech when a video has no captions.
   * Website: [watchtranslate.com](https://watchtranslate.com/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/watchtranslate/hemeledljbicanlpncljagnllpojjjdo)
+* **WinkLingo** - Free authoritative web dictionary lookup on any page, YouTube dual subtitles, and 333M+ searchable spoken video clips for English learners; free core dictionary with optional Pro plan.
+  * Website: [winklingo.com/en/ext](https://winklingo.com/en/ext)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/winklingo-web-dictionary/dgchaodjkaendleefhfbfekbimigcifm)
 * **WordLinea** - Dual subtitles on YouTube, Netflix and other video sites; a word you look up in them is saved with its line and the exact second, then comes back as a review question.
   * Website: [wordlinea.com](https://wordlinea.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/madndjlafpnkafpncinepeabdeokcpfd)
+* **YTVT** - Real-time AI voice dubbing and synced bilingual subtitles for any non-DRM tab (YouTube, livestreams, courses, browser podcasts) without muting the page video or requesting `<all_urls>` host permissions; includes free on-device webpage translation in 20 languages.
+  * Website: [ytvt.app](https://ytvt.app)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ytvt-real-time-audio-vide/dnfbcednhljbicgidnbbgmdilhaepbfj)
+  * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hbncjbkfaicplhbboofodbcgakdoficg)
 * **yunit** - A browser extension that picks unfamiliar words on web pages, shows translations inline as you read, and keeps the words you mark into a personal lexicon.
   * Website: [yunit.app](https://yunit.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/cepakncakkannhhpkihijledpkinnbef)
@@ -289,6 +312,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Mailshade** - Blocks known email tracking pixels in supported webmail, flags tracking links, and shows activity in a dashboard.
   * Website: [mailshade.org](https://mailshade.org/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/opdjbaphkkfkngiaafcdaommanebfamn)
+* **Marketing Box Guard** - Unticks pre-checked marketing opt-in boxes on signup and checkout forms, and never touches Terms, age or consent boxes.
+  * Website: [clearmyinbox.ai](https://www.clearmyinbox.ai/marketing-box-guard)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/clearmyinbox-marketing-bo/eadlaldlloofblehghcfghfokaglamab)
 * **Noctis** - Routes browser traffic through your own proxy server over VLESS Reality, VMess, Trojan, Shadowsocks, Hysteria2, TUIC or WireGuard, with per-host routing rules.
   * Website: [noctis.c0nn3ct.info](https://noctis.c0nn3ct.info/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nmhobajopepdpihahepaddpdifdcenpn)
@@ -304,6 +330,13 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 ## Productivity
 *Apps to improve your productivity during your day*
 
+* **AI Chat Folders** - Adds folders and sub-folders to ChatGPT, Claude and Gemini chats, with search and single-chat export to a document file or PDF. Free for up to 5 folders, with a paid Pro plan.
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/folders-for-chatgpt-claud/aicnkbagjhkpojhblbhpeonhbcahiebi)
+* **OmniScrobbler** - Open-source browser extension for local viewing and reading history, with optional synchronization to media tracking services (source build).
+  * Website: [github.com/smresponsibilities/omniscrobbler](https://github.com/smresponsibilities/omniscrobbler)
+* **Claudbar** - AI sidebar assistant that chats about the current page, summarizes and translates, creates documents and images, and can browse with an agent that asks permission before sending, posting or paying.
+  * Website: [claudbar.com](https://claudbar.com)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/claudbar/ejgfeacohkfpfikcfjnhabbdddmihffj)
 * **Web2MD** - Converts any web page into clean Markdown for ChatGPT, Claude and Obsidian, removing ads, menus and sidebars.
   * Website: [web2md.org](https://web2md.org)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/web2md-web-to-markdown/ijmgpkkfgpijifldbjafjiapehppcbcn)
@@ -335,6 +368,15 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/assetfeed-ai-detector/akmckhdgfiabhaglngjgjjbfclabenhg)
 * **Atrium** - Replaces your new tab with slash commands, one search bar, world clocks and links in tabs and folders. Free, open source (MIT), no dependencies.
   * Website: [github.com/dpichler-22/atrium](https://github.com/dpichler-22/atrium)
+* **BoBo Speed** - Open-source HTML5 video speed controller (0.1x–16x) with 300% audio boost, night mode compressor, A-B loop, PiP, and customizable shortcuts. Free, ad-free (MIT), 36 languages.
+  * Website: [speed.tihub.com](https://speed.tihub.com/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa)
+  * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/kaephlignbhbmcpgnpnbodnbphehamlh)
+  * Source: [GitHub](https://github.com/crx8-com/bobo-speed)
+* **Bookmark Health Master** - Finds dead links and duplicates in your bookmarks and sorts them into folders, with one-click undo. Free, open source (MIT), no account.
+  * Website: [bhm.geoscore.help](https://bhm.geoscore.help/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nomieaphhhhhikklfhmhhjcdgicaikgn)
+  * Source: [github.com/qq136692547-cmyk/bookmark-health-master](https://github.com/qq136692547-cmyk/bookmark-health-master)
 * **CareClinic Tracker for Chrome** - Track symptoms, complete medication reminders, and review recent CareClinic trends from Chrome.
   * Website: [careclinic.io](https://careclinic.io)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hmbpfjdbcckaniiehodjdgbhhghpaeok)
@@ -677,10 +719,14 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **AI Job Copilot by Tivrin** - 1-click AI job application autofill, tailored resumes, grounded inline answer writer, and automatic tracker across Workday, Greenhouse, and company careers sites.
   * Website: [tivrin.com/extension](https://tivrin.com/extension)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo)
+* **ThreadDock** - Native Chrome Side Panel (`Alt+Shift+D`) for ChatGPT, Claude, and Google Gemini with a live Table of Contents, unified local color-coded folders, starred turn bookmarks, and 1-click Obsidian Markdown (YAML + LaTeX) and clean PDF export with zero cloud sync.
+  * Website: [juanwar89.github.io/threaddock](https://juanwar89.github.io/threaddock/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ijadecjdcmebdbnaibehngkkmonmhfag)
+  * Source: [github.com/Juanwar89/threaddock](https://github.com/Juanwar89/threaddock)
+
 * **TypeCrux** - Private, local-first text expander for Chrome. Snippets are stored only on your device; no account, no cloud, no tracking.
   * Website: [rahakit.com/typecrux](https://rahakit.com/typecrux/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/kanlelpknhnoioojoichlnclldmnfedi)
-
 ## Search Tools
 *You search for something? Looking here for your tools*
 
@@ -761,6 +807,16 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Alder** - Checks whether a store owes you money because a price dropped after you bought, with your deadline and a ready-to-send request. On a product page it shows which store refunds price drops. Target, Best Buy, Costco.com and Home Depot. Free, no account, only reads a page when you click it.
   * Website: [alder-money.vercel.app](https://alder-money.vercel.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hhdmbpmdljflccllalpfecojopjhmmnp)
+* **Underbook** - Shows, on the hotel page you are already looking at, whether another booking site lists the same stay for less, all-in with taxes and fees as each site reports them, and whether that price names the same room. Free, no account.
+  * Website: [underbook.co](https://underbook.co)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/bfkhcloifkimjimedcijpenafnkfibid)
+  * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/underbook/)
+* **LookPose AI** - Virtual try-on in a browser side panel: puts a garment from a product page onto a model or your own photo, with pose, garment and model reference slots. Free with 3 credits per day, no card required.
+  * Website: [lookposeai.com](https://lookposeai.com/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/cmiknnadbojpdnokmikbogcpfleejicn)
+* **PodProfit & Resize Guard** - Etsy and print-on-demand profit calculator, 300-DPI PNG resizer, and trademark risk scanner running locally in Chrome. Free toolkit with optional Pro upgrade.
+  * Website: [tryouraitools.com](https://tryouraitools.com)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/eenoeaknlidiefhnhkejkbecoekdgooe)
 
 ## Social & Communication
 *Facebook, Twitter, Google+, Pinterest and so on..*
@@ -855,6 +911,12 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Emojery** - Adds 600+ emoji reactions beside the Like, Star and vote buttons on supported websites, with public counts anyone can recount.
   * Website: [emojery.app](https://emojery.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nlkebphkgappggophjobchogdmdiaajd)
+* **FB-Bulk-Unfriend** - Lightweight Manifest V3 extension that adds selection checkboxes and a floating control panel to Facebook's Friends page to batch-remove multiple friends.
+  * Website: [github.com/shindepankaj/FB-Bulk-Unfriend](https://github.com/shindepankaj/FB-Bulk-Unfriend)
+* **Social Media Comment Generator** - Adds a Draft button under posts on LinkedIn, Facebook, X and YouTube that writes a short comment or reply into the comment box for you to edit and post yourself. 10 comments a month free, with a paid plan.
+  * Website: [apps.onibaku.co.uk](https://apps.onibaku.co.uk/social-media-comment-generator/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ffmallpmnjkabhcdiphboclnmipgeemh)
+  * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/linkedin-comment-generator/)
 
 
 ## Sports
@@ -883,6 +945,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Scanify Web Guardian** - Shows risk scores beside links in Chrome, including Gmail and Outlook. A free Scanify account includes 1,000 free API credits as a one-time allowance.
   * Website: [scanify.to/extension](https://scanify.to/extension)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/scanify-web-guardian/iiailphaegkfbdjfbelkpfeciakdcobf)
+* **Cabal Hunter** - Shows who really holds a Solana memecoin, beside the chart on Axiom, GMGN and DexScreener: wallets that bought in the first seconds, holders funded by the same wallet, the dev's launch record, and KOL wallet networks with the transactions that link them.
+  * Website: [cabal-hunter.com/chrome-extension](https://cabal-hunter.com/chrome-extension)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/alkkongloagiciecbehakbjaehmianci)
 
 ## Authors
 
