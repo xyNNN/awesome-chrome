@@ -723,10 +723,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [juanwar89.github.io/threaddock](https://juanwar89.github.io/threaddock/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ijadecjdcmebdbnaibehngkkmonmhfag)
   * Source: [github.com/Juanwar89/threaddock](https://github.com/Juanwar89/threaddock)
-
 * **TypeCrux** - Private, local-first text expander for Chrome. Snippets are stored only on your device; no account, no cloud, no tracking.
   * Website: [rahakit.com/typecrux](https://rahakit.com/typecrux/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/kanlelpknhnoioojoichlnclldmnfedi)
+
 ## Search Tools
 *You search for something? Looking here for your tools*
 
