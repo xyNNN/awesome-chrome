@@ -332,6 +332,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 
 * **AI Chat Folders** - Adds folders and sub-folders to ChatGPT, Claude and Gemini chats, with search and single-chat export to a document file or PDF. Free for up to 5 folders, with a paid Pro plan.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/folders-for-chatgpt-claud/aicnkbagjhkpojhblbhpeonhbcahiebi)
+* **Beyibo Growth Studio** - Analyze app reviews, ad creative, bids, search terms and pricing in a Chrome side panel.
+  * Website: [beyibo.com](https://beyibo.com/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/beyibo-growth-studio-%E2%80%94-5/efdkigkoeoohpkhnahnbfdcdcdccijcp)
 * **OmniScrobbler** - Open-source browser extension for local viewing and reading history, with optional synchronization to media tracking services (source build).
   * Website: [github.com/smresponsibilities/omniscrobbler](https://github.com/smresponsibilities/omniscrobbler)
 * **Claudbar** - AI sidebar assistant that chats about the current page, summarizes and translates, creates documents and images, and can browse with an agent that asks permission before sending, posting or paying.
