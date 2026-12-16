@@ -326,6 +326,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [laboskiriste.github.io/unseen](https://laboskiriste.github.io/unseen/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/fibpgcjlnnookmhclhpmhmajileledhd)
   * Source: [github.com/laboskiriste/unseen](https://github.com/laboskiriste/unseen)
+* **CleanIP.cc** - One-click lookup of your browser's exit IP, ASN, network type (residential, mobile, or datacenter), and rule-based risk score, with an optional free browser-vs-terminal comparison on CleanIP.cc.
+  * Website: [cleanip.cc](https://cleanip.cc)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/fbekddlhpdfaplibaipjaekajkdlkhgi)
 
 ## Productivity
 *Apps to improve your productivity during your day*
