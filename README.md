@@ -924,6 +924,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [apps.onibaku.co.uk](https://apps.onibaku.co.uk/social-media-comment-generator/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ffmallpmnjkabhcdiphboclnmipgeemh)
   * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/linkedin-comment-generator/)
+* **Syrin Next** - Hands-free short-video auto-advance, anti-stall watchdog, keyword/author filters, and clip controls for Facebook Reels, Instagram Reels, TikTok, YouTube Shorts, and X. Open-source Manifest V3 extension (MIT).
+  * Website: [github.com/sovergarden-dev/syrin-next](https://github.com/sovergarden-dev/syrin-next)
 
 
 ## Sports
