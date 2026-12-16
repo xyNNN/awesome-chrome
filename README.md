@@ -733,6 +733,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **TypeCrux** - Private, local-first text expander for Chrome. Snippets are stored only on your device; no account, no cloud, no tracking.
   * Website: [rahakit.com/typecrux](https://rahakit.com/typecrux/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/kanlelpknhnoioojoichlnclldmnfedi)
+* **AI Chat Vault** - Saves the ChatGPT, Claude or Gemini conversation you have open into your browser's local storage, searches everything you saved in one box, and exports Markdown, JSON or PDF. Free core, no account or server; a $9.99 one-time Pro adds Notion export.
+  * Website: [crisp-studio.a27685608.workers.dev/ai-chat-vault](https://crisp-studio.a27685608.workers.dev/ai-chat-vault/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ai-chat-vault/gbcnkembjeagdimibonhlbebeaggnebo)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
