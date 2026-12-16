@@ -245,6 +245,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Trippi** - Open-source (MIT) reference build overlaying live translated captions on Google Meet, Zoom and Microsoft Teams. Captures the tab's own audio (no bot joins the call) via MV3 tabCapture and an offscreen AudioWorklet, then pipes it through Deepgram (speech-to-text) and DeepL (translation). No backend, no account — bring your own API keys.
   * Website: [gettrippi.app](https://gettrippi.app/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/eaheoieoelghhmebennamldmjmmfppjk)
+* **TwinRead** - Bilingual reading for PubMed abstracts and PubMed Central articles, including translation into Vietnamese. Its public guide also looks up free full text in PMC by PMID.
+  * Website: [twinread.cloud](https://twinread.cloud/en/pubmed-reading#pmid=32678530)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/jjpkaoedcabihcndfjmlildjibelppka)
 * **Twinline** - Shows Chinese translations below existing YouTube subtitles and translates web pages paragraph by paragraph, with an on-device option in Chrome.
   * Website: [hidaydream.cloud](https://hidaydream.cloud/twinline/en/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/twinline/dnpdkhjoephecffekgldnaooolnffeih)
@@ -264,6 +267,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **yunit** - A browser extension that picks unfamiliar words on web pages, shows translations inline as you read, and keeps the words you mark into a personal lexicon.
   * Website: [yunit.app](https://yunit.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/cepakncakkannhhpkihijledpkinnbef)
+
 
 ## Photos
 *Some cool stuff to work with your photos*
