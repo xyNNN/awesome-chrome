@@ -110,6 +110,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Skim** - Free, open-source markdown viewer that renders .md files and AI agent output in the browser, with live reload, KaTeX math, and Mermaid diagrams. No telemetry.
   * Website: [skim.md](https://skim.md)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/feeikgjlekgeepjljmnifkbnpcnflcmd)
+* **EazyReader** - Opens Markdown files, raw Markdown pages, or selected text in a calm reader. No account needed.
+  * Website: [eazyreader.ai](https://eazyreader.ai)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/eazyreader/henkmonikfmdnmomadggbadhgbbicmmm)
+  * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/eazyreader/)
 * **SuperchargeInspect** - Inspect any element and copy its font, colors, and spacing, along with a note and an annotated screenshot for your AI coding tool. 100% local, no account.
   * Website: [superchargebrowser.com](https://superchargebrowser.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/chliiokcegkincifjcpmoldbmdjficld)
