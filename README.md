@@ -549,6 +549,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/edacconmaakjimmfgnblocblbcdcpbko)
 * **SessionPort** - Transfer AI conversation context between Claude, ChatGPT, Grok, Gemini, Mistral, DeepSeek and Perplexity without copy-paste or external APIs.
   * Website: [github.com/Den1style/sessionport](https://github.com/Den1style/sessionport)
+* **ScreenHawk** - Drag a box over part of any tab, ask a question, and read the answer on the same page using your own OpenAI key.
+  * Website: [screenhawk.rodneygainous.com](https://screenhawk.rodneygainous.com/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/screenhawk/leppimoaddibhnikopkcooeaehcifbin)
 * **Simple Sticky Notes** - Pin persistent notes to web pages and use a flexible AI assistant to understand what you read, develop ideas, and work with your notes.
   * Website: [simplestickynotes.xyz](https://simplestickynotes.xyz/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/lkkkngnoflaeicokibjcmgjacmhlnghg)
