@@ -169,7 +169,11 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [nitroserp.com/tools/technical-seo-audit](https://www.nitroserp.com/tools/technical-seo-audit)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nitroserp-%E2%80%94-technical-seo/komlmacjndhafjfjnfnmpkcdpfoodolc)
 
-## Fun
+* **Agent Inspecto** - Let your AI agent control a tab you explicitly arm through 11 fixed actions. Local only, no data collection.
+  * Website: [github.com/dankezo/agent-inspecto](https://github.com/dankezo/agent-inspecto)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/agent-inspecto/mmfebhmecbbeffoceapebbaifmgclgci)
+*
+ ## Fun
 *Some awesome apps to pass time*
 
 * **ImprovedTube** - Improves YouTube's functions and site with Limited Permissions. Auto HD, Resize, Annotations, Playback Speed and more.
