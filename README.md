@@ -722,6 +722,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Sitefence** - Blocks distracting websites, URL paths, and keywords in desktop Chrome with schedules, a Pomodoro focus timer, and a built-in adult sites list; free for up to 2,000 sites with no account.
   * Website: [lukaslabs.top/sitefence](https://lukaslabs.top/sitefence)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mflaoimggbioielmbkbbnmedbhkjhibg)
+* **Busted** - Blocks websites on a schedule or after a daily time limit, and can block only YouTube Shorts; free and open source with no account.
+  * Website: [gotbusted.app](https://gotbusted.app)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hboldmfdfgijnjjndagdnalehfjngphg)
 * **Remedy** - Hides X reply bots, YouTube Shorts and adult sites locally, with an optional AI filter for feeds on X, YouTube, Reddit, Instagram and Facebook.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gpkbgolgchimndlhhbfbmmghkpbenggn)
   * Website: [getremedyapp.com](https://getremedyapp.com)
