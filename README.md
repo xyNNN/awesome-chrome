@@ -715,6 +715,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Sitefence** - Blocks distracting websites, URL paths, and keywords in desktop Chrome with schedules, a Pomodoro focus timer, and a built-in adult sites list; free for up to 2,000 sites with no account.
   * Website: [lukaslabs.top/sitefence](https://lukaslabs.top/sitefence)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mflaoimggbioielmbkbbnmedbhkjhibg)
+* **Remedy** - Hides X reply bots, YouTube Shorts and adult sites locally, with an optional AI filter for feeds on X, YouTube, Reddit, Instagram and Facebook.
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gpkbgolgchimndlhhbfbmmghkpbenggn)
+  * Website: [getremedyapp.com](https://getremedyapp.com)
 * **Table Grabber** - Copies any web table or list as CSV, Markdown, JSON or TSV in one click, handling colspan and rowspan; runs fully locally with no dependencies.
   * Website: [quietstack-labs.github.io/chrome-table-grabber](https://quietstack-labs.github.io/chrome-table-grabber/)
   * Source: [GitHub](https://github.com/quietstack-labs/chrome-table-grabber)
