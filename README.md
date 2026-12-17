@@ -739,6 +739,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [juanwar89.github.io/threaddock](https://juanwar89.github.io/threaddock/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ijadecjdcmebdbnaibehngkkmonmhfag)
   * Source: [github.com/Juanwar89/threaddock](https://github.com/Juanwar89/threaddock)
+* **ContextRelay** - Native Chrome Side Panel (`Alt+I`) with nested local prompt folders, inline `/` slash insertion, 1-click Cross-AI chat handoff with local Secret Shield, and Obsidian `.md` export across ChatGPT, Claude, Gemini, Perplexity, DeepSeek, and Grok.
+  * Website: [juanwar89.github.io/contextrelay](https://juanwar89.github.io/contextrelay/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mpchooddoocpkjlkbaelbnlphbkjjlle)
+  * Source: [github.com/Juanwar89/contextrelay](https://github.com/Juanwar89/contextrelay)
 * **ChatGPT Browser Extension** - Open-source ChatGPT sidebar that uses your own ChatGPT account to answer questions about the page and can click, type and fill forms in your tab, asking before anything final.
   * Website: [chatgptbrowserextension.com](https://chatgptbrowserextension.com/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/chatgpt-browser-extension/nhddlbkakdlmkogdnmbadepphblklknl)
