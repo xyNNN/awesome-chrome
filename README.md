@@ -471,7 +471,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/kbmfpngjjgdllneeigpgjifpgocmfgmb)
 * **RemoteHunt** - Shows if a remote job can hire in your country and how well your resume fits; fills application forms but never submits.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hndndpgkabpgbejjkhhnofnjidbhdoam)
-* **saves** - AI bookmark manager that imports your X bookmarks, Instagram saved posts and TikTok favorites (up to 3,000 per run) and sorts each into a folder by subject with a summary and tags; Claude, ChatGPT or Cursor can search them over MCP. 10 saves free, unlimited for $4 a month.
+* **saves** - AI bookmark manager that imports your X, Instagram and TikTok saves and sorts them into folders with summaries and tags. Free tier, paid plan available.
   * Website: [usesaves.com](https://usesaves.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/saves-bookmarks-that-sort/icgldnilcdgphcjiighmogjdggpeaaii)
 * **Session Buddy** - Manage Browser Tabs and Bookmarks with Ease.
