@@ -97,7 +97,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Agent Browser Shield** - Sits between an AI agent and web pages, masking PII/credentials, blocking prompt injection, and stripping dark patterns before the page reaches the model.
   * Website: [pixiebrix.com](https://pixiebrix.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gnejacdioaelglahihpagpfjpddpnamd)
-* **PR Radar** - Unified pull request dashboard for GitHub, GitLab, and Bitbucket â€” CI status, unresolved comments, review state, and notifications, without keeping a tab open.
+* **PR Radar** - Unified pull request dashboard for GitHub, GitLab, and Bitbucket — CI status, unresolved comments, review state, and notifications, without keeping a tab open.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hkombgibegjffiadmekpiabdakkoidmh)
 * **PrepPush** - Auto-documents accepted HackerRank solutions to your GitHub repository with AI complexity notes.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/lkbbmepdmkokiapildnhkimcgnofokdd)
@@ -216,7 +216,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Manga Translator** - Translates comic-page images in Chrome, with batch processing, previews, reader mode, and image export.
   * Website: [mangatranslate.com](https://www.mangatranslate.com/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/manga-translator/lalcidikgkhicibmghdbbpdhpelpdbdn)
-* **Mirlo** - Learn a language while you browse â€” replaces words on pages with the language you're learning. On-device translation via Chrome's Translator API, no tracking.
+* **Mirlo** - Learn a language while you browse — replaces words on pages with the language you're learning. On-device translation via Chrome's Translator API, no tracking.
   * Website: [github.com/BoxcarsAI/mirlo](https://github.com/BoxcarsAI/mirlo)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/bolaihmnmcaedodmcempenkddbkolaih)
 * **Palingo** - Practise dictation on captioned, non-live YouTube videos in desktop Chrome: replay a sentence, type what you hear, and check it against the captions without signing in.
@@ -242,7 +242,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **TranslateManga** - Translates manga, manhwa and comic images on the sites you read, erasing the original text and typesetting the translation inside the speech bubbles; also a web app for uploaded pages. 50+ languages, free tier with paid plans.
   * Website: [translatemanga.net](https://translatemanga.net)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/manga-extension/ingknjcjpdbnhcimgfblggljmapfghhk)
-* **Trippi** - Open-source (MIT) reference build overlaying live translated captions on Google Meet, Zoom and Microsoft Teams. Captures the tab's own audio (no bot joins the call) via MV3 tabCapture and an offscreen AudioWorklet, then pipes it through Deepgram (speech-to-text) and DeepL (translation). No backend, no account â€” bring your own API keys.
+* **Trippi** - Open-source (MIT) reference build overlaying live translated captions on Google Meet, Zoom and Microsoft Teams. Captures the tab's own audio (no bot joins the call) via MV3 tabCapture and an offscreen AudioWorklet, then pipes it through Deepgram (speech-to-text) and DeepL (translation). No backend, no account — bring your own API keys.
   * Website: [gettrippi.app](https://gettrippi.app/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/eaheoieoelghhmebennamldmjmmfppjk)
 * **Twinline** - Shows Chinese translations below existing YouTube subtitles and translates web pages paragraph by paragraph, with an on-device option in Chrome.
@@ -295,7 +295,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/plmojdihjlobobaddaacoojdkikdkppb)
 * **Origrab** - Bulk image downloader: saves every image on a page as a single ZIP, using the full-size originals instead of thumbnails.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/origrab-bulk-image-downlo/bmafbkjjmmcmckabcibobnicmfafpmmg)
-* **Image Harvest** - Bulk download images from any page: deep-scans lazy-loaded galleries other downloaders miss, deduplicates near-identical images with perceptual hashing, and exports as ZIP, WebP or JPG â€” or straight to Eagle.
+* **Image Harvest** - Bulk download images from any page: deep-scans lazy-loaded galleries other downloaders miss, deduplicates near-identical images with perceptual hashing, and exports as ZIP, WebP or JPG — or straight to Eagle.
   * Website: [image-harvest.kyriewen.cn](https://image-harvest.kyriewen.cn)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/iecgnjidmogebokcfnejncgnelcepffo)
 * **Wiro AI** - Right-click any image to edit, upscale or animate it with the AI model you pick, in a side panel that shows the price first. Also works on video, audio clips and selected text.
@@ -368,7 +368,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/assetfeed-ai-detector/akmckhdgfiabhaglngjgjjbfclabenhg)
 * **Atrium** - Replaces your new tab with slash commands, one search bar, world clocks and links in tabs and folders. Free, open source (MIT), no dependencies.
   * Website: [github.com/dpichler-22/atrium](https://github.com/dpichler-22/atrium)
-* **BoBo Speed** - Open-source HTML5 video speed controller (0.1xâ€“16x) with 300% audio boost, night mode compressor, A-B loop, PiP, and customizable shortcuts. Free, ad-free (MIT), 36 languages.
+* **BoBo Speed** - Open-source HTML5 video speed controller (0.1x–16x) with 300% audio boost, night mode compressor, A-B loop, PiP, and customizable shortcuts. Free, ad-free (MIT), 36 languages.
   * Website: [speed.tihub.com](https://speed.tihub.com/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa)
   * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/kaephlignbhbmcpgnpnbodnbphehamlh)
@@ -667,7 +667,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Pexi** - AI browser agent for research and tasks across shared Chrome tabs. Requires a card-backed trial and your own AI API key.
   * Website: [pexibot.com](https://pexibot.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hmilmocmhfcnkaodecjpknjgfeegepoo)
-* **Good Friction for LinkedIn** - Returns the moment of choice to the LinkedIn feed â€” a session timer and pagination break ask if you want to keep going; a nudge, not a blocker.
+* **Good Friction for LinkedIn** - Returns the moment of choice to the LinkedIn feed — a session timer and pagination break ask if you want to keep going; a nudge, not a blocker.
   * Website: [zenist.org/goodfriction](https://www.zenist.org/goodfriction/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/pdfjkpikhloefplbcbmcaloiaiohgjfp)
 * **Publish to dochost** - Turns HTML or Markdown generated in ChatGPT and Claude into a shareable link without leaving the chat.
@@ -757,7 +757,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [askomni.app/keyword-lantern](https://askomni.app/keyword-lantern)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/biajdjnbnnnjmbfnloooijkhiieblkff)
 
-* **Canlah GEO â€” AI Answer Monitor** - Asks ChatGPT and Google AI Overviews the questions your buyers type, then shows whether the answer names you, who it names instead, and which sources it cites. Early access.
+* **Canlah GEO — AI Answer Monitor** - Asks ChatGPT and Google AI Overviews the questions your buyers type, then shows whether the answer names you, who it names instead, and which sources it cites. Early access.
   * Website: [canlah.ai/extension](https://canlah.ai/extension/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nlnjojaopgdmonojgkhnmjaeeopkpmco)
 * **GSC Vault** - Find unindexed pages and keep Search Console data forever.
@@ -792,7 +792,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Tenmomo Cookie Checker** - Shows whether a Tenmomo cashback cookie is set on the store you are shopping, so you can confirm a purchase will be tracked.
   * Website: [tenmomo.com](https://tenmomo.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mpledkipjcjhkokpbgdmaaacjeamajhn)
-* **Retrowert** - Shows the market value of retro video games and PokÃ©mon cards next to every listing price on kleinanzeigen.de and ebay.de, with a bargain filter and alerts.
+* **Retrowert** - Shows the market value of retro video games and Pokémon cards next to every listing price on kleinanzeigen.de and ebay.de, with a bargain filter and alerts.
   * Website: [retrowert.de](https://retrowert.de)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/llnmjaffkfdpkggjjdlkedpehpceeohe)
   * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/de/firefox/addon/retrowert/)
@@ -865,7 +865,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **UnReposter** - Removes your TikTok reposts in bulk.
   * Website: [unreposter.com](https://unreposter.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nhmpbbpmbfnllcfafikcdiheoeafooba)
-* **Scrupp** - #1 Sales Navigator Scraper â€” exports 2,500 LinkedIn / Sales Navigator leads per search to CSV with verified work emails and direct phones. Free plan included.
+* **Scrupp** - #1 Sales Navigator Scraper — exports 2,500 LinkedIn / Sales Navigator leads per search to CSV with verified work emails and direct phones. Free plan included.
   * Website: [scrupp.com](https://scrupp.com/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/jkjncafjiaikoihdaejkdeimnbjdmbfp)
 * **TruthLayer** - Detects crypto Twitter shills with on-chain wallet verification. Open-source MV3 extension.
@@ -910,7 +910,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Juncts** - One keyboard-first inbox for LinkedIn, X, Instagram, WhatsApp and Telegram messages, with labels across apps and reply drafts from Claude or ChatGPT. Paid, with a 14-day free trial.
   * Website: [juncts.com](https://juncts.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/cihcacmhpacbdipfllmiioogfeameoka)
-* **TRYIT** - Puts a Ã—N badge on each YouTube Short and Instagram Reel (its views Ã· the median views on that tab) so you can see which ones beat the channel's usual, plus stats cards for YouTube, TikTok and Instagram accounts. Free, with an optional Pro plan.
+* **TRYIT** - Puts a ×N badge on each YouTube Short and Instagram Reel (its views ÷ the median views on that tab) so you can see which ones beat the channel's usual, plus stats cards for YouTube, TikTok and Instagram accounts. Free, with an optional Pro plan.
   * Website: [inctryit.com](https://inctryit.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/lgmifnamgblmgnlgipcbjhohndobiggg)
 * **Reddit Lead Finder** - Finds Reddit posts from people stuck on the problem your product solves and drafts a reply you edit and post yourself, using Workers AI on your own Cloudflare account. Open source (MIT).
@@ -969,7 +969,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 
 ## Authors
 
-**Philipp BrÃ¤utigam**
+**Philipp Bräutigam**
 
 + [github/xyNNN](https://github.com/xyNNN)
 + [twitter/pbraeutigam](http://twitter.com/pbraeutigam)
@@ -979,4 +979,4 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 ## License
 [![CC0](http://i.creativecommons.org/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-To the extent possible under law, [Philipp BrÃ¤utigam](https://philipp-braeutigam.de) has waived all copyright and related or neighboring rights to this work.
+To the extent possible under law, [Philipp Bräutigam](https://philipp-braeutigam.de) has waived all copyright and related or neighboring rights to this work.
