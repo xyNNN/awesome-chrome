@@ -66,6 +66,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **CodePrettify** - Formats and highlights JavaScript, JSON, CSS, and RSS files, with validation, code folding, search, and diff tools.
   * Website: [prettify.cloud](https://prettify.cloud)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ijhgclhipdfnaphhcipbnblgoemcaioj)
+* **computer-use-mini** - Bridges signed-in Chrome tabs, OS accessibility UI, and persistent PTYs to AI agents over MCP without stealing focus.
+  * Website: [github.com/joenayer/computer-use-mini](https://github.com/joenayer/computer-use-mini)
 * **JSONView** - Validate and view JSON documents.
   * Chrome Web Store: [Chrome Web Store](https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc)
 * **OctoTree** - Navigate and review GitHub code with ease.
