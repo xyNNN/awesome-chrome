@@ -378,6 +378,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/assetfeed-ai-detector/akmckhdgfiabhaglngjgjjbfclabenhg)
 * **Atrium** - Replaces your new tab with slash commands, one search bar, world clocks and links in tabs and folders. Free, open source (MIT), no dependencies.
   * Website: [github.com/dpichler-22/atrium](https://github.com/dpichler-22/atrium)
+* **BaitBuster** - Answers the question in a YouTube video's clickbait title in one or two sentences, in your language, before you watch.
+  * Website: [BaitBuster.app](https://BaitBuster.app/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gblfemaaepfkkchgajifbdpfchffoeii)
+  * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/baitbuster-app/)
 * **BoBo Speed** - Open-source HTML5 video speed controller (0.1x–16x) with 300% audio boost, night mode compressor, A-B loop, PiP, and customizable shortcuts. Free, ad-free (MIT), 36 languages.
   * Website: [speed.tihub.com](https://speed.tihub.com/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa)
