@@ -34,6 +34,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **CastReader** - Reads web articles, Kindle, and PDFs aloud in natural AI voices across 40+ languages, with word-level highlighting and an "AI Explain" mode that summarizes and explains dense passages in plain language.
   * Website: [castreader.com](https://castreader.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/foammmkhpbeladledijkdljlechlclpb)
+* **Dismantle** - Dims the page except what you're reading: a box, a ruler, a sentence or a paragraph that follows the mouse.
+  * Website: [dismantle-app.github.io](https://dismantle-app.github.io/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/madpminiehellgphmgigjhpnglcecdfn)
 * **Fog Mode** - Declutter articles, use a reading guide, reduce motion, auto-scroll, play background noise, take breaks and save your place.
   * Website: [whatisbrainfog.com/fog-mode](https://whatisbrainfog.com/fog-mode/)
 
@@ -110,6 +113,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Skim** - Free, open-source markdown viewer that renders .md files and AI agent output in the browser, with live reload, KaTeX math, and Mermaid diagrams. No telemetry.
   * Website: [skim.md](https://skim.md)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/feeikgjlekgeepjljmnifkbnpcnflcmd)
+* **EazyReader** - Opens Markdown files, raw Markdown pages, or selected text in a calm reader. No account needed.
+  * Website: [eazyreader.ai](https://eazyreader.ai)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/eazyreader/henkmonikfmdnmomadggbadhgbbicmmm)
+  * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/eazyreader/)
 * **SuperchargeInspect** - Inspect any element and copy its font, colors, and spacing, along with a note and an annotated screenshot for your AI coding tool. 100% local, no account.
   * Website: [superchargebrowser.com](https://superchargebrowser.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/chliiokcegkincifjcpmoldbmdjficld)
@@ -168,12 +175,14 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **NitroSERP Technical SEO & AI Visibility Inspector** - Free, zero-tracking Manifest V3 inspector for Google SERP pixel widths, JSON-LD structured data, canonicals/hreflang, RFC 9309 AI crawler rules, and `/llms.txt` checks on live pages and `localhost`.
   * Website: [nitroserp.com/tools/technical-seo-audit](https://www.nitroserp.com/tools/technical-seo-audit)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nitroserp-%E2%80%94-technical-seo/komlmacjndhafjfjnfnmpkcdpfoodolc)
-
+* **Outpublished: Find All Pages on a Website** - Inspect any site's sitemap page count (up to 50,000 URLs), folders, page types, and newest pages, plus the current tab's title, meta description, canonical, and heading outline. Free, no account.
+  * Website: [outpublished.com](https://outpublished.com/tools/find-all-pages-on-a-website)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/abioppceglpipjdejinehhkkcimgimcg)
 * **Agent Inspecto** - Let your AI agent control a tab you explicitly arm through 11 fixed actions. Local only, no data collection.
   * Website: [github.com/dankezo/agent-inspecto](https://github.com/dankezo/agent-inspecto)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/agent-inspecto/mmfebhmecbbeffoceapebbaifmgclgci)
 
- ## Fun
+## Fun
 *Some awesome apps to pass time*
 
 * **ImprovedTube** - Improves YouTube's functions and site with Limited Permissions. Auto HD, Resize, Annotations, Playback Speed and more.
@@ -716,6 +725,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Sitefence** - Blocks distracting websites, URL paths, and keywords in desktop Chrome with schedules, a Pomodoro focus timer, and a built-in adult sites list; free for up to 2,000 sites with no account.
   * Website: [lukaslabs.top/sitefence](https://lukaslabs.top/sitefence)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mflaoimggbioielmbkbbnmedbhkjhibg)
+* **Remedy** - Hides X reply bots, YouTube Shorts and adult sites locally, with an optional AI filter for feeds on X, YouTube, Reddit, Instagram and Facebook.
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gpkbgolgchimndlhhbfbmmghkpbenggn)
+  * Website: [getremedyapp.com](https://getremedyapp.com)
 * **Table Grabber** - Copies any web table or list as CSV, Markdown, JSON or TSV in one click, handling colspan and rowspan; runs fully locally with no dependencies.
   * Website: [quietstack-labs.github.io/chrome-table-grabber](https://quietstack-labs.github.io/chrome-table-grabber/)
   * Source: [GitHub](https://github.com/quietstack-labs/chrome-table-grabber)
@@ -730,6 +742,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [juanwar89.github.io/threaddock](https://juanwar89.github.io/threaddock/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ijadecjdcmebdbnaibehngkkmonmhfag)
   * Source: [github.com/Juanwar89/threaddock](https://github.com/Juanwar89/threaddock)
+* **ContextRelay** - Native Chrome Side Panel (`Alt+I`) with nested local prompt folders, inline `/` slash insertion, 1-click Cross-AI chat handoff with local Secret Shield, and Obsidian `.md` export across ChatGPT, Claude, Gemini, Perplexity, DeepSeek, and Grok.
+  * Website: [juanwar89.github.io/contextrelay](https://juanwar89.github.io/contextrelay/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mpchooddoocpkjlkbaelbnlphbkjjlle)
+  * Source: [github.com/Juanwar89/contextrelay](https://github.com/Juanwar89/contextrelay)
 * **ChatGPT Browser Extension** - Open-source ChatGPT sidebar that uses your own ChatGPT account to answer questions about the page and can click, type and fill forms in your tab, asking before anything final.
   * Website: [chatgptbrowserextension.com](https://chatgptbrowserextension.com/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/chatgpt-browser-extension/nhddlbkakdlmkogdnmbadepphblklknl)
@@ -737,6 +753,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **TypeCrux** - Private, local-first text expander for Chrome. Snippets are stored only on your device; no account, no cloud, no tracking.
   * Website: [rahakit.com/typecrux](https://rahakit.com/typecrux/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/kanlelpknhnoioojoichlnclldmnfedi)
+* **AI Chat Vault** - Saves the ChatGPT, Claude or Gemini conversation you have open into your browser's local storage, searches everything you saved in one box, and exports Markdown, JSON or PDF. Free core, no account or server; a $9.99 one-time Pro adds Notion export.
+  * Website: [crisp-studio.a27685608.workers.dev/ai-chat-vault](https://crisp-studio.a27685608.workers.dev/ai-chat-vault/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ai-chat-vault/gbcnkembjeagdimibonhlbebeaggnebo)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
@@ -930,6 +949,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/linkedin-comment-generator/)
 * **Syrin Next** - Hands-free short-video auto-advance, anti-stall watchdog, keyword/author filters, and clip controls for Facebook Reels, Instagram Reels, TikTok, YouTube Shorts, and X. Open-source Manifest V3 extension (MIT).
   * Website: [github.com/sovergarden-dev/syrin-next](https://github.com/sovergarden-dev/syrin-next)
+* **SendMailAs** - Send and reply from multiple custom domains in one Gmail inbox using your own email provider.
+  * Website: [sendmailas.byteloop.me](https://sendmailas.byteloop.me/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/sendmailas-send-mail-as-c/jhkhamofbfmjofmhodclgoimabgajnjj)
 
 
 ## Sports
