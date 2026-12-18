@@ -319,6 +319,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 ## Privacy & Networking
 *Extensions that decide how your browser reaches the network*
 
+* **CleanIP.cc** - One-click lookup of your browser's exit IP, ASN, network type (residential, mobile, or datacenter), and rule-based risk score, with an optional free browser-vs-terminal comparison on CleanIP.cc.
+  * Website: [cleanip.cc](https://cleanip.cc)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/fbekddlhpdfaplibaipjaekajkdlkhgi)
 * **Mailshade** - Blocks known email tracking pixels in supported webmail, flags tracking links, and shows activity in a dashboard.
   * Website: [mailshade.org](https://mailshade.org/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/opdjbaphkkfkngiaafcdaommanebfamn)
