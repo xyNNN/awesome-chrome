@@ -996,6 +996,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Cabal Hunter** - Shows who really holds a Solana memecoin, beside the chart on Axiom, GMGN and DexScreener: wallets that bought in the first seconds, holders funded by the same wallet, the dev's launch record, and KOL wallet networks with the transactions that link them.
   * Website: [cabal-hunter.com/chrome-extension](https://cabal-hunter.com/chrome-extension)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/alkkongloagiciecbehakbjaehmianci)
+* **HARD** - Blocks phishing and lookalike sites, pauses risky payments, and checks scam texts and calls, for the whole family. Free, with paid family plans.
+  * Website: [hard.fyi](https://hard.fyi)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/cjombajfggahaccmdjmlfhcbibpnlcho)
 
 ## Authors
 
