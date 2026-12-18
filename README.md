@@ -178,6 +178,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Outpublished: Find All Pages on a Website** - Inspect any site's sitemap page count (up to 50,000 URLs), folders, page types, and newest pages, plus the current tab's title, meta description, canonical, and heading outline. Free, no account.
   * Website: [outpublished.com](https://outpublished.com/tools/find-all-pages-on-a-website)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/abioppceglpipjdejinehhkkcimgimcg)
+* **Agent Inspecto** - Let your AI agent control a tab you explicitly arm through 11 fixed actions. Local only, no data collection.
+  * Website: [github.com/dankezo/agent-inspecto](https://github.com/dankezo/agent-inspecto)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/agent-inspecto/mmfebhmecbbeffoceapebbaifmgclgci)
 
 ## Fun
 *Some awesome apps to pass time*
