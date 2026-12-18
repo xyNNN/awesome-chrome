@@ -756,6 +756,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Gramcheck** - Grammar and spell checker that runs on your computer, so your text is never uploaded. No account; 14-day free trial, then a one-time purchase.
   * Website: [extensions.loopspec.com/gramcheck](https://extensions.loopspec.com/gramcheck)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gramcheck-private-grammar/dhmbbnepmgnfmghhhfbnmoliplmjpgkf)
+* **Roomtape** - Records Google Meet and Microsoft Teams calls to your computer. No bot joins and no account is needed; free for 20-minute recordings, with an optional one-time paid license.
+  * Website: [extensions.loopspec.com/roomtape](https://extensions.loopspec.com/roomtape)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/oikmpndfjapnbjmhpolpejalholjmone)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
