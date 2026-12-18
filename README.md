@@ -753,6 +753,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **AI Chat Vault** - Saves the ChatGPT, Claude or Gemini conversation you have open into your browser's local storage, searches everything you saved in one box, and exports Markdown, JSON or PDF. Free core, no account or server; a $9.99 one-time Pro adds Notion export.
   * Website: [crisp-studio.a27685608.workers.dev/ai-chat-vault](https://crisp-studio.a27685608.workers.dev/ai-chat-vault/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ai-chat-vault/gbcnkembjeagdimibonhlbebeaggnebo)
+* **Gramcheck** - Grammar and spell checker that runs on your computer, so your text is never uploaded. No account; 14-day free trial, then a one-time purchase.
+  * Website: [extensions.loopspec.com/gramcheck](https://extensions.loopspec.com/gramcheck)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gramcheck-private-grammar/dhmbbnepmgnfmghhhfbnmoliplmjpgkf)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
