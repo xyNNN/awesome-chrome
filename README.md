@@ -410,7 +410,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [compass-os.dev](https://compass-os.dev/extension)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/compass-apply/lmbfdipbbnedcecbcgodhjechoangkng)
 * **ConvoExport** - Exports a single ChatGPT or Claude conversation to Markdown, DOCX or print-ready HTML, entirely locally with no account and no server upload. Free tier with a one-time Pro unlock.
-  * Website: [alapha888.github.io/convo-export-privacy](https://alapha888.github.io/convo-export-privacy/)
+  * Website: [alapha888.github.io/muse-plugins/convo-export.html](https://alapha888.github.io/muse-plugins/convo-export.html)
   * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/akkapiafnelednmcejjeihoggdccbhle)
 * **Curfew** - Daily time budgets for the sites you choose, enforced at the network level, with a solved puzzle instead of a one-click off switch.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/obnikdokealeimpbhfbjhpdmfcgbgcje)
