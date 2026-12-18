@@ -775,6 +775,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Roomtape** - Records Google Meet and Microsoft Teams calls to your computer. No bot joins and no account is needed; free for 20-minute recordings, with an optional one-time paid license.
   * Website: [extensions.loopspec.com/roomtape](https://extensions.loopspec.com/roomtape)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/oikmpndfjapnbjmhpolpejalholjmone)
+* **Visual Timer for Google Slides** - Adds countdown timers to Google Slides: put a time like `<<5:00-$>>` in the slide summary and start it with a key press, with font matching. Free.
+  * Website: [visualtimer.org](https://visualtimer.org/google-slides-timer/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/visual-timer-for-google-s/fnnbpemcahjlhihddlnbhlfnimbccghc)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
