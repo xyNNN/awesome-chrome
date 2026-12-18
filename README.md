@@ -775,6 +775,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Roomtape** - Records Google Meet and Microsoft Teams calls to your computer. No bot joins and no account is needed; free for 20-minute recordings, with an optional one-time paid license.
   * Website: [extensions.loopspec.com/roomtape](https://extensions.loopspec.com/roomtape)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/oikmpndfjapnbjmhpolpejalholjmone)
+* **ChatExport Pro** - Exports ChatGPT, Claude, Gemini and Perplexity conversations and `conversations.json` archives to Obsidian-ready Markdown (with YAML frontmatter and KaTeX math) or clean PDF entirely locally in your browser. Free tier, no account; optional $9.90 one-time Pro license.
+  * Website: [github.com/lulu0729/chatexport-pro-chrome-extension](https://github.com/lulu0729/chatexport-pro-chrome-extension)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/lhebbipahgipanflkopahkkfochmienp)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
