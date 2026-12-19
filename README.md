@@ -479,6 +479,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/fhidffngmbfjbkojchaflhkpkccehill)
   * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/hoome/)
   * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/coecimclnlieoibbjhdhdffohgcmmgjo)
+* **HubSpot Power Tools** - Free dark mode for the HubSpot CRM, with one-click copying of record IDs and links, recent records and keyboard shortcuts.
+  * Website: [peaceful-sprite-6fe1c4.netlify.app](https://peaceful-sprite-6fe1c4.netlify.app/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nooalgononmjjegkiafcgeejabfofklp)
 * **KeepThread** - Syncs ChatGPT, Claude, Gemini and other AI chats into a local Obsidian vault without overwriting your own notes. Free, with a paid Pro version.
   * Website: [keepthread.jianlanzhiwei.com](https://keepthread.jianlanzhiwei.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mgoimbdbkbfkkobhbbfflmhjklfppkaf)
@@ -553,6 +556,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Perfect Clock** - World clock in the side panel that shows your calendar events on the timelines of your cities.
   * Website: [perfectclock.cc](https://perfectclock.cc)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/oecbfdgpeigoogoehhkffgpnmiepeefe)
+* **Power Tools for Dynamics 365** - Color-coded environment labels for Dynamics 365 production, UAT and sandbox, with one-click copying of record IDs and links.
+  * Website: [power-tools-dynamics365.netlify.app](https://power-tools-dynamics365.netlify.app)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/power-tools-for-dynamics/mgnhkjjamncecfgmjnopgahlmeimmnka)
 * **QC Smart Reader** - Captures web pages, PDFs, and public YouTube captions into a local evidence graph with exact-quote claim review.
   * Website: [github.com/vyang472/qc-smart-reader-extension](https://github.com/vyang472/qc-smart-reader-extension)
 * **QRdx** - Shows a styled QR code for the current tab, a link, an image or selected text, with PNG and SVG downloads.
@@ -575,6 +581,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **ScreenHawk** - Drag a box over part of any tab, ask a question, and read the answer on the same page using your own OpenAI key.
   * Website: [screenhawk.rodneygainous.com](https://screenhawk.rodneygainous.com/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/screenhawk/leppimoaddibhnikopkcooeaehcifbin)
+* **SF Power Toolkit** - Free Salesforce inspector and SOQL query runner for admins and developers, with color-coded Production, Sandbox and Dev org labels, duplicate-tab blocking and one-click record ID copying.
+  * Website: [cool-treacle-2533f9.netlify.app](https://cool-treacle-2533f9.netlify.app/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/jmohkialbchhgkicbbgkknjocneckkol)
 * **Simple Sticky Notes** - Pin persistent notes to web pages and use a flexible AI assistant to understand what you read, develop ideas, and work with your notes.
   * Website: [simplestickynotes.xyz](https://simplestickynotes.xyz/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/lkkkngnoflaeicokibjcmgjacmhlnghg)
