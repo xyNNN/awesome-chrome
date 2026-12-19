@@ -318,6 +318,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **AntShot** - Full-page screenshots, including tables and lists that scroll inside a page, saved as PNG, JPG or PDF on your device.
   * Website: [antshot.com](https://antshot.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/goeepifppifejnjicphhhhjdcpkdombj)
+* **Full Page Screenshot** - Capture full-page, visible-area, selected-area, or specific-element screenshots locally in Chrome and Edge, with annotation tools, sensitive-data blur, and PNG, JPG, WebP, or paginated PDF export.
+  * Website: [fullpagescreenshot.top](https://www.fullpagescreenshot.top)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/full-page-screenshot/llagkaomccnfgbalehoaojiiplacggcd)
+  * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/full-page-screenshot/kcgglomafokhbbaafcphmijiokinlecp)
 
 ## Privacy & Networking
 *Extensions that decide how your browser reaches the network*
