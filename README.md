@@ -775,6 +775,12 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Roomtape** - Records Google Meet and Microsoft Teams calls to your computer. No bot joins and no account is needed; free for 20-minute recordings, with an optional one-time paid license.
   * Website: [extensions.loopspec.com/roomtape](https://extensions.loopspec.com/roomtape)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/oikmpndfjapnbjmhpolpejalholjmone)
+* **ChatExport Pro** - Exports ChatGPT, Claude, Gemini and Perplexity conversations and `conversations.json` archives to Obsidian-ready Markdown (with YAML frontmatter and KaTeX math) or clean PDF entirely locally in your browser. Free tier, no account; optional $9.90 one-time Pro license.
+  * Website: [github.com/lulu0729/chatexport-pro-chrome-extension](https://github.com/lulu0729/chatexport-pro-chrome-extension)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/lhebbipahgipanflkopahkkfochmienp)
+* **TableExport Pro** - Exports any HTML table or ARIA data grid (Notion, Stripe, finance portals) to native OpenXML Excel (.xlsx) with smart currency/number typing for `=SUM()`, CSV, TSV, Markdown or JSON locally in your browser. Free tier with 3 downloads/day; optional $7.90 one-time Pro license adds multi-sheet workbooks and pagination merging.
+  * Website: [github.com/lulu0729/tableexport-pro-chrome-extension](https://github.com/lulu0729/tableexport-pro-chrome-extension)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gcckpmbahfjkgcojlgigocoobddndjfn)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
