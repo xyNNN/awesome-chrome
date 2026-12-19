@@ -197,6 +197,11 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [transposeany.com](https://www.transposeany.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/kflcnmmlinpcnfklgmblgkhddfhkjmba)
 
+* **Pokémon Card Scanner** - Free, open-source Manifest V3 extension that identifies Pokémon TCG cards on any webpage locally in ~7 ms across 4 languages, with a Side Panel binder grid editor.
+  * Website: [binderpage.com](https://binderpage.com/tools/pokemon-card-scanner)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/pokemon-card-scanner/ihoammlpkpkedekjmamdkabgonkogdmc)
+  * Source: [GitHub](https://github.com/binderpage/pokemon-card-scanner)
+
 ## Language & Translation
 *Learn languages and translate content while browsing*
 * **Avorythm** - Open-source live AI dubbing and bilingual captions for a selected tab, with independent audio mixing and a buffered player. Bring your own Gemini API key.
