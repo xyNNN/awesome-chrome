@@ -525,6 +525,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Margin** - Calm semester planner for Canvas LMS students: assignments and due dates in one view, with optional send to Todoist.
   * Website: [margin.computer](https://margin.computer)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ikdgboibmcojgmneeffbkpgljkgnajln)
+* **Meeting Scribe** - Manifest V3 dual-track meeting recorder and transcriber that isolates microphone and tab/system audio, runs local Whisper and 192-dim CAM++ speaker voiceprint recognition, and exports structured minutes or custom role summaries.
+  * Website: [spacebit.cn/meeting-scribe](https://spacebit.cn/meeting-scribe/)
+  * Source: [github.com/bobobo2026/meeting-scribe](https://github.com/bobobo2026/meeting-scribe)
 * **Minds Research Companion** - Send selected web content to Minds and ask an AI audience about it.
   * Website: [getminds.ai](https://getminds.ai)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/focicdfpkgjgdnbmidpgkcokbipndjap)
