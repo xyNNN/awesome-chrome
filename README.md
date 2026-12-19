@@ -182,6 +182,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [github.com/dankezo/agent-inspecto](https://github.com/dankezo/agent-inspecto)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/agent-inspecto/mmfebhmecbbeffoceapebbaifmgclgci)
 
+* **PixelVigil** - Lightweight MV3 Side Panel auditor for GA4, GTM, ad pixels, gclid survival, and Google Consent Mode v2 using narrow `activeTab` permissions (zero `<all_urls>`).
+  * Website: [zybric.com/pixelvigil](https://zybric.com/pixelvigil)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/dhceodkfeegdhghdilmadkjpffjpcagm)
+
 ## Fun
 *Some awesome apps to pass time*
 
