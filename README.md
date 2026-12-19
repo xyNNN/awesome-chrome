@@ -792,6 +792,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [visualtimer.org](https://visualtimer.org/google-slides-timer/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/visual-timer-for-google-s/fnnbpemcahjlhihddlnbhlfnimbccghc)
 
+* **WebSite Locker** - Website blocker for Google Chrome and Microsoft Edge with daily time limits, three lock strengths and a local time ledger; path rules can limit only YouTube Shorts while regular YouTube keeps working.
+  * Website: [websitelocker.app](https://websitelocker.app)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/website-locker-site-block/hngbkmjophpbjgfkpcjnelkmmlinbhmg)
+
 ## Search Tools
 *You search for something? Looking here for your tools*
 
