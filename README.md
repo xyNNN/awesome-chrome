@@ -622,6 +622,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [markobonna.github.io/tab-ark](https://markobonna.github.io/tab-ark/)
 * **Tab Suspender** - Suspends inactive tabs to free memory. Skips the active tab, pinned tabs, tabs playing audio and tabs with unsaved form input. MV3, MIT, no network requests.
   * Website: [github.com/theluckystrike/tab-suspender-chrome-extension](https://github.com/theluckystrike/tab-suspender-chrome-extension)
+* **Delete Tab Groups** - Close or ungroup active Chrome tab groups in the current window while keeping ungrouped tabs open. The paid tier adds cross-window cleanup and archiving.
+  * Website: [windseed.app/delete-tab-groups](https://windseed.app/delete-tab-groups)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hllnmhamainggkckcbcjdpgllbpigjlf)
 * **TabBunker** - Tab manager that saves the tabs you pick on your device and writes a JSON backup file to Downloads that stays after uninstalling. No account, MIT.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/tabbunker/gcfnjekbodlabpmiejgandamcpcgapgm)
 * **Tabli** - Provides fast switching between browser windows and tabs and the ability to save and restore windows.
