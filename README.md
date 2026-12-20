@@ -799,6 +799,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Visual Timer for Google Slides** - Adds countdown timers to Google Slides: put a time like `<<5:00-$>>` in the slide summary and start it with a key press, with font matching. Free.
   * Website: [visualtimer.org](https://visualtimer.org/google-slides-timer/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/visual-timer-for-google-s/fnnbpemcahjlhihddlnbhlfnimbccghc)
+* **ContextFlow** - Open-source (MIT), local-first reading workbench with zero-DOM CSS highlights, 1px glyph-avoiding spatial tethers, offline Reading Library, direct Obsidian/Markdown/SiYuan sync, and optional local coding agent Q&A.
+  * Website: [pengheliu.github.io/ContextFlow/en/](https://pengheliu.github.io/ContextFlow/en/)
+  * Source: [GitHub](https://github.com/PengheLiu/ContextFlow)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/contextflow/aemncphfnlpbhlddifhohpgegejjejfm)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
