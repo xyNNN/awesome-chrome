@@ -220,6 +220,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Hibota** - Shows two subtitles at once on Netflix, YouTube and 200+ sites, including live TV on broadcasters' own sites such as BBC iPlayer. Free without limit where the site already has both subtitles; AI translation and word lookups have a daily free allowance, with an optional Pro plan.
   * Website: [hibota.com](https://hibota.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/fkphmokbhaijppbgkmhdednhlajbaeko)
+* **Inkline Translate** - Browser extension for Chrome, Edge and Firefox that adds a translated line above the original captions on supported video sites, with side-by-side page translation and selected-text translation.
+  * Website: [translate.inklinelabs.com/dual-subtitles](https://translate.inklinelabs.com/dual-subtitles)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hnnpgciicfhpdbafaaadinphnekjjpnh)
 * **Interline** - Open-source bilingual webpage translation, selected-text lookup, and in-place draft translation with optional AI models.
   * Website: [github.com/eigenlux-ai/interline-translator](https://github.com/eigenlux-ai/interline-translator)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mcefogikngeheopmdmaapfgpnnlgcoid)
