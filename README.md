@@ -849,6 +849,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Citemark** - One click on a ChatGPT or Claude answer shows every product it names, whether yours is there and at what rank, and the pages it cites. On any website, it shows whether robots.txt blocks AI search, with the fix. Free, no account.
   * Website: [citemark.io](https://citemark.io/chrome-extension)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/citemark-ai-seo-checker-c/bdapiknjihioogagkcijigjidjdljelj)
+* **Korea Supplier Check** - Verifies Korean companies before you buy: National Tax Service business status, MFDS food and cosmetics registrations, DART filings and domain records, in one popup.
+  * Website: [korea-supplier-check.pages.dev](https://korea-supplier-check.pages.dev/?utm_source=awesome-chrome&utm_medium=github&utm_campaign=ksc_awesome_lists_2026-12)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/korea-supplier-check/chpfcbnkhpojfkomokhedcomfjegkaak)
 
 ## Shopping
 *Online shopping can be an addiction*
