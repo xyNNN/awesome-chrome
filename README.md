@@ -451,6 +451,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Decentraleyes** - Protects you against tracking through "free", centralized, content delivery.
   * Website: [decentraleyes.org](https://decentraleyes.org)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ldpochfccmkkmhdbclfhpagapcfdljkj)
+* **Delete Tab Groups** - Close or ungroup active Chrome tab groups in the current window while keeping ungrouped tabs open. Archive grouped tabs into a collapsed group.
+  * Website: [windseed.app/delete-tab-groups](https://windseed.app/delete-tab-groups)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hllnmhamainggkckcbcjdpgllbpigjlf)
 * **DevPause** - Adds clean-copy, continue, and wide-screen buttons under ChatGPT, Claude and Gemini answers. Free, ad-supported.
   * Website: [devpause.vercel.app](https://devpause.vercel.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/midkjihlmjoicjlllefimoiibcanpfao)
