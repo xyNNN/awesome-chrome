@@ -849,6 +849,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Citemark** - One click on a ChatGPT or Claude answer shows every product it names, whether yours is there and at what rank, and the pages it cites. On any website, it shows whether robots.txt blocks AI search, with the fix. Free, no account.
   * Website: [citemark.io](https://citemark.io/chrome-extension)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/citemark-ai-seo-checker-c/bdapiknjihioogagkcijigjidjdljelj)
+* **Webmaster Tools** - An open-source extension for bulk Google Search Console work: requesting indexing, submitting sitemaps, and adding and verifying sites.
+  * Website: [webmaster.software](https://webmaster.software)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/iddcaknmbnpcnjoabjkpfjngfjghhgao)
+  * Source: [github.com/investblog/webmaster-tools](https://github.com/investblog/webmaster-tools)
 
 ## Shopping
 *Online shopping can be an addiction*
