@@ -794,9 +794,6 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Visual Timer for Google Slides** - Adds countdown timers to Google Slides: put a time like `<<5:00-$>>` in the slide summary and start it with a key press, with font matching. Free.
   * Website: [visualtimer.org](https://visualtimer.org/google-slides-timer/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/visual-timer-for-google-s/fnnbpemcahjlhihddlnbhlfnimbccghc)
-* **PixApply Water Eject** - Ejects water trapped in your phone or laptop speaker in about 25 seconds with calibrated 165 Hz sound waves.
-  * Website: [pixapply.com](https://pixapply.com/uygulama/water-eject)
-  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/water-eject-%E2%80%94-water-remov/anbfibkbibefgdnaloeeopbjhcajpddc)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
