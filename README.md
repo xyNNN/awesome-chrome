@@ -196,6 +196,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **TransposeAny** - Learn songs from YouTube and Spotify with live chords, key change, slow down, beat-aligned A-B loop and EQ.
   * Website: [transposeany.com](https://www.transposeany.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/kflcnmmlinpcnfklgmblgkhddfhkjmba)
+* **PixApply Schumann Resonance** - Live Schumann resonance monitor with the 7.83 Hz tone, Tomsk spectrogram and Kp index.
+  * Website: [pixapply.com](https://pixapply.com/uygulama/schumann)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/schumann-resonance-live/jggajlgjdpphoapdkiafabjdghefbabg)
 
 * **Pokémon Card Scanner** - Free, open-source Manifest V3 extension that identifies Pokémon TCG cards on any webpage locally in ~7 ms across 4 languages, with a Side Panel binder grid editor.
   * Website: [binderpage.com](https://binderpage.com/tools/pokemon-card-scanner)
