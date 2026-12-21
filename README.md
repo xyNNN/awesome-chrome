@@ -308,6 +308,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Page Saver** - Saves every image on a web page at full size, plus its videos (HLS and DASH streams joined into MP4), in one ZIP. Free and open source.
   * Website: [techygeekshome.info](https://techygeekshome.info/browser-extensions/page-saver/)
   * Source: [GitHub](https://github.com/techygeekshome/PageSaver)
+* **Gemini Watermark Remover** - Removes visible corner watermarks locally when you copy or download images on Gemini pages.
+  * Website: [pictx.ai/tools/gemini-watermark-remover](https://pictx.ai/tools/gemini-watermark-remover)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gemini-watermark-remover/bbjcijbeehiiaakdlokanflmoloioige)
+  * Source: [GitHub](https://github.com/ACs-del/gemini-veo-watermark-remover)
 * **isGenAI** - Right-click any web image to read its Content Credentials (C2PA), AI labels and saved generation prompts in a side panel. Free, no account.
   * Website: [isgenai.com](https://isgenai.com/browser-extension)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/pgcnmndbnkkgifmopgnefnlebklnfbbb)
