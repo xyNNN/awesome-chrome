@@ -330,6 +330,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [fullpagescreenshot.top](https://www.fullpagescreenshot.top)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/full-page-screenshot/llagkaomccnfgbalehoaojiiplacggcd)
   * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/full-page-screenshot/kcgglomafokhbbaafcphmijiokinlecp)
+* **Save Image As** - Right-click any image on a web page to save it as PNG, JPG, WebP or AVIF — converted on your device with no upload — plus a page image scan with ZIP export.
+  * Website: [2chil.github.io/Save-image-as](https://2chil.github.io/Save-image-as/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/save-image-as-%E2%80%94-image-con/lhndcjpmpnnkinfakagdniilcefkmkec)
 
 ## Privacy & Networking
 *Extensions that decide how your browser reaches the network*
