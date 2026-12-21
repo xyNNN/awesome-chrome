@@ -807,6 +807,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **WebSite Locker** - Website blocker for Google Chrome and Microsoft Edge with daily time limits, three lock strengths and a local time ledger; path rules can limit only YouTube Shorts while regular YouTube keeps working.
   * Website: [websitelocker.app](https://websitelocker.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/website-locker-site-block/hngbkmjophpbjgfkpcjnelkmmlinbhmg)
+* **Korte** - Text expander for Chrome and Firefox: type a short shortcut in any text field and get the full email or reply, with date and name fields, optional AI fields that write the part that changes, and shared team folders. Free plan.
+  * Website: [korteapp.com](https://www.korteapp.com/en)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/korte-smart-text-expander/aekfcfhcabieahgbhipgjcknkcdjccla)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
