@@ -381,6 +381,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **KaijuConverter** - Fast universal media and file converter extension supporting PDF, documents, audio, video, and images directly from Chrome.
   * Website: [kaijuconverter.com](https://kaijuconverter.com)
   * Source: [GitHub](https://github.com/PabloCirre/kaijuconverter-extension)
+* **FocusBlock** - Blocks distracting websites by domain or keyword rule, entirely locally with no account and no network requests. Free for 20 rules, with an optional one-time Pro for schedules, a password lock and a focus timer.
+  * Website: [alapha888.github.io/muse-plugins/focus-block.html](https://alapha888.github.io/muse-plugins/focus-block.html)
+  * Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/kdpeddhiegpfadpjiaieoaeiloebgdhp)
 * **Open Stay Focused** - Shares daily time budgets across distracting websites with live countdowns, focus sessions, and local-only usage statistics.
   * Website: [github.com/xingwudao/open-stay-focused](https://github.com/xingwudao/open-stay-focused)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/open-stay-focused/pmfcncldogcmehkdmoekagmlgcjcgpem)
