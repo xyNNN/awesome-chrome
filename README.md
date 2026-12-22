@@ -742,6 +742,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **NeverApply Autofill** - Fills job application forms from your resume, free and without an account, and lets you review before it submits.
   * Website: [neverapply.co](https://neverapply.co)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/faocjhdgmjneijamjenhojhmnclhdhba)
+* **NetGenuine AI Detector** - Checks selected text or the whole page and says whether it reads as human-written or AI-written, or "Not sure" when the signal is unclear.
+  * Website: [netprojects.com/netgenuine-ai-detection](https://netprojects.com/netgenuine-ai-detection)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/netgenuine-ai-detector-ch/kdphghommdhokkcjdlhicpplbaeabchj)
 * **Mail2Action** - Summarizes long Gmail and Outlook Web email threads, pulls out action items with owners and due dates, and shows the thread as an indented reply tree.
   * Website: [mail2action.com](https://mail2action.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mail2action-email-thread/laifdijpofgdieidbakcckadcpeiajae)
