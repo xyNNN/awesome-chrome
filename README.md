@@ -595,6 +595,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/kbmfpngjjgdllneeigpgjifpgocmfgmb)
 * **RemoteHunt** - Shows if a remote job can hire in your country and how well your resume fits; fills application forms but never submits.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hndndpgkabpgbejjkhhnofnjidbhdoam)
+- **Rivilo** - Power tools for Muse AI in Chrome: Allow/Ask/Deny approval rules for agent requests (off by default), usage alerts and stop controls, chat search and export (PDF/Markdown/HTML/JSON/text), bookmarks, saved prompts and multi-step chains. Independent extension, not affiliated with Meta or Muse AI.
+  - Website: [rivilo.tech](https://www.rivilo.tech/)
+  - Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/heiaichdnknabjopljckehmndpdgjhea)
 * **saves** - AI bookmark manager that imports your X, Instagram and TikTok saves and sorts them into folders with summaries and tags. Free tier, paid plan available.
   * Website: [usesaves.com](https://usesaves.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/saves-bookmarks-that-sort/icgldnilcdgphcjiighmogjdggpeaaii)
