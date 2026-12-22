@@ -826,6 +826,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Korte** - Text expander for Chrome and Firefox: type a short shortcut in any text field and get the full email or reply, with date and name fields, optional AI fields that write the part that changes, and shared team folders. Free plan.
   * Website: [korteapp.com](https://www.korteapp.com/en)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/korte-smart-text-expander/aekfcfhcabieahgbhipgjcknkcdjccla)
+* **GridToSheet** - Copies any web table to Excel, Google Sheets, CSV or Markdown in one click — merged cells expanded, numbers kept as numbers — with an optional .xlsx export, scroll capture and filters.
+  * Website: [2chil.github.io/GridToSheet](https://2chil.github.io/GridToSheet/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gridtosheet-%E2%80%94-table-to-ex/plhfihklblemojiialkkobopfialdbpc)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
