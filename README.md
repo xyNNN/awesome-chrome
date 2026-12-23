@@ -283,6 +283,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **WordLinea** - Dual subtitles on YouTube, Netflix and other video sites; a word you look up in them is saved with its line and the exact second, then comes back as a review question.
   * Website: [wordlinea.com](https://wordlinea.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/madndjlafpnkafpncinepeabdeokcpfd)
+* **Yapkin** - Saves a word or phrase from any web page as a flashcard, with its meaning filled in and the sentence it came from. Covers Spanish, French, German, Italian, Brazilian Portuguese and Japanese; free weekly saves, with practice on a paid plan.
+  * Website: [yapkin.app](https://yapkin.app/language-learning-chrome-extension)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/negenhahemmbllbgfoffnclnmclgondn)
 * **YTVT** - Real-time AI voice dubbing and synced bilingual subtitles for any non-DRM tab (YouTube, livestreams, courses, browser podcasts) without muting the page video or requesting `<all_urls>` host permissions; includes free on-device webpage translation in 20 languages.
   * Website: [ytvt.app](https://ytvt.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ytvt-real-time-audio-vide/dnfbcednhljbicgidnbbgmdilhaepbfj)
