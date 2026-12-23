@@ -610,6 +610,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **saves** - AI bookmark manager that imports your X, Instagram and TikTok saves and sorts them into folders with summaries and tags. Free tier, paid plan available.
   * Website: [usesaves.com](https://usesaves.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/saves-bookmarks-that-sort/icgldnilcdgphcjiighmogjdggpeaaii)
+* **Save This Lead** - Saves the company behind a post, job ad or funding story as a sales lead, with the link and your note. Free plan for X, YouTube and Instagram, paid plans for more sites.
+  * Website: [savethislead.com](https://savethislead.com)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ccjcjfnpenleefpcgdhlpggcemojafej)
 * **Session Buddy** - Manage Browser Tabs and Bookmarks with Ease.
   * Website: [sessionbuddy.com](https://sessionbuddy.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/edacconmaakjimmfgnblocblbcdcpbko)
