@@ -368,9 +368,6 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 ## Productivity
 *Apps to improve your productivity during your day*
 
-* **Panawe** - Dictate into any text field, record meetings in a browser tab and transcribe videos into text with speakers and timestamps. Free plan, with a paid Pro plan.
-  * Website: [panawe.com](https://panawe.com)
-  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/panawe-dictation-meeting/mkpidglaaoekidoompjfcdandnligcbl)
 * **AI Chat Folders** - Adds folders and sub-folders to ChatGPT, Claude and Gemini chats, with search and single-chat export to a document file or PDF. Free for up to 5 folders, with a paid Pro plan.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/folders-for-chatgpt-claud/aicnkbagjhkpojhblbhpeonhbcahiebi)
 * **OmniScrobbler** - Open-source browser extension for local viewing and reading history, with optional synchronization to media tracking services (source build).
@@ -575,6 +572,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **OpenScreenShot** - Privacy-first, open-source full-page and region screenshot capture with a built-in annotation editor; everything stays local, no cloud or account.
   * Website: [openscreenshot.app](https://openscreenshot.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hdabbojjccojlapnfjpdppcpfcnhgmdp)
+* **Panawe** - Dictate into any text field, record meetings in a browser tab and transcribe videos into text with speakers and timestamps. Free plan, with a paid Pro plan.
+  * Website: [panawe.com](https://panawe.com)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/panawe-dictation-meeting/mkpidglaaoekidoompjfcdandnligcbl)
 * **Paperkeep** - Downloads the invoices from the billing page you are viewing in one click and renames them date_supplier_amount for your accountant, all locally.
   * Website: [paperkeep.be](https://paperkeep.be/en.html)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mmllhnjkdpilogbaokplljippcnmdopi)
