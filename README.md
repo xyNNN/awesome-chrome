@@ -183,6 +183,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Agent Inspecto** - Let your AI agent control a tab you explicitly arm through 11 fixed actions. Local only, no data collection.
   * Website: [github.com/dankezo/agent-inspecto](https://github.com/dankezo/agent-inspecto)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/agent-inspecto/mmfebhmecbbeffoceapebbaifmgclgci)
+* **uier** - Lets signed-in reviewers pin comments to page elements or selected text without adding a script to the site.
+  * Website: [uier.io/browser-extension](https://uier.io/browser-extension)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/uier/kplfcfnpeljpkbcjgpaefpmggipfpemj)
+  * Source: [GitHub](https://github.com/signalco-io/uier)
 
 ## Fun
 *Some awesome apps to pass time*
