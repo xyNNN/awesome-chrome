@@ -419,6 +419,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [bhm.geoscore.help](https://bhm.geoscore.help/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nomieaphhhhhikklfhmhhjcdgicaikgn)
   * Source: [github.com/qq136692547-cmyk/bookmark-health-master](https://github.com/qq136692547-cmyk/bookmark-health-master)
+* **Browsevo** - Tab manager that saves windows into Workspaces with notes and tasks, takes automatic snapshots and offers to restore tabs missing after a crash. Local-first, no account needed. Free.
+  * Website: [browsevo.com](https://browsevo.com)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/browsevo-%E2%80%93-tab-manager-sa/poifagmlmogaeijdaempobjdnnojdmap)
 * **CareClinic Tracker for Chrome** - Track symptoms, complete medication reminders, and review recent CareClinic trends from Chrome.
   * Website: [careclinic.io](https://careclinic.io)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hmbpfjdbcckaniiehodjdgbhhghpaeok)
