@@ -39,6 +39,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/madpminiehellgphmgigjhpnglcecdfn)
 * **Fog Mode** - Declutter articles, use a reading guide, reduce motion, auto-scroll, play background noise, take breaks and save your place.
   * Website: [whatisbrainfog.com/fog-mode](https://whatisbrainfog.com/fog-mode/)
+* **WebSkins** - Create and save a reading style for one website using a prompt and your own Anthropic API key.
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/webskins/fdjggaobnbpmajhobbcedeonbgmolala)
 
 ## Blogging
 *The best extensions for the editors of our world wide web*
