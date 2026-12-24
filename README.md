@@ -844,7 +844,6 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **GridToSheet** - Copies any web table to Excel, Google Sheets, CSV or Markdown in one click — merged cells expanded, numbers kept as numbers — with an optional .xlsx export, scroll capture and filters.
   * Website: [2chil.github.io/GridToSheet](https://2chil.github.io/GridToSheet/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gridtosheet-%E2%80%94-table-to-ex/plhfihklblemojiialkkobopfialdbpc)
-
 * **NotebookCat** - Imports YouTube videos and playlists, open tabs, highlighted text, and web articles into NotebookLM as sources, in 15 languages. Free tier available, with a paid Pro plan.
   * Website: [notebookcat.pages.dev](https://notebookcat.pages.dev)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ooddkahhfglonheknebfgppbioinlmfk)
