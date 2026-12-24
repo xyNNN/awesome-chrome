@@ -349,6 +349,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Save Image As** - Right-click any image on a web page to save it as PNG, JPG, WebP or AVIF — converted on your device with no upload — plus a page image scan with ZIP export.
   * Website: [2chil.github.io/Save-image-as](https://2chil.github.io/Save-image-as/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/save-image-as-%E2%80%94-image-con/lhndcjpmpnnkinfakagdniilcefkmkec)
+* **Photos Saver** - Downloads your whole Google Photos library, or just a few albums, as normal files sorted into folders. Free up to 500 files, paid after that.
+  * Website: [getbrowserkit.com/photos-saver](https://getbrowserkit.com/photos-saver/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/kjjdlgojdamcnclkmobklmnhclielagm)
 
 ## Privacy & Networking
 *Extensions that decide how your browser reaches the network*
