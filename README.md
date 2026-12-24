@@ -593,6 +593,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Perfect Clock** - World clock in the side panel that shows your calendar events on the timelines of your cities.
   * Website: [perfectclock.cc](https://perfectclock.cc)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/oecbfdgpeigoogoehhkffgpnmiepeefe)
+* **Playlist Exporter for YouTube** - Exports a whole YouTube playlist to CSV, JSON or a TXT list of links, scrolling long playlists automatically. Free, runs locally.
+  * Website: [Playlist export guide](https://shushulee-codex.github.io/shushu-extensions-privacy/guides/export-youtube-playlist-to-csv/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/lmmnokoophoddddlkpkmjlojlnlnipja)
 * **Power Tools for Dynamics 365** - Color-coded environment labels for Dynamics 365 production, UAT and sandbox, with one-click copying of record IDs and links.
   * Website: [power-tools-dynamics365.netlify.app](https://power-tools-dynamics365.netlify.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/power-tools-for-dynamics/mgnhkjjamncecfgmjnopgahlmeimmnka)
