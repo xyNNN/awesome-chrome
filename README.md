@@ -258,6 +258,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Read Frog** - Open-source AI-powered language learning with bilingual translation, article analysis, and vocabulary tools. Supports 80+ languages.
   * Website: [readfrog.app](https://readfrog.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/modkelfkcfjpgbfmnbnllalkiogfofhb)
+* **Recordar Palabras** - Saves a word you select on any page and turns it into a spaced review. Spanish, English, French and German. Reviews need a free account.
+  * Website: [recordarpalabras.com](https://recordarpalabras.com/en)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mioolifachjemphcjcbeiolgegfenanh)
 * **Rolko** - Look up Chinese words on webpages and supported video subtitles; paid plans enable saving new words for spaced-repetition review.
   * Website: [rolko.xyz](https://rolko.xyz)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/cjhnmkfdcdbhgfihggeholgjjhgmenbn)
