@@ -39,6 +39,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/madpminiehellgphmgigjhpnglcecdfn)
 * **Fog Mode** - Declutter articles, use a reading guide, reduce motion, auto-scroll, play background noise, take breaks and save your place.
   * Website: [whatisbrainfog.com/fog-mode](https://whatisbrainfog.com/fog-mode/)
+* **Storefront WCAG & ScriptTag Auditor** - Zero-telemetry MIT Manifest V3 Chromium/Edge extension auditing storefront WCAG 2.2 DOM issues, third-party accessibility overlays, and deprecated Shopify ScriptTags locally.
+  * Website: [github.com/xiaomo945/edge-storefront-wcag-scripttag-auditor](https://github.com/xiaomo945/edge-storefront-wcag-scripttag-auditor)
 * **WebSkins** - Create and save a reading style for one website using a prompt and your own Anthropic API key.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/webskins/fdjggaobnbpmajhobbcedeonbgmolala)
 
