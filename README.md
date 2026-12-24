@@ -708,6 +708,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Waka Time** - Track your time on chrome automatically.
   * Website: [wakatime.com](https://www.wakatime.com/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/jnbbnacmeggbgdjgaoojpmhdlkkpblgi)
+* **Watch Later Cleaner for YouTube** - Backs up the YouTube Watch Later list to CSV, then bulk removes all, watched, unavailable or the first N videos. Free, runs locally.
+  * Website: [Watch Later cleanup guide](https://shushulee-codex.github.io/shushu-extensions-privacy/guides/clear-youtube-watch-later/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ekgnbklljchnfllchaaanbfkfpophehd)
 * **Watch YouTube Highlights** - Plays AI-selected passages from captioned YouTube videos in the original player, with timestamps and full-video context. Freemium with one shared successful AI request per UTC day per stored browser account.
   * Website: [funcove.dev/watchhighlights](https://funcove.dev/watchhighlights/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/watch-youtube-highlights/gjgafcgbbiofiggblecfihaklidijjdf)
