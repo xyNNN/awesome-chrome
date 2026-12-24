@@ -373,6 +373,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [laboskiriste.github.io/unseen](https://laboskiriste.github.io/unseen/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/fibpgcjlnnookmhclhpmhmajileledhd)
   * Source: [github.com/laboskiriste/unseen](https://github.com/laboskiriste/unseen)
+* **VPN Leak Guard** - Tests your VPN for WebRTC, DNS and IP leaks, blocks WebRTC leaks in one click and alerts you when the VPN drops. No analytics.
+  * Website: [github.com/ricco020/vpn-leak-guard](https://github.com/ricco020/vpn-leak-guard)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/dlpikagegmmcphbaalmcedldgpnononn)
 
 ## Productivity
 *Apps to improve your productivity during your day*
