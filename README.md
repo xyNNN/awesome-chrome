@@ -690,7 +690,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Tampermonkey** - The world's most popular userscript manager.
   * Website: [tampermonkey.net](https://www.tampermonkey.net/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo)
-* **Taskade** - Real-time collaborative task lists and outlines for teams.
+* **Taskade** - Workspace for projects, AI agents and automations, with a Chrome extension.
   * Website: [taskade.com](https://www.taskade.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hcobdfnjjaceclfdjpmmpiknimccjpmf)
 * **TinySnap** - Production-ready screenshots made simple for creators, developers and marketers.
