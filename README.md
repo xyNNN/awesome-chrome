@@ -861,6 +861,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **GridToSheet** - Copies any web table to Excel, Google Sheets, CSV or Markdown in one click — merged cells expanded, numbers kept as numbers — with an optional .xlsx export, scroll capture and filters.
   * Website: [2chil.github.io/GridToSheet](https://2chil.github.io/GridToSheet/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gridtosheet-%E2%80%94-table-to-ex/plhfihklblemojiialkkobopfialdbpc)
+* **MailLedger** - Local Gmail invoice and receipt organizer that finds billing emails in your browser, renames PDF receipts cleanly, and exports CSV/ZIP tax archives without cloud uploads. Free tier available, with optional paid plans.
+  * Website: [mailledger.newideas.cc](https://mailledger.newideas.cc/)
+  * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/mailledger-gmail-invoice/)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
