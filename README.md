@@ -595,6 +595,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **OpenScreenShot** - Privacy-first, open-source full-page and region screenshot capture with a built-in annotation editor; everything stays local, no cloud or account.
   * Website: [openscreenshot.app](https://openscreenshot.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hdabbojjccojlapnfjpdppcpfcnhgmdp)
+* **Panawe** - Dictate into any text field, record meetings in a browser tab and transcribe videos into text with speakers and timestamps. Free plan, with a paid Pro plan.
+  * Website: [panawe.com](https://panawe.com)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/panawe-dictation-meeting/mkpidglaaoekidoompjfcdandnligcbl)
 * **Paperkeep** - Downloads the invoices from the billing page you are viewing in one click and renames them date_supplier_amount for your accountant, all locally.
   * Website: [paperkeep.be](https://paperkeep.be/en.html)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mmllhnjkdpilogbaokplljippcnmdopi)
