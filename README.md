@@ -373,6 +373,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Noctis** - Routes browser traffic through your own proxy server over VLESS Reality, VMess, Trojan, Shadowsocks, Hysteria2, TUIC or WireGuard, with per-host routing rules.
   * Website: [noctis.c0nn3ct.info](https://noctis.c0nn3ct.info/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nmhobajopepdpihahepaddpdifdcenpn)
+* **Proxy Workbench** - Opens sites through free checked proxies by country, your own proxy or a local gateway, and tries the next one when a free proxy stops answering. Open source, loaded unpacked.
+  * Website: [proxyworkbench.com](https://proxyworkbench.com/start/extension.html)
+  * Source: [github.com/DavidVoitenko/proxy-workbench](https://github.com/DavidVoitenko/proxy-workbench/tree/main/extensions/browser)
 * **Spoof Me** - Switches between browser identities (user agent, language, timezone, screen, hardware) and warns when a site fingerprints you.
   * Website: [spoof-me.com](https://spoof-me.com/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/spoof-me/onbjkmhileedchimkcmieeiomipdljki)
