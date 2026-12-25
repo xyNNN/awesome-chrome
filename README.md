@@ -1064,6 +1064,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **SendMailAs** - Send and reply from multiple custom domains in one Gmail inbox using your own email provider.
   * Website: [sendmailas.byteloop.me](https://sendmailas.byteloop.me/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/sendmailas-send-mail-as-c/jhkhamofbfmjofmhodclgoimabgajnjj)
+* **BulkPublish** - Turns the page, selected text or image you have open into a post, then publishes or schedules it to 15 social networks. Needs a BulkPublish account; free plan available.
+  * Website: [bulkpublish.com](https://www.bulkpublish.com)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/social-media-scheduler-an/ghpdoohdjijlbldnlffohjphdailmefh)
 
 
 ## Sports
