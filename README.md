@@ -1070,7 +1070,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **BulkPublish** - Turns the page, selected text or image you have open into a post, then publishes or schedules it to 15 social networks. Needs a BulkPublish account; free plan available.
   * Website: [bulkpublish.com](https://www.bulkpublish.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/social-media-scheduler-an/ghpdoohdjijlbldnlffohjphdailmefh)
-
+* **WA Folders** - Adds folder tabs, color labels, search, chat export and follow-up reminders to WhatsApp Web. The free plan includes 10 folders and 10 exports a day. Pro is US$4.99 once. Folders, notes and the search index stay in the browser.
+  * Website: [wafolders.com](https://wafolders.com/?utm_source=github&utm_medium=awesome-list&utm_campaign=b1_outbox&utm_content=20261225-awesome-chrome)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hahfpdlfieloofgjhanljbbnakinfhil?utm_source=github&utm_medium=awesome-list&utm_campaign=b1_outbox&utm_content=20261225-awesome-chrome)
 
 ## Sports
 *Keep on track with your favorite sports club*
