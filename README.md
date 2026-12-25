@@ -497,6 +497,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Evernote Web Clipper** - The easiest way to save, mark up and share anything you see online.
   * Website: [evernote.com/web-clipper](https://evernote.com/web-clipper)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/pioclpoplcdbaefihamjohnefbikjilc)
+* **Fileverity AI Detector** - Checks selected text, a whole page or a Google Doc for AI writing in 7 languages and highlights the flagged passages on the page. New accounts get free credits.
+  * Website: [fileverity.com/en/ai-detector-chrome-extension](https://fileverity.com/en/ai-detector-chrome-extension)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/njmpccpmanabgjkoimalhhcapfpbeond)
 * **GetAskAI** - Summarizes or explains any web page, YouTube video or X post with AI in one click, without an account.
   * Website: [getaskai.com](https://getaskai.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gbkjnpebpjjdbhacfmephblfiioidhgb)
