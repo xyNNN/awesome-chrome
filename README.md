@@ -212,6 +212,11 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [binderpage.com](https://binderpage.com/tools/pokemon-card-scanner)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/pokemon-card-scanner/ihoammlpkpkedekjmamdkabgonkogdmc)
   * Source: [GitHub](https://github.com/binderpage/pokemon-card-scanner)
+* **Koi Pond** - Japanese koi swim over the page you're on and follow you from tab to tab. Click an empty spot to feed them. No account, no ads.
+  * Website: [koi-pond.chengmarc.com](https://koi-pond.chengmarc.com/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/koi-pond-fish-on-your-web/kappohdhbponbogmmkgndedgkjjgecen)
+  * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/koi-pond/)
+  * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/koi-pond-fish-on-your-we/kdamcemflkbgcafknokilleofcfldndj)
 
 ## Language & Translation
 *Learn languages and translate content while browsing*
