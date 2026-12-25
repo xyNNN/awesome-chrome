@@ -223,6 +223,11 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ablmhcbfaihfaddjblphaomffanfolkp)
 * **Twitch Alternate Player** - Open-source Twitch viewing extension for Chrome and Edge with up to four streams, keyboard audio focus, and customizable chat. Manual installation from GitHub.
   * Website: [github.com/Allrounder687/Twitch-Alternate-Player](https://github.com/Allrounder687/Twitch-Alternate-Player)
+* **Koi Pond** - Japanese koi swim over the page you're on and follow you from tab to tab. Click an empty spot to feed them. No account, no ads.
+  * Website: [koi-pond.chengmarc.com](https://koi-pond.chengmarc.com/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/koi-pond-fish-on-your-web/kappohdhbponbogmmkgndedgkjjgecen)
+  * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/koi-pond/)
+  * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/koi-pond-fish-on-your-we/kdamcemflkbgcafknokilleofcfldndj)
 
 ## Language & Translation
 *Learn languages and translate content while browsing*
