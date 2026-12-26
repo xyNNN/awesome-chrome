@@ -656,6 +656,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **SF Power Toolkit** - Free Salesforce inspector and SOQL query runner for admins and developers, with color-coded Production, Sandbox and Dev org labels, duplicate-tab blocking and one-click record ID copying.
   * Website: [cool-treacle-2533f9.netlify.app](https://cool-treacle-2533f9.netlify.app/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/jmohkialbchhgkicbbgkknjocneckkol)
+* **Shoo for YouTube** - Blocks the YouTube channels you pick in search, next to the player, in comments and in Shorts, hides videos by title words, and imports BlockTube lists.
+  * Website: [somestay07.github.io/errand-for-youtube/shoo](https://somestay07.github.io/errand-for-youtube/shoo/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/pcihlbcfalicbiclgcfndjhigpeffbcl)
+  * Source: [github.com/SomeStay07/shoo-for-youtube](https://github.com/SomeStay07/shoo-for-youtube)
 * **Simple Sticky Notes** - Pin persistent notes to web pages and use a flexible AI assistant to understand what you read, develop ideas, and work with your notes.
   * Website: [simplestickynotes.xyz](https://simplestickynotes.xyz/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/lkkkngnoflaeicokibjcmgjacmhlnghg)
