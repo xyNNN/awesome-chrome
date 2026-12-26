@@ -419,6 +419,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **A1** - Shows a grid of hand-picked website design inspiration from A1 in every new tab, with random, latest and popular views. No account needed.
   * Website: [a1.gallery](https://www.a1.gallery)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/phfbefhdgaldaacfkkeeegodkckccioi)
+* **AI Chat Exporter** - Export ChatGPT, Claude, Gemini, and DeepSeek conversations to clean PDF, Markdown, HTML, TXT, or JSON 100% locally in your browser with zero server uploads.
+  * Website: [neocortexai.in/ai-chat-exporter](https://neocortexai.in/ai-chat-exporter)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/dhjbkabkopajddjinfdlooppcajoclag)
 * **AI Label Filter for YouTube** - Dims YouTube videos labelled as made with AI, with an option to hide them.
   * Website: [github.com/Nova-47/ai-label-filter-for-youtube](https://github.com/Nova-47/ai-label-filter-for-youtube)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/bkobanajomgkmbcdkmmalfjdicidcajk)
