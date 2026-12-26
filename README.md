@@ -467,6 +467,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Clicked** - Highlight any text on a page or PDF and get a quick overview, the full detail, or an analogy, in 15+ languages.
   * Website: [tryclicked.app](https://tryclicked.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/clicked/ocmgkhfoojblkdeaciadnnhklblaldpk)
+* **Clipslurp** - Downloads the video on the current tab with yt-dlp through a small server on your own computer, with live progress in the side panel. Open source (MIT); installed from source and needs Python and ffmpeg.
+  * Website: [github.com/lamama9/clipslurp](https://github.com/lamama9/clipslurp)
 * **Coda One** - AI detector, humanizer, rewriter and grammar checker for your writing in Chrome.
   * Website: [codaone.ai](https://www.codaone.ai/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/codaone-ai-writing-assist/ieomknnokmlomhmpkkpdjibkmjpfodpp)
