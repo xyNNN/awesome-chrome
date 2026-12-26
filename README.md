@@ -212,6 +212,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [binderpage.com](https://binderpage.com/tools/pokemon-card-scanner)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/pokemon-card-scanner/ihoammlpkpkedekjmamdkabgonkogdmc)
   * Source: [GitHub](https://github.com/binderpage/pokemon-card-scanner)
+* **AutoWebtoon** - Scrolls webtoons and manhwa for you on WEBTOON, Tapas, Naver Webtoon and KakaoPage, stopping on each panel and waiting longer when there is more text. Paid after a free trial.
+  * Website: [autowebtoon.com](https://autowebtoon.com/index-en.html)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ablmhcbfaihfaddjblphaomffanfolkp)
 
 ## Language & Translation
 *Learn languages and translate content while browsing*
