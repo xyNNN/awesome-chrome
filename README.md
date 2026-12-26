@@ -1073,7 +1073,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **BulkPublish** - Turns the page, selected text or image you have open into a post, then publishes or schedules it to 15 social networks. Needs a BulkPublish account; free plan available.
   * Website: [bulkpublish.com](https://www.bulkpublish.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/social-media-scheduler-an/ghpdoohdjijlbldnlffohjphdailmefh)
-
+* **Clean Feed** - Turns X, LinkedIn, Facebook and Instagram black and white and hides images and video, one site at a time. Free for 1 day, then a one-time payment.
+  * Website: [ami3466.github.io/browser-extensions/clean-feed](https://ami3466.github.io/browser-extensions/clean-feed/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/clean-feed-simple-feed-fo/kbgdobgilgbdekpgnaeehanaplpekcpm)
 
 ## Sports
 *Keep on track with your favorite sports club*
