@@ -73,6 +73,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **CodePrettify** - Formats and highlights JavaScript, JSON, CSS, and RSS files, with validation, code folding, search, and diff tools.
   * Website: [prettify.cloud](https://prettify.cloud)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ijhgclhipdfnaphhcipbnblgoemcaioj)
+* **Design Context** - Extracts any website's color roles via Oklab clustering, typography scale, spacing grid, and components into DESIGN.md, Tailwind v4 `@theme`, or W3C DTCG JSON locally in your browser.
+  * Website: [neocortexai.in/design-context](https://neocortexai.in/design-context)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/jbbjcejgmbplhdpmjcoaipahlnfeigdl)
 * **JSONView** - Validate and view JSON documents.
   * Chrome Web Store: [Chrome Web Store](https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc)
 * **OctoTree** - Navigate and review GitHub code with ease.
