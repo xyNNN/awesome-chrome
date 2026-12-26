@@ -885,6 +885,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Add to Calendar** - Fills in the title, date, time, place and time zone of an event from a web page, email or PDF, then saves it to Google Calendar or an .ics file. 5 adds a month are free, unlimited is a one-time payment.
   * Website: [ami3466.github.io/browser-extensions/add-to-calendar](https://ami3466.github.io/browser-extensions/add-to-calendar/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/add-to-calendar/mhdojfnnafncbfaeepfbijinpbkdeaif)
+* **Frontier AI Feed Reader** - Open-source, zero-dependency Manifest V3 RSS and Atom reader for 10 frontier AI research labs and engineering blogs, with a New Tab dashboard, Chrome Side Panel, toolbar popup, instant title search, color-coded source filters, 30-minute local caching, light/dark mode, and OPML export.
+  * Website: [github.com/amir-h-rassafi/frontier-rss-reader](https://github.com/amir-h-rassafi/frontier-rss-reader)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/frontier-ai-feed-reader/fahecahilojnminbenmjifpaopiofghk)
+
 
 ## Search Tools
 *You search for something? Looking here for your tools*
