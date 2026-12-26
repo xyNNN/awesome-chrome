@@ -616,6 +616,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Perfect Clock** - World clock in the side panel that shows your calendar events on the timelines of your cities.
   * Website: [perfectclock.cc](https://perfectclock.cc)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/oecbfdgpeigoogoehhkffgpnmiepeefe)
+* **Playlist Exporter for YouTube** - Exports a whole YouTube playlist to CSV, JSON or a TXT list of links, scrolling long playlists automatically. Free, runs locally.
+  * Website: [shushulee-codex.github.io/shushu-extensions-privacy/guides/export-youtube-playlist-to-csv](https://shushulee-codex.github.io/shushu-extensions-privacy/guides/export-youtube-playlist-to-csv/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/lmmnokoophoddddlkpkmjlojlnlnipja)
 * **Power Tools for Dynamics 365** - Color-coded environment labels for Dynamics 365 production, UAT and sandbox, with one-click copying of record IDs and links.
   * Website: [power-tools-dynamics365.netlify.app](https://power-tools-dynamics365.netlify.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/power-tools-for-dynamics/mgnhkjjamncecfgmjnopgahlmeimmnka)
@@ -731,6 +734,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Waka Time** - Track your time on chrome automatically.
   * Website: [wakatime.com](https://www.wakatime.com/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/jnbbnacmeggbgdjgaoojpmhdlkkpblgi)
+* **Watch Later Cleaner for YouTube** - Backs up the YouTube Watch Later list to CSV, then bulk removes all, watched, unavailable or the first N videos. Free, runs locally.
+  * Website: [shushulee-codex.github.io/shushu-extensions-privacy/guides/clear-youtube-watch-later](https://shushulee-codex.github.io/shushu-extensions-privacy/guides/clear-youtube-watch-later/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ekgnbklljchnfllchaaanbfkfpophehd)
 * **Watch YouTube Highlights** - Plays AI-selected passages from captioned YouTube videos in the original player, with timestamps and full-video context. Freemium with one shared successful AI request per UTC day per stored browser account.
   * Website: [funcove.dev/watchhighlights](https://funcove.dev/watchhighlights/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/watch-youtube-highlights/gjgafcgbbiofiggblecfihaklidijjdf)
