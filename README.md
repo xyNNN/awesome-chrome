@@ -867,6 +867,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **NotebookCat** - Imports YouTube videos and playlists, open tabs, highlighted text, and web articles into NotebookLM as sources, in 15 languages. Free tier available, with a paid Pro plan.
   * Website: [notebookcat.pages.dev](https://notebookcat.pages.dev)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ooddkahhfglonheknebfgppbioinlmfk)
+* **Add to Calendar** - Fills in the title, date, time, place and time zone of an event from a web page, email or PDF, then saves it to Google Calendar or an .ics file. 5 adds a month are free, unlimited is a one-time payment.
+  * Website: [ami3466.github.io/browser-extensions/add-to-calendar](https://ami3466.github.io/browser-extensions/add-to-calendar/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/add-to-calendar/mhdojfnnafncbfaeepfbijinpbkdeaif)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
@@ -1070,7 +1073,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **BulkPublish** - Turns the page, selected text or image you have open into a post, then publishes or schedules it to 15 social networks. Needs a BulkPublish account; free plan available.
   * Website: [bulkpublish.com](https://www.bulkpublish.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/social-media-scheduler-an/ghpdoohdjijlbldnlffohjphdailmefh)
-
+* **Clean Feed** - Turns X, LinkedIn, Facebook and Instagram black and white and hides images and video, one site at a time. Free for 1 day, then a one-time payment.
+  * Website: [ami3466.github.io/browser-extensions/clean-feed](https://ami3466.github.io/browser-extensions/clean-feed/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/clean-feed-simple-feed-fo/kbgdobgilgbdekpgnaeehanaplpekcpm)
 
 ## Sports
 *Keep on track with your favorite sports club*
