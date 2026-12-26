@@ -1104,6 +1104,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **HARD** - Blocks phishing and lookalike sites, pauses risky payments, and checks scam texts and calls, for the whole family. Free, with paid family plans.
   * Website: [hard.fyi](https://hard.fyi)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/cjombajfggahaccmdjmlfhcbibpnlcho)
+* **Solana Rug-Shield Overlay** - Open-source MIT Manifest V3 extension overlaying live Solana SPL mint/freeze authority, liquidity, and rug-risk verdicts on DexScreener, Solscan, Birdeye, and Pump.fun.
+  * Website: [github.com/adityawirawan002/solana-rug-shield-extension](https://github.com/adityawirawan002/solana-rug-shield-extension)
 
 ## Authors
 
