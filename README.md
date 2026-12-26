@@ -73,6 +73,12 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **CodePrettify** - Formats and highlights JavaScript, JSON, CSS, and RSS files, with validation, code folding, search, and diff tools.
   * Website: [prettify.cloud](https://prettify.cloud)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ijhgclhipdfnaphhcipbnblgoemcaioj)
+* **Design Context** - Extracts any website's color roles via Oklab clustering, typography scale, spacing grid, and components into DESIGN.md, Tailwind v4 `@theme`, or W3C DTCG JSON locally in your browser.
+  * Website: [neocortexai.in/design-context](https://neocortexai.in/design-context)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/jbbjcejgmbplhdpmjcoaipahlnfeigdl)
+* **JSON Viewer, Formatter, Pretty Print & Editor** - Local Manifest V3 JSON viewer and editor with exact 64-bit integer precision, Web Worker JSONPath queries, side-panel diff, and JSON Schema validation.
+  * Website: [neocortexai.in/json-viewer](https://neocortexai.in/json-viewer)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/jhhhgkcnioifonkideopfehfhlecibng)
 * **JSONView** - Validate and view JSON documents.
   * Chrome Web Store: [Chrome Web Store](https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc)
 * **OctoTree** - Navigate and review GitHub code with ease.
@@ -1027,6 +1033,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Cursive Text Generator** - Convert text into Unicode cursive letters to paste into bios, posts and chats.
   * Website: [cursive-text-generator.net](https://cursive-text-generator.net)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nkjldlbnffdfbhhpphgpblakblgfgook)
+* **X Tweet Deleter** - Bulk-delete old tweets, replies, and reposts by date or keyword directly inside your X tab with no password or API key required.
+  * Website: [neocortexai.in/twitter-manager](https://neocortexai.in/twitter-manager)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gmhfgnlgfheepffldfiocempkilphkkj)
 * **X Vision for X** - Scores fresh X (Twitter) posts as reply opportunities, shows the reasons, and tracks your replies. Read-only; never posts for you.
   * Website: [xvision.lol](https://xvision.lol)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/x-vision-for-x/mgljfflddfmhpefojkldeeleijdfefpd)
