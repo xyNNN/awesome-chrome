@@ -968,6 +968,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **PodProfit & Resize Guard** - Etsy and print-on-demand profit calculator, 300-DPI PNG resizer, and trademark risk scanner running locally in Chrome. Free toolkit with optional Pro upgrade.
   * Website: [tryouraitools.com](https://tryouraitools.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/eenoeaknlidiefhnhkejkbecoekdgooe)
+* **Listing Limits** - Live character counts next to Etsy and Amazon KDP listing fields as you type, plus a starter list of commonly flagged trademark words. Free, no account.
+  * Website: [listinglimits.pages.dev](https://listinglimits.pages.dev)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/cfdjekhcgijhkcagaoaeghenclccmjmk)
 
 ## Social & Communication
 *Facebook, Twitter, Google+, Pinterest and so on..*
