@@ -277,6 +277,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hpclflniaodahnfkpbplebjakiedjlll)
 * **Subtitle Translator** - Hover any word in video subtitles for an on-device translation, save it with its sentence, and export to Anki, CSV, Excel or PDF.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/floomboamhlmkalghefpabefhciknllf)
+* **Tingdong** - Shows live captions and a translation from the audio of one Chrome tab, even when the video has no subtitles.
+  * Website: [tingdong.app/extension](https://tingdong.app/extension)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/iajjimcdlekihbojpeabniikdkcjgaif?hl=en)
 * **TranslateManga** - Translates manga, manhwa and comic images on the sites you read, erasing the original text and typesetting the translation inside the speech bubbles; also a web app for uploaded pages. 50+ languages, free tier with paid plans.
   * Website: [translatemanga.net](https://translatemanga.net)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/manga-extension/ingknjcjpdbnhcimgfblggljmapfghhk)
