@@ -1094,6 +1094,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Clean Feed** - Turns X, LinkedIn, Facebook and Instagram black and white and hides images and video, one site at a time. Free for 1 day, then a one-time payment.
   * Website: [ami3466.github.io/browser-extensions/clean-feed](https://ami3466.github.io/browser-extensions/clean-feed/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/clean-feed-simple-feed-fo/kbgdobgilgbdekpgnaeehanaplpekcpm)
+* **XPilot** - Live X (Twitter) trend boards, web utilities, and a Chrome sidebar showing hourly view pace, creator rankings, and weighted character checks.
+  * Website: [xpilot.one](https://xpilot.one/en/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/dejfhjbmonpjnpiifeepkhhbjjaklmgn)
 
 ## Sports
 *Keep on track with your favorite sports club*
