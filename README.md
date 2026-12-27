@@ -216,7 +216,7 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [autowebtoon.com](https://autowebtoon.com/index-en.html)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ablmhcbfaihfaddjblphaomffanfolkp)
 * **Twitch Alternate Player** - Open-source Twitch viewing extension for Chrome and Edge with up to four streams, keyboard audio focus, and customizable chat. Manual installation from GitHub.
-  * Website: [GitHub](https://github.com/Allrounder687/Twitch-Alternate-Player)
+  * Website: [github.com/Allrounder687/Twitch-Alternate-Player](https://github.com/Allrounder687/Twitch-Alternate-Player)
 
 ## Language & Translation
 *Learn languages and translate content while browsing*
