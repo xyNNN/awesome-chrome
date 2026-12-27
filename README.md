@@ -1,6 +1,9 @@
 # Awesome Chrome
 
-[![Software License](https://img.shields.io/badge/license-CC0%201.0%20Universal-brightgreen.svg?style=flat-square)](LICENSE)
+[![Software License](https://img.shields.io/badge/license-CC0%201.0%20Universal-* **IPCrazy Proxy** - Open-source Manifest V3 proxy switcher for HTTP(S) and SOCKS5 with automatic HTTP 407 authentication, bulk TXT/CSV import, direct bypass whitelists, and 1-click exit IP checks. Works standalone with any proxy; MIT licensed.
+  * Website: [ipcrazy.com/chrome-extension](https://ipcrazy.com/chrome-extension)
+  * Source: [github.com/ipcrazy-com/ipcrazy-proxy-extension](https://github.com/ipcrazy-com/ipcrazy-proxy-extension)
+brightgreen.svg?style=flat-square)](LICENSE)
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
 ![repository header](https://raw.githubusercontent.com/xyNNN/awesome-chrome/master/files/header.jpg?token=AB1yFkfxzIWuiVQ_gK-BcUi97mlI4B3sks5WBZlmwA%3D%3D)
