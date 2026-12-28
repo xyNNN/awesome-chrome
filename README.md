@@ -919,6 +919,12 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Frontier AI Feed Reader** - Open-source RSS and Atom reader for 14 frontier AI labs and blogs across New Tab, Side Panel, and popup, with local caching and no tracking.
   * Website: [github.com/amir-h-rassafi/frontier-rss-reader](https://github.com/amir-h-rassafi/frontier-rss-reader)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/frontier-ai-feed-reader/fahecahilojnminbenmjifpaopiofghk)
+* **PayoutZero** - Converts Etsy, Shopify Payments, Amazon Seller Central, and Stripe payout CSVs into cent-balanced QuickBooks Online and Xero journal CSVs plus a 3-tab Excel tax workbook locally in your browser with zero permissions or uploads. Free 1-period preview, with an optional one-time pass.
+  * Website: [effe88.github.io/payoutzero](https://effe88.github.io/payoutzero/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/illgecmimhijlcehbhaoonegpdojimbo)
+* **CAMTrueUp** - Reconciles commercial real estate NNN and CAM charges from QuickBooks, AppFolio, Buildium, and Xero CSVs into 62-formula 4-tab Excel workbooks and tenant audit dispute letters locally in your browser with zero permissions or uploads. Free interactive audit, with an optional one-time pass.
+  * Website: [effe88.github.io/camtrueup](https://effe88.github.io/camtrueup/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gabapemafkkchdgkajbphldamjkongco)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
