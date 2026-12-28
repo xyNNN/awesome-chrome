@@ -1138,6 +1138,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **XPilot** - Live X (Twitter) trend boards, web utilities, and a Chrome sidebar showing hourly view pace, creator rankings, and weighted character checks.
   * Website: [xpilot.one](https://xpilot.one/en/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/dejfhjbmonpjnpiifeepkhhbjjaklmgn)
+* **RedSutra** - Drafts Reddit replies in your own voice with six tone buttons in the reply box, using your own Gemini, OpenAI or xAI key. You edit and post each reply yourself.
+  * Website: [redsutra.app](https://redsutra.app)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/kjddggcgcinpnifgecigkgpikpdjdhoa)
 
 ## Sports
 *Keep on track with your favorite sports club*
