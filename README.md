@@ -920,6 +920,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [github.com/amir-h-rassafi/frontier-rss-reader](https://github.com/amir-h-rassafi/frontier-rss-reader)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/frontier-ai-feed-reader/fahecahilojnminbenmjifpaopiofghk)
 
+* **500Toolbox Instant Tools** - Opens a palette of 500+ free online tools from any tab, with search, favourites, recent tools and a full-page screenshot tool.
+  * Website: [500toolbox.com](https://www.500toolbox.com/)
+  *  Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/500toolbox-instant-tools/cgecinliplcffjooacibljcgdedpbhbg)
+
 ## Search Tools
 *You search for something? Looking here for your tools*
 
