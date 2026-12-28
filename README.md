@@ -1009,6 +1009,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Listing Limits** - Live character counts next to Etsy and Amazon KDP listing fields as you type, plus a starter list of commonly flagged trademark words. Free, no account.
   * Website: [listinglimits.pages.dev](https://listinglimits.pages.dev)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/cfdjekhcgijhkcagaoaeghenclccmjmk)
+* **DropGuard** - Screens product titles against 100,000+ USPTO and Illinois TRO trademark records, detects active Shopify themes, and estimates 1688 profit margins and break-even ROAS across 19 currencies. Free, no account required.
+  * Website: [dropguard.pages.dev](https://dropguard.pages.dev/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/beonhmmcnpplhahoicndfabcimbbmjkm)
+  * Source: [github.com/zxj0302/dropguard](https://github.com/zxj0302/dropguard)
 
 ## Social & Communication
 *Facebook, Twitter, Google+, Pinterest and so on..*
