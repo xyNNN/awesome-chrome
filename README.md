@@ -608,6 +608,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Minds Research Companion** - Send selected web content to Minds and ask an AI audience about it.
   * Website: [getminds.ai](https://getminds.ai)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/focicdfpkgjgdnbmidpgkcokbipndjap)
+* **Mirvio Downloader** - Save direct public MP4, WebM, and MOV videos locally with zero watermarks, toggle TikTok, Reels, Shorts, and Meta 4:5 safe-zone overlays, inspect video ad specs, and detect 21 ad-tag and funnel trackers. Free for local downloads and QA, with optional paid cloud plans.
+  * Website: [mirvio.ai/extensions](https://mirvio.ai/extensions)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mirvio-downloader/dehkebdjcfhiflbbefoffldchgkfinne)
 * **Mock Interview Copilot** - Practise interviews out loud with an AI interviewer that asks questions from your CV and the job description and scores each answer.
   * Website: [mic.zapxlabs.com](https://mic.zapxlabs.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hepiepplociopimcmiokhljimceglaac)
