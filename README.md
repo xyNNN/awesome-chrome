@@ -714,6 +714,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **SupWriter** - Humanize, paraphrase and grammar-check text on any page, with a per-sentence AI score, in 50+ languages.
   * Website: [supwriter.com](https://supwriter.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nheagnfbfogjlnelhbliickieocnheai)
+* **SwipeHarbor** - 1-click Store and Funnel X-Ray plus Meta Ad Library forever-links, ad saving, and cross-network brand lookup across 13 ad networks (Meta, AppLovin, NewsBreak, YouTube, Rumble, and native ad platforms). Free extension tools with optional paid SwipeHarbor plans.
+  * Website: [swipeharbor.com/extensions](https://swipeharbor.com/extensions)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/swipeharbor-save-ads-and/amhpaiflbdngkpenmdlbdchgkfkfilka)
 * **Tab Shoebox** - Saves your open tabs in one click and keeps automatic local backups, a 7-day trash and OneTab import. Free, no account, nothing leaves your device. Not on the Chrome Web Store yet; install it from the GitHub release.
   * Website: [markobonna.github.io/tab-ark](https://markobonna.github.io/tab-ark/)
 * **Tab Suspender** - Suspends inactive tabs to free memory. Skips the active tab, pinned tabs, tabs playing audio and tabs with unsaved form input. MV3, MIT, no network requests.
