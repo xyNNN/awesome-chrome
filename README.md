@@ -195,6 +195,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [uier.io/browser-extension](https://uier.io/browser-extension)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/uier/kplfcfnpeljpkbcjgpaefpmggipfpemj)
   * Source: [GitHub](https://github.com/signalco-io/uier)
+* **SchemaPeek** - Free, no-login Chrome side-panel extension for on-page SEO audits (headings, meta/SERP preview, broken link checker separating blocked vs 404s, JSON-LD/microdata schema, hreflang, redirects, robots.txt, and CSV/Markdown/JSON export).
+  * Website: [hassanr8998.github.io/seo-lens](https://hassanr8998.github.io/seo-lens/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/schemapeek-free-seo-audit/oajembmgegfkcnidgobkhdaiddcbggmb)
 
 ## Fun
 *Some awesome apps to pass time*
