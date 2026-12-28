@@ -735,6 +735,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Tabs Outliner** - Session manager.
   * Website: [tabsoutliner.com](https://tabsoutliner.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/eggkanocgddhmamlbiijnphhppkpkmkl)
+* **TabSpine** - Organize Chrome tabs in a tree, import Tabs Outliner backups and reopen saved branches.
+  * Website: [TabSpine by Zalevsky Tools](https://zalevskyvova.github.io/tabspine/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/jjjcjldabmmabokkflmmhjpkkhphpbpb)
 * **Tabwell** - Save and restore Chrome windows with their tab groups using local snapshot storage. Free plan with optional Pro features.
   * Website: [tabwell.org](https://tabwell.org/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/tabwell/ckkifiiepifeihfoblhhjmbigjcjpfdk)
