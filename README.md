@@ -1021,6 +1021,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [dropguard.pages.dev](https://dropguard.pages.dev/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/beonhmmcnpplhahoicndfabcimbbmjkm)
   * Source: [github.com/zxj0302/dropguard](https://github.com/zxj0302/dropguard)
+* **Dealzy: Live Multi-Store Price Compare** - Free Chrome extension comparing available product prices and offers across supported stores in India; some outbound links may be affiliate links.
+  * Website: [dealzy.in](https://dealzy.in/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/bmobmgoljmchljmgooifbbmfkkmlfoak)
 
 ## Social & Communication
 *Facebook, Twitter, Google+, Pinterest and so on..*
