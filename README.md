@@ -105,6 +105,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/iondecjdokngnlkfpipgolgkfegpmjca)
 * **Chat Export** - Chrome MV3 extension for local export of ChatGPT, Claude, Grok, and Copilot chats; pairs with a local MCP server for agent list, export, create, and ask on logged-in sessions.
   * Website: [github.com/svergio/chat-export-extension](https://github.com/svergio/chat-export-extension)
+* **All API Hub** - Manage AI API accounts and keys, check balances, and compare model prices without opening each provider's dashboard.
+  * Website: [all-api-hub.qixing1217.top/en](https://all-api-hub.qixing1217.top/en/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/lapnciffpekdengooeolaienkeoilfeo)
+  * Source: [GitHub](https://github.com/qixing-jk/all-api-hub)
 * **React Debugger** - Chrome DevTools panel unifying React Timeline, Performance, Memory, Side Effects, Redux, CLS, and AI-powered analysis into a single tab.
   * Website: [github.com/hoainho/react-debugger-extension](https://github.com/hoainho/react-debugger-extension)
 * **Agent Browser Shield** - Sits between an AI agent and web pages, masking PII/credentials, blocking prompt injection, and stripping dark patterns before the page reaches the model.
