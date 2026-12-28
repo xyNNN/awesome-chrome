@@ -295,6 +295,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Twinline** - Shows Chinese translations below existing YouTube subtitles and translates web pages paragraph by paragraph, with an on-device option in Chrome.
   * Website: [hidaydream.cloud](https://hidaydream.cloud/twinline/en/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/twinline/dnpdkhjoephecffekgldnaooolnffeih)
+* **TwoCaptions** - Shows dual subtitles on YouTube in 28 languages, with an opt-in Netflix Beta, on Chrome, Edge and Firefox; dual subtitles are free, and an optional one-time Pro upgrade adds offline dictionary lookup, pronunciation, sentence replay, a Phrase Book, Anki CSV export and subtitle downloads.
+  * Website: [twocaptions.com](https://twocaptions.com/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/twocaptions-youtube-dual/cbfmodohiepmiaddbeccjkifbdobeeek)
 * **WatchTranslate** - Shows original and translated subtitles together on YouTube, X and Bilibili videos, and generates them from speech when a video has no captions.
   * Website: [watchtranslate.com](https://watchtranslate.com/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/watchtranslate/hemeledljbicanlpncljagnllpojjjdo)
