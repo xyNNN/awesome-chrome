@@ -534,6 +534,11 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Gmailytics** - See which senders fill your inbox, then batch trash or archive them and unsubscribe from newsletters.
   * Website: [gmailytics.com](https://gmailytics.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nmmkncnnggchmnoinmpoockpdpboonkj)
+* **GridLatch** - Exports HTML tables and WAI-ARIA grids to CSV, TSV, Markdown, or `.xlsx` locally in the browser, preserving `rowspan`/`colspan` merges, leading zeros, and 16+ digit IDs, with multi-page append and multi-sheet workbooks; free core (CSV up to 200 rows and TSV), optional one-time Pro.
+  * Website: [gridlatch.pages.dev](https://gridlatch.pages.dev/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gridlatch-%E2%80%94-web-table-to/ekmphbojoimlhfofggjkacckbjddjile)
+  * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/gridlatch-%E2%80%94-web-table-to-/bbnmbaofpglmecncdlcgblagcffpinma)
+  * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/addon/gridlatch/)
 * **gridtabs** - Turns your new tab into a dense grid of sites, with to-do, notes and weather cells beside them.
   * Website: [gridtabs.com](https://gridtabs.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nhcidkofkagklopdgpffffienpjlmpjg)
