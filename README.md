@@ -453,6 +453,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [BaitBuster.app](https://BaitBuster.app/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gblfemaaepfkkchgajifbdpfchffoeii)
   * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/baitbuster-app/)
+* **BlueBlox** - Free AI sidebar that answers questions about the page, summarizes YouTube videos, chats with documents and translates pages, no login needed.
+  * Website: [blueblox.global](https://blueblox.global)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/jdjehhhgpdkjlppnfhdcakabingjpodg)
 * **BoBo Speed** - Open-source HTML5 video speed controller (0.1x–16x) with 300% audio boost, night mode compressor, A-B loop, PiP, and customizable shortcuts. Free, ad-free (MIT), 36 languages.
   * Website: [speed.tihub.com](https://speed.tihub.com/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa)
