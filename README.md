@@ -1141,6 +1141,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **XPilot** - Live X (Twitter) trend boards, web utilities, and a Chrome sidebar showing hourly view pace, creator rankings, and weighted character checks.
   * Website: [xpilot.one](https://xpilot.one/en/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/dejfhjbmonpjnpiifeepkhhbjjaklmgn)
+* **Voltura Reel Player** - Play Facebook Reels and Stories in fullscreen, slow down videos and loop a section. Also works on YouTube videos and Shorts.
+  * Website: [reels.voltura.se](https://reels.voltura.se/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/voltura-reel-player/lmifcnkdamfogmmenenndpccgcbjnedn)
 
 ## Sports
 *Keep on track with your favorite sports club*
