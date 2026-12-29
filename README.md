@@ -223,6 +223,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ablmhcbfaihfaddjblphaomffanfolkp)
 * **Twitch Alternate Player** - Open-source Twitch viewing extension for Chrome and Edge with up to four streams, keyboard audio focus, and customizable chat. Manual installation from GitHub.
   * Website: [github.com/Allrounder687/Twitch-Alternate-Player](https://github.com/Allrounder687/Twitch-Alternate-Player)
+* **Voltura IMDb Poster Browser** - Browse a person’s IMDb credits as a grid of posters, filter by role and compare IMDb and Rotten Tomatoes ratings.
+  * Website: [imdb.voltura.se](https://imdb.voltura.se/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/voltura-imdb-poster-brows/enkeicnpgjfgaacchhbbdfhiblogekgb)
 
 ## Language & Translation
 *Learn languages and translate content while browsing*
@@ -1138,6 +1141,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **XPilot** - Live X (Twitter) trend boards, web utilities, and a Chrome sidebar showing hourly view pace, creator rankings, and weighted character checks.
   * Website: [xpilot.one](https://xpilot.one/en/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/dejfhjbmonpjnpiifeepkhhbjjaklmgn)
+* **Voltura Reel Player** - Play Facebook Reels and Stories in fullscreen, slow down videos and loop a section. Also works on YouTube videos and Shorts.
+  * Website: [reels.voltura.se](https://reels.voltura.se/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/voltura-reel-player/lmifcnkdamfogmmenenndpccgcbjnedn)
 
 ## Sports
 *Keep on track with your favorite sports club*
