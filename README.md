@@ -1173,6 +1173,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/cjombajfggahaccmdjmlfhcbibpnlcho)
 * **Solana Rug-Shield Overlay** - Open-source MIT Manifest V3 extension overlaying live Solana SPL mint/freeze authority, liquidity, and rug-risk verdicts on DexScreener, Solscan, Birdeye, and Pump.fun.
   * Website: [github.com/adityawirawan002/solana-rug-shield-extension](https://github.com/adityawirawan002/solana-rug-shield-extension)
+* **Smart Downloader — Official Link Finder** - Open-source MIT Manifest V3 extension that detects desktop software download queries locally on Google, Bing, and DuckDuckGo and verifies official Windows/macOS publisher links to avoid fake download ads and adware mirrors; nothing is sent until you click Verify.
+  * Website: [smart-downloader.com](https://smart-downloader.com/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/lbcfdkicmgkgibiejblojmgfphhaejah)
+  * Source: [github.com/guanjianlujing20/smart-downloader-extension](https://github.com/guanjianlujing20/smart-downloader-extension)
 
 ## Authors
 
