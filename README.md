@@ -949,6 +949,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [webmaster.software](https://webmaster.software)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/iddcaknmbnpcnjoabjkpfjngfjghhgao)
   * Source: [github.com/investblog/webmaster-tools](https://github.com/investblog/webmaster-tools)
+* **Coupang Purchase & VAT Receipt Reconciler** - Local-only browser extension that extracts Coupang order history, Rocket Jikgu, and card receipts into a 4-sheet Excel workbook with 10% VAT split for Korean tax filing. Free for 15 orders/month.
+  * Website: [coupang.metamirror.club](https://coupang.metamirror.club/coupang-receipt-expense-guide.html)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb)
 
 ## Shopping
 *Online shopping can be an addiction*
