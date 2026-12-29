@@ -919,6 +919,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Frontier AI Feed Reader** - Open-source RSS and Atom reader for 14 frontier AI labs and blogs across New Tab, Side Panel, and popup, with local caching and no tracking.
   * Website: [github.com/amir-h-rassafi/frontier-rss-reader](https://github.com/amir-h-rassafi/frontier-rss-reader)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/frontier-ai-feed-reader/fahecahilojnminbenmjifpaopiofghk)
+* **Frontrunner** - Fills the job applications you open from Frontrunner Jobs and sends the LinkedIn requests and messages you approve there. The service has paid plans.
+  * Website: [jobsfrontrunner.com](https://jobsfrontrunner.com)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/frontrunner/lcggdjehfbghfaejdjcbiedblmldopcb)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
