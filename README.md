@@ -1021,6 +1021,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [dropguard.pages.dev](https://dropguard.pages.dev/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/beonhmmcnpplhahoicndfabcimbbmjkm)
   * Source: [github.com/zxj0302/dropguard](https://github.com/zxj0302/dropguard)
+* **Amazon EU/UK VAT Invoice Auditor** - Browser-local Chrome extension for Amazon EU/UK sellers and bookkeepers that exports order tables to CSV, bundles VAT PDFs into a ZIP, and flags reverse-charge gaps without server uploads.
+  * Website: [amazon-vat.metamirror.club](https://amazon-vat.metamirror.club/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg?utm_source=github&utm_medium=directory&utm_campaign=awesome_chrome_20261229)
 
 ## Social & Communication
 *Facebook, Twitter, Google+, Pinterest and so on..*
