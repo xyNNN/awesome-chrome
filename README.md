@@ -730,6 +730,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Tabox** - Save tabs and tab groups into collections and reopen entire sessions in one click, with Google Drive sync and share-via-link. Free and open source.
   * Website: [tabox.co](https://tabox.co)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/bdbliblipiempfdkkkjohnecmeknnpoa)
+* **TabPico** - Switch back to your last tab and preview links from desktop apps in a small window.
+  * Website: [tabpico.pages.dev](https://tabpico.pages.dev/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/tabpico-browser-tab-manag/pjfilbjccdajlhofddcmopiffhbjfpke)
 * **TabRollback** - Local-first Chrome tab recovery points with restore rehearsal and encrypted exports. Free core (14-day/60 points); optional Pro (365-day/500).
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/piclhojogmmlphlaffhhlihmpnnljoel)
 * **Tabs Outliner** - Session manager.
