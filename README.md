@@ -1138,6 +1138,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **XPilot** - Live X (Twitter) trend boards, web utilities, and a Chrome sidebar showing hourly view pace, creator rankings, and weighted character checks.
   * Website: [xpilot.one](https://xpilot.one/en/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/dejfhjbmonpjnpiifeepkhhbjjaklmgn)
+* **FastFaceSwap** - Applies real-time AI face swap, anime restyle or outfit try-on to your webcam as a virtual camera for Google Meet, Zoom Web, Teams and Discord. Rendering runs on cloud GPUs.
+  * Website: [fastfaceswap.live](https://fastfaceswap.live/chrome-extension)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/jkpbpbdlefbdmdlmoaecbdgjhogolmmo)
 
 ## Sports
 *Keep on track with your favorite sports club*
