@@ -478,6 +478,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [samlu574.github.io/chatoutline-pro](https://samlu574.github.io/chatoutline-pro/)
   * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/mmnmfeljpmjdpmpbelhnebldimmoaokb)
   * Source: [GitHub](https://github.com/SamLu574/chatoutline-pro)
+* **ChatFerret** - Adds local full-text search across your claude.ai conversation history, with folders, a prompt library, a prompt queue and export to Markdown, JSON or ZIP. Chats stay in the browser.
+  * Website: [chatferret.com](https://chatferret.com/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/chatferret-for-claude/gacjadenodncepoklfoblmgomhlniklk)
+  * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/amhoeildkomafiabjcgpgcolignifokh)
 * **CiteMe** - Academic citation generator. Searches 10+ databases and formats references in 60 curated citation styles (APA, ABNT, MLA, Chicago). Includes a reference checker for existing bibliographies. Available as a web app and Chrome extension.
   * Website: [citeme.app](https://citeme.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/dgengdhgpegcpljnmkeehlmfabmljfhp)
