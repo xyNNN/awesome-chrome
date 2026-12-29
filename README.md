@@ -499,6 +499,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **DataLens** - AI web scraper for extracting structured data from web pages and exporting results to Excel, CSV, or JSON.
   * Website: [datalens.uk](https://datalens.uk)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/knibjebonijofbecjbdclgpnblgiakcc)
+* **DataXAPI Comment Exporter** - Export TikTok and YouTube comments and replies to Excel or CSV. Full exports require a DataXAPI account and are billed by usage.
+  * Website: [dataxapi.com](https://dataxapi.com/tools/browser-extension/?ref=gh-list-awesome-chrome)
+  * Chrome Web Store: [Install from the Chrome Web Store](https://chromewebstore.google.com/detail/tiktok-youtube-comment-ex/hidghoionnllpfbhhhjekfkoelbkfmjm) for Chrome or Edge.
+  * Source: [data-x-api/comment-exporter-extension](https://github.com/data-x-api/comment-exporter-extension) (MIT).
 * **Decentraleyes** - Protects you against tracking through "free", centralized, content delivery.
   * Website: [decentraleyes.org](https://decentraleyes.org)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ldpochfccmkkmhdbclfhpagapcfdljkj)
