@@ -223,6 +223,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ablmhcbfaihfaddjblphaomffanfolkp)
 * **Twitch Alternate Player** - Open-source Twitch viewing extension for Chrome and Edge with up to four streams, keyboard audio focus, and customizable chat. Manual installation from GitHub.
   * Website: [github.com/Allrounder687/Twitch-Alternate-Player](https://github.com/Allrounder687/Twitch-Alternate-Player)
+* **Voltura IMDb Poster Browser** - Browse a person’s IMDb credits as a grid of posters, filter by role and compare IMDb and Rotten Tomatoes ratings.
+  * Website: [imdb.voltura.se](https://imdb.voltura.se/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/voltura-imdb-poster-brows/enkeicnpgjfgaacchhbbdfhiblogekgb)
 
 ## Language & Translation
 *Learn languages and translate content while browsing*
