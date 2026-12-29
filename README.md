@@ -1138,6 +1138,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **XPilot** - Live X (Twitter) trend boards, web utilities, and a Chrome sidebar showing hourly view pace, creator rankings, and weighted character checks.
   * Website: [xpilot.one](https://xpilot.one/en/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/dejfhjbmonpjnpiifeepkhhbjjaklmgn)
+* **Xhandy** - Marks X (Twitter) posts worth a reply with views per hour and your history with the author, drafts replies with AI and keeps notes on people. Never posts for you. Free and open source.
+  * Website: [xhandy.app](https://xhandy.app/en)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/xhandy/ddchjfknionekeplnehokjbngoeccaan)
 
 ## Sports
 *Keep on track with your favorite sports club*
