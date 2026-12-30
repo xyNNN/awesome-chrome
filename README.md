@@ -127,6 +127,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [eazyreader.ai](https://eazyreader.ai)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/eazyreader/henkmonikfmdnmomadggbadhgbbicmmm)
   * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/eazyreader/)
+* **Markblink** - Open-source viewer for local Markdown files, with a table of contents, a project file tree, live reload, KaTeX math, and Mermaid diagrams. No account and no tracking.
+  * Website: [github.com/cypher256/markblink](https://github.com/cypher256/markblink)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gedabfjogljejpplkeimpjnlmmdphkil)
 * **SuperchargeInspect** - Inspect any element and copy its font, colors, and spacing, along with a note and an annotated screenshot for your AI coding tool. 100% local, no account.
   * Website: [superchargebrowser.com](https://superchargebrowser.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/chliiokcegkincifjcpmoldbmdjficld)
