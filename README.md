@@ -619,6 +619,8 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gldilkfnnfkjohfianhhiekbllomfpmk)
 * **Offline Spell Check for Web Pages** - Finds misspelled words on any page, fully offline, with no access to your browsing data.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/degpnnjbkannnfpcdlppeiheiheoglen)
+* **OneFeedAPI Social Data Exporter** - Filter saved social posts and export CSV or JSON locally, with optional paid API lookups (manual installation).
+  * Website: [GitHub](https://github.com/onefeedapi/social-data-exporter)
 * **OneNote Web Clipper** - Save anything on the web to OneNote. Clip it to OneNote, organize and edit it, then access it from any device.
   * Website: [onenote.com](https://www.onenote.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gojbdfnpnhogfdgjbigejoaolejmgdhk)
