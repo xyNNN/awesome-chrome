@@ -775,6 +775,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **WAV Exporter for Suno** - Exports your own Suno songs as lossless WAV files, a whole workspace at a time, with each song's prompt, lyrics and settings saved beside it. Free, open source (MIT).
   * Website: [github.com/romanticamaj/suno-toolkits](https://github.com/romanticamaj/suno-toolkits)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/wav-exporter-for-suno/jhaellkdpkjjhehlkbnkngmdkeahpnne)
+* **WhereWasI** - Local-first extension that saves a window's tabs as a workspace with a note on where you left off, so you can resume later. Free and open source.
+  * Website: [github.com/rudraparmar76/WhereWasI](https://github.com/rudraparmar76/WhereWasI)
+  * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/hpbkflghglgbmpfimdnnpfdebjobcebd)
 * **Word Counter Plus** - A simple and accurate word counter.
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/word-counter-plus/ockonfdfcanonnajjchhapbiahlhjeej)
 * **Yellow Tomato** - Pomodoro timer that blocks the sites you pick during focus sessions, with tasks, focus sounds, streaks and stats. Free, no account.
