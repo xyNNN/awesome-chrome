@@ -31,6 +31,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 
 ## Accessibility
 *Useful tools to ease up your daily work*
+* **ACRDraft** - Local-first WCAG 2.1 Level A/AA accessibility auditor and Accessibility Conformance Report (ACR) workbench for logged-in web apps using bundled MIT `axe-core` and manual-review checklists.
+  * Website: [acrdraft.crisplo.com](https://acrdraft.crisplo.com/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/fgaddndcmhkfjecfiajhgnfpjafacpef)
 * **CastReader** - Reads web articles, Kindle, and PDFs aloud in natural AI voices across 40+ languages, with word-level highlighting and an "AI Explain" mode that summarizes and explains dense passages in plain language.
   * Website: [castreader.com](https://castreader.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/foammmkhpbeladledijkdljlechlclpb)
