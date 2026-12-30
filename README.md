@@ -919,6 +919,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Frontier AI Feed Reader** - Open-source RSS and Atom reader for 14 frontier AI labs and blogs across New Tab, Side Panel, and popup, with local caching and no tracking.
   * Website: [github.com/amir-h-rassafi/frontier-rss-reader](https://github.com/amir-h-rassafi/frontier-rss-reader)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/frontier-ai-feed-reader/fahecahilojnminbenmjifpaopiofghk)
+* **Automatio AI** - AI agent in the browser sidebar, with your own browser tools built by describing them. Free to start.
+  * Website: [automatio.ai](https://automatio.ai)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/automatio-ai/hcddmblognfpgibfphefklidneocajab)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
