@@ -195,6 +195,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [uier.io/browser-extension](https://uier.io/browser-extension)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/uier/kplfcfnpeljpkbcjgpaefpmggipfpemj)
   * Source: [GitHub](https://github.com/signalco-io/uier)
+* **PasteShield** - Masks API keys, tokens and passwords when you paste code or logs into ChatGPT, Claude, Gemini and other AI chats, and shows the real values in the reply on your screen only. Free, with a paid Pro tier.
+  * Website: [github.com/963239327/pasteshield-secret-sanitizer](https://github.com/963239327/pasteshield-secret-sanitizer/tree/main/browser-extension)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ijnbemfmajeojenchanlfcjkgoaidnde)
 
 ## Fun
 *Some awesome apps to pass time*
