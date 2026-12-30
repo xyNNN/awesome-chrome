@@ -404,6 +404,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **VPN Leak Guard** - Tests your VPN for WebRTC, DNS and IP leaks, blocks WebRTC leaks in one click and alerts you when the VPN drops. No analytics.
   * Website: [github.com/ricco020/vpn-leak-guard](https://github.com/ricco020/vpn-leak-guard)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/dlpikagegmmcphbaalmcedldgpnononn)
+* **ZeroHeader** - Zero-network Chrome and Edge Manifest V3 HTTP header modifier with zero install-time `host_permissions` and reproducible builds.
+  * Website: [liebreichsoftware.com/apps/zeroheader](https://liebreichsoftware.com/apps/zeroheader/)
+  * Source: [github.com/Liebreich-Software/zeroheader](https://github.com/Liebreich-Software/zeroheader)
 
 ## Productivity
 *Apps to improve your productivity during your day*
