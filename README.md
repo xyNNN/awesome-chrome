@@ -919,6 +919,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Frontier AI Feed Reader** - Open-source RSS and Atom reader for 14 frontier AI labs and blogs across New Tab, Side Panel, and popup, with local caching and no tracking.
   * Website: [github.com/amir-h-rassafi/frontier-rss-reader](https://github.com/amir-h-rassafi/frontier-rss-reader)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/frontier-ai-feed-reader/fahecahilojnminbenmjifpaopiofghk)
+* **mituan Manuscript Tracker** - Checks journal submission systems such as ScholarOne and Editorial Manager in the background and notifies you when a manuscript's status changes. Free, runs locally.
+  * Website: [tracker.eonmaze.com](https://tracker.eonmaze.com/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/cgegoafnapldoacegnnapjbhpfnmjijo)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
