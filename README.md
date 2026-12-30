@@ -195,6 +195,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [uier.io/browser-extension](https://uier.io/browser-extension)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/uier/kplfcfnpeljpkbcjgpaefpmggipfpemj)
   * Source: [GitHub](https://github.com/signalco-io/uier)
+* **AI Visibility Auditor** - Scores the page you are on for AI search visibility, covering AI crawler access in robots.txt, schema, content structure and trust signals, and suggests fixes. Free, no account.
+  * Website: [sunilpratapsingh.com](https://sunilpratapsingh.com/engineering/products/ai-visibility-auditor)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ai-visibility-auditor/pdfccbiffiihohnjfiofidldfjnahlkh)
 
 ## Fun
 *Some awesome apps to pass time*
