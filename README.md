@@ -418,6 +418,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Web2MD** - Converts any web page into clean Markdown for ChatGPT, Claude and Obsidian, removing ads, menus and sidebars.
   * Website: [web2md.org](https://web2md.org)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/web2md-web-to-markdown/ijmgpkkfgpijifldbjafjiapehppcbcn)
+* **ReaderMarkdown** - Read and edit Markdown in Chrome, then export a standalone HTML file for offline sharing.
+  * Website: [readermarkdown.pages.dev](https://readermarkdown.pages.dev/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/readermarkdown/locoebblogcdacdjllgdfmapolkdkahj)
 * **KaijuConverter** - Fast universal media and file converter extension supporting PDF, documents, audio, video, and images directly from Chrome.
   * Website: [kaijuconverter.com](https://kaijuconverter.com)
   * Source: [GitHub](https://github.com/PabloCirre/kaijuconverter-extension)
