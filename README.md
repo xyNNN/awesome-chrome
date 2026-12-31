@@ -602,6 +602,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Lumno** - Command bar and new tab page that searches open tabs, bookmarks and history with Ctrl/Cmd+Shift+K. Free, open source (GPL-3.0) and no account needed.
   * Website: [lumno.kubai.design](https://lumno.kubai.design/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/nggfkkbmogmadfoikakkfegkoilfcfao)
+* **MailLedger** - Local Gmail invoice and receipt organizer that finds billing emails in your browser, renames PDF receipts cleanly, and exports CSV/ZIP tax archives without cloud uploads. Free tier available, with optional paid plans.
+  * Website: [mailledger.newideas.cc](https://mailledger.newideas.cc/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/lacjcddjjlemhbkdgnjgjekchpmfcmom)
+  * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/mailledger-gmail-invoice/)
 * **Margin** - Calm semester planner for Canvas LMS students: assignments and due dates in one view, with optional send to Todoist.
   * Website: [margin.computer](https://margin.computer)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ikdgboibmcojgmneeffbkpgljkgnajln)
