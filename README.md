@@ -312,6 +312,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Yapkin** - Saves a word or phrase from any web page as a flashcard, with its meaning filled in and the sentence it came from. Covers Spanish, French, German, Italian, Brazilian Portuguese and Japanese; free weekly saves, with practice on a paid plan.
   * Website: [yapkin.app](https://yapkin.app/language-learning-chrome-extension)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/negenhahemmbllbgfoffnclnmclgondn)
+* **yt-llm-subtitle** - Translates YouTube captions and scripts with your own OpenAI-compatible LLM and overlays synced translated subtitles on the video; 46-language UI, with an optional pay-as-you-go credit server.
+  * Website: [github.com/sovit79/yt-llm-subtitle](https://github.com/sovit79/yt-llm-subtitle)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/lcnnjnpklglmiialealiahhmibmnjadf)
 * **YTVT** - Real-time AI voice dubbing and synced bilingual subtitles for any non-DRM tab (YouTube, livestreams, courses, browser podcasts) without muting the page video or requesting `<all_urls>` host permissions; includes free on-device webpage translation in 20 languages.
   * Website: [ytvt.app](https://ytvt.app)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/ytvt-real-time-audio-vide/dnfbcednhljbicgidnbbgmdilhaepbfj)
