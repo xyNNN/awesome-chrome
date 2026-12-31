@@ -449,6 +449,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/assetfeed-ai-detector/akmckhdgfiabhaglngjgjjbfclabenhg)
 * **Atrium** - Replaces your new tab with slash commands, one search bar, world clocks and links in tabs and folders. Free, open source (MIT), no dependencies.
   * Website: [github.com/dpichler-22/atrium](https://github.com/dpichler-22/atrium)
+* **Background Noise Remover - Tab Audio** - Reduces background noise in browser tab audio in real time using local RNNoise WebAssembly processing, with minimal permissions (`tabCapture`, `offscreen`, `activeTab`), no uploads, and no account required. Free.
+  * Website: [backgroundnoiseremover.co](https://backgroundnoiseremover.co/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/background-noise-remover/lgcilolcknghhhgceffdbdfnbmnihoih)
+  * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/background-noise-remover-/nflbpicnaifflejbpedocbmemfpdgmka)
 * **BaitBuster** - Answers the question in a YouTube video's clickbait title in one or two sentences, in your language, before you watch.
   * Website: [BaitBuster.app](https://BaitBuster.app/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/gblfemaaepfkkchgajifbdpfchffoeii)
