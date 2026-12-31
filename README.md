@@ -195,6 +195,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [uier.io/browser-extension](https://uier.io/browser-extension)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/uier/kplfcfnpeljpkbcjgpaefpmggipfpemj)
   * Source: [GitHub](https://github.com/signalco-io/uier)
+* **Pic2Figure 3D Viewer & Converter** - Inspect 9 3D formats (GLB, GLTF, STL, OBJ, FBX, 3MF, PLY, DAE, USDZ) offline in Chrome with wireframe and bounding-box diagnostics and 1-click local binary STL / Apple USDZ export. No server uploads.
+  * Website: [pic2figure.com/chrome-extension](https://pic2figure.com/chrome-extension)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/pic2figure-3d-viewer-conv/npkmeegammpaihjiedhiimohemcngnjj)
+  * Source: [GitHub](https://github.com/guanjianlujing20/pic2figure-3d-extension)
 
 ## Fun
 *Some awesome apps to pass time*
