@@ -195,6 +195,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [uier.io/browser-extension](https://uier.io/browser-extension)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/uier/kplfcfnpeljpkbcjgpaefpmggipfpemj)
   * Source: [GitHub](https://github.com/signalco-io/uier)
+* **Jsonwright** - Opens raw JSON as a fast collapsible tree that stays responsive on 10 MB files, with click-to-copy paths. No account, no tracking.
+  * Website: [jsonwright-site.user-d79.workers.dev](https://jsonwright-site.user-d79.workers.dev/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/pedpflnnalomiajamehhdhjoaffjpeai)
 
 ## Fun
 *Some awesome apps to pass time*
