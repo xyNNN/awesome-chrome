@@ -198,6 +198,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Jsonwright** - Opens raw JSON as a fast collapsible tree that stays responsive on 10 MB files, with click-to-copy paths. No account, no tracking.
   * Website: [jsonwright-site.user-d79.workers.dev](https://jsonwright-site.user-d79.workers.dev/)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/pedpflnnalomiajamehhdhjoaffjpeai)
+* **Headwright** - Adds, changes or removes request and response headers per profile and URL filter, and imports ModHeader exports. No tracking.
+  * Website: [headwright.user-d79.workers.dev](https://headwright.user-d79.workers.dev/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/kjihacfaeoefmidhlofoaddbgglfjipe)
 
 ## Fun
 *Some awesome apps to pass time*
