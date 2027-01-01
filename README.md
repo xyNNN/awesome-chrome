@@ -919,6 +919,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Frontier AI Feed Reader** - Open-source RSS and Atom reader for 14 frontier AI labs and blogs across New Tab, Side Panel, and popup, with local caching and no tracking.
   * Website: [github.com/amir-h-rassafi/frontier-rss-reader](https://github.com/amir-h-rassafi/frontier-rss-reader)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/frontier-ai-feed-reader/fahecahilojnminbenmjifpaopiofghk)
+* **YouTube Customizer** - Free desktop Chrome extension to hide Shorts and watched videos, save timestamp bookmarks, and set a pause timer.
+  * Website: [youtube-customizer.pages.dev](https://youtube-customizer.pages.dev/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/youtube-customizer/fghkifiicjmdcmencefbbhlmcchmojpe)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
