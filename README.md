@@ -919,6 +919,11 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Frontier AI Feed Reader** - Open-source RSS and Atom reader for 14 frontier AI labs and blogs across New Tab, Side Panel, and popup, with local caching and no tracking.
   * Website: [github.com/amir-h-rassafi/frontier-rss-reader](https://github.com/amir-h-rassafi/frontier-rss-reader)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/frontier-ai-feed-reader/fahecahilojnminbenmjifpaopiofghk)
+* **Date Check Helper** - Calculates D-day counts, business days, month and day arithmetic with month-end clamping, and Korean statutory deadline expiry dates (initial day not counted; weekends and Korean public holidays roll to the next business day; 2026–2027 holidays built in). Free core; an optional one-time PRO ($5) adds batch deadline dates and saved company holidays. Dates are processed locally.
+  * Website: [tiger9223.github.io/date-check-helper](https://tiger9223.github.io/date-check-helper/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/aoighnpfpploajlpgohadnbbidkageao)
+  * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/dnnmmbpnlmnlpdphioglifhgoejhmaab)
+  * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/%EB%82%A0%EC%A7%9C-%EA%B8%B0%ED%95%9C-%EA%B2%80%EC%82%B0-%EB%8F%84%EC%9A%B0%EB%AF%B8/)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
