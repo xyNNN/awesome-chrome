@@ -570,6 +570,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Website: [keepthread.jianlanzhiwei.com](https://keepthread.jianlanzhiwei.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/mgoimbdbkbfkkobhbbfflmhjklfppkaf)
   * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/egenkjkggankklhmildnhiccfgjepani)
+* **KeyTally** - Checks your resume against a job posting's keywords on the job page itself, with no resume upload and zero network calls.
+  * Website: [keytally.netlify.app](https://keytally.netlify.app)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/keytally-%E2%80%94-ats-resume-key/jipblnbmefpehjpcokjanhcnnhnipeca)
 * **Kiri New Tab** - Opens every new tab on a focus timer: start a 25, 50 or 90-minute block and it keeps counting with the tab closed, with optional rain. Free, no account.
   * Website: [project-kiri.com](https://project-kiri.com/?utm_source=awesome-chrome&utm_medium=list&utm_campaign=list)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/cfjicopkdfeoeddgfcoidfodcffnbdld)
