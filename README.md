@@ -919,6 +919,11 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Frontier AI Feed Reader** - Open-source RSS and Atom reader for 14 frontier AI labs and blogs across New Tab, Side Panel, and popup, with local caching and no tracking.
   * Website: [github.com/amir-h-rassafi/frontier-rss-reader](https://github.com/amir-h-rassafi/frontier-rss-reader)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/frontier-ai-feed-reader/fahecahilojnminbenmjifpaopiofghk)
+* **Table Check Helper** - Finds tables on a web page, computes sums, averages, counts, min and max, copies them as TSV, CSV or Markdown, and converts numbers into Korean amount wording (일금…원정). Free core; an optional one-time PRO ($7) adds row and column cross-checks and report export. Table data stays in the browser.
+  * Website: [tiger9223.github.io/table-check-helper](https://tiger9223.github.io/table-check-helper/)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/kcofilfelghempkcmiapfjhdabfpgdmm)
+  * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/mkdeelhgfijnoeoklmmlaolonfaphhdh)
+  * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/%ED%91%9C-%EA%B2%80%EC%82%B0-%EB%8F%84%EC%9A%B0%EB%AF%B8-table-check-helper/)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
