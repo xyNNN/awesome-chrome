@@ -922,6 +922,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **VaultTabs** - Crash-proof local-first tab and session manager with dual-write IndexedDB and chrome.storage.local checksum backups, tab group preservation, and OneTab/Session Buddy import; unlimited free tier, optional one-time Pro.
   * Website: [signalstack-studio.netlify.app/vaulttabs](https://signalstack-studio.netlify.app/vaulttabs)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/knflbgjllbaldeaejjiagdmeghpamlmi)
+* **TableMint** - On-demand local web table, ARIA grid, and card-list exporter with unlimited UTF-8 BOM CSV and clipboard TSV (no 250-row cap) and zero broad host permissions; optional one-time Pro adds multi-sheet `.xlsx` and Smart Clean.
+  * Website: [signalstack-studio.netlify.app/tablemint](https://signalstack-studio.netlify.app/tablemint)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/iepommekondkoegjmfnampmlnmbdmidc)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
