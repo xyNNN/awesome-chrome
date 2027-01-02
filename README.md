@@ -309,6 +309,10 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **WordLinea** - Dual subtitles on YouTube, Netflix and other video sites; a word you look up in them is saved with its line and the exact second, then comes back as a review question.
   * Website: [wordlinea.com](https://wordlinea.com)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/madndjlafpnkafpncinepeabdeokcpfd)
+* **WordTide** - Swaps a few words on English pages into Spanish, French, German, Japanese, Italian or Portuguese at your level, with audio and spaced review. Works offline, with no account or API key.
+  * Website: [github.com/Jatinprajapati7869/wordtide](https://github.com/Jatinprajapati7869/wordtide)
+  * Firefox Add-ons: [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/wordtide/)
+  * Microsoft Edge Add-ons: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/mjhndpnahdlgjkpinpminlnlekjeaboh)
 * **Yapkin** - Saves a word or phrase from any web page as a flashcard, with its meaning filled in and the sentence it came from. Covers Spanish, French, German, Italian, Brazilian Portuguese and Japanese; free weekly saves, with practice on a paid plan.
   * Website: [yapkin.app](https://yapkin.app/language-learning-chrome-extension)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/negenhahemmbllbgfoffnclnmclgondn)
