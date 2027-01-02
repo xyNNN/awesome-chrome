@@ -1022,6 +1022,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/beonhmmcnpplhahoicndfabcimbbmjkm)
   * Source: [github.com/zxj0302/dropguard](https://github.com/zxj0302/dropguard)
 
+* **LinkLocal** - Turns the Coupang product page you are looking at into your own Coupang Partners link in one click, with the title, link and disclosure sentence formatted for your post. Free, no account, API keys stay in your browser.
+  * Website: [github.com/lsszz210/linklocal](https://github.com/lsszz210/linklocal)
+
 ## Social & Communication
 *Facebook, Twitter, Google+, Pinterest and so on..*
 
