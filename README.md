@@ -919,6 +919,9 @@ Please see [CONTRIBUTING](https://github.com/xyNNN/awesome-mac/blob/master/CONTR
 * **Frontier AI Feed Reader** - Open-source RSS and Atom reader for 14 frontier AI labs and blogs across New Tab, Side Panel, and popup, with local caching and no tracking.
   * Website: [github.com/amir-h-rassafi/frontier-rss-reader](https://github.com/amir-h-rassafi/frontier-rss-reader)
   * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/frontier-ai-feed-reader/fahecahilojnminbenmjifpaopiofghk)
+* **VaultTabs** - Crash-proof local-first tab and session manager with dual-write IndexedDB and chrome.storage.local checksum backups, tab group preservation, and OneTab/Session Buddy import; unlimited free tier, optional one-time Pro.
+  * Website: [signalstack-studio.netlify.app/vaulttabs](https://signalstack-studio.netlify.app/vaulttabs)
+  * Chrome Web Store: [Chrome Web Store](https://chromewebstore.google.com/detail/knflbgjllbaldeaejjiagdmeghpamlmi)
 
 ## Search Tools
 *You search for something? Looking here for your tools*
